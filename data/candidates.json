@@ -1,0 +1,29 @@
+{
+  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "count": 0,
+  "target": 700,
+  "targetPerCategory": 100,
+  "categories": {
+    "hk": 0,
+    "world": 0,
+    "biz": 0,
+    "tech": 0,
+    "sport": 0,
+    "edu": 0,
+    "other": 0
+  },
+  "shortfall": {
+    "hk": 100,
+    "world": 100,
+    "biz": 100,
+    "tech": 100,
+    "sport": 100,
+    "edu": 100,
+    "other": 100
+  },
+  "bodyFetched": 0,
+  "junkCount": 0,
+  "errors": [],
+  "warnings": [],
+  "items": []
+}

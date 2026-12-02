@@ -1,0 +1,13 @@
+{
+  "name": "news-filter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "抓 RSS、作業內讀全文、AI 標籤短述，寫入 data/candidates.json（不含全文）",
+  "scripts": {
+    "refresh": "node src/refresh.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

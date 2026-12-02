@@ -1,0 +1,846 @@
+[
+  {
+    "id": "s1",
+    "name": "香港電台 · 本地",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.92,
+    "tags": [
+      "香港",
+      "本地"
+    ],
+    "category": "hk",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.135Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 129,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s2",
+    "name": "香港電台 · 國際",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.92,
+    "tags": [
+      "香港",
+      "國際"
+    ],
+    "category": "world",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.132Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 87,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s3",
+    "name": "香港電台 · 財經",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.9,
+    "tags": [
+      "香港",
+      "財經"
+    ],
+    "category": "biz",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.129Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 83,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s4",
+    "name": "香港政府新聞網",
+    "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.92,
+    "tags": [
+      "香港",
+      "政府"
+    ],
+    "category": "hk",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.290Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 248,
+      "primaryItems": 15,
+      "primaryUsable": 15,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s5",
+    "name": "明報 · 要聞",
+    "url": "https://news.mingpao.com/rss/ins/s00001.xml",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:mingpao.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "softBlock": true,
+    "language": "zh-Hant",
+    "trustScore": 0.84,
+    "tags": [
+      "香港",
+      "新聞"
+    ],
+    "category": "hk",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.494Z",
+      "score": 90,
+      "primaryOk": true,
+      "fallbackOk": true,
+      "primaryMs": 37,
+      "primaryItems": 44,
+      "primaryUsable": 44,
+      "fallbackItems": 100,
+      "fallbackUsable": 0,
+      "notes": [
+        "備援為 Google RSS（refresh 會解）"
+      ]
+    }
+  },
+  {
+    "id": "s6",
+    "name": "信報財經新聞",
+    "url": "https://news.google.com/rss/search?q=site:hkej.com+when:2d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.76,
+    "tags": [
+      "香港",
+      "財經"
+    ],
+    "category": "biz",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.176Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 37,
+      "primaryItems": 100,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s7",
+    "name": "SCMP",
+    "url": "https://www.scmp.com/rss/91/feed",
+    "language": "en",
+    "trustScore": 0.9,
+    "tags": [
+      "香港",
+      "國際"
+    ],
+    "category": "world",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.217Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 78,
+      "primaryItems": 50,
+      "primaryUsable": 50,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s8",
+    "name": "BBC 中文",
+    "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.88,
+    "tags": [
+      "國際",
+      "繁中"
+    ],
+    "category": "world",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.449Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 268,
+      "primaryItems": 42,
+      "primaryUsable": 42,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s9",
+    "name": "Yahoo 新聞 · 香港",
+    "url": "https://hk.news.yahoo.com/rss/hong-kong",
+    "language": "zh-Hant",
+    "trustScore": 0.72,
+    "tags": [
+      "香港"
+    ],
+    "category": "hk",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.385Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 133,
+      "primaryItems": 30,
+      "primaryUsable": 30,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s10",
+    "name": "Yahoo 新聞 · 科技",
+    "url": "https://news.google.com/rss/search?q=(%E7%A7%91%E6%8A%80%20OR%20AI%20OR%20%E6%89%8B%E6%A9%9F)+when:1d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.61,
+    "tags": [
+      "科技",
+      "AI"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.303Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 8,
+      "primaryItems": 100,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s11",
+    "name": "Google 新聞 · 香港",
+    "url": "https://news.google.com/rss?hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.63,
+    "tags": [
+      "香港"
+    ],
+    "category": "hk",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.315Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 8,
+      "primaryItems": 30,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s12",
+    "name": "unwire.hk",
+    "url": "https://unwire.hk/feed/",
+    "language": "zh-Hant",
+    "trustScore": 0.74,
+    "tags": [
+      "科技",
+      "香港"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.679Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 325,
+      "primaryItems": 10,
+      "primaryUsable": 10,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s13",
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "language": "en",
+    "trustScore": 0.77,
+    "tags": [
+      "科技",
+      "AI"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.403Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 17,
+      "primaryItems": 10,
+      "primaryUsable": 10,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s14",
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "language": "en",
+    "trustScore": 0.78,
+    "tags": [
+      "科技",
+      "創業",
+      "AI"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.435Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 31,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s15",
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "language": "en",
+    "trustScore": 0.88,
+    "tags": [
+      "科技",
+      "AI",
+      "學習"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.458Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 19,
+      "primaryItems": 10,
+      "primaryUsable": 10,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s16",
+    "name": "Hacker News",
+    "url": "https://hnrss.org/frontpage",
+    "language": "en",
+    "trustScore": 0.71,
+    "tags": [
+      "科技",
+      "工程"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:48.780Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 8330,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s17",
+    "name": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "language": "en",
+    "trustScore": 0.8,
+    "tags": [
+      "科技"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.476Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 16,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s18",
+    "name": "BBC Technology",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "language": "en",
+    "trustScore": 0.86,
+    "tags": [
+      "科技"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.486Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 9,
+      "primaryItems": 21,
+      "primaryUsable": 21,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s19",
+    "name": "Bloomberg Markets",
+    "url": "https://feeds.bloomberg.com/markets/news.rss",
+    "language": "en",
+    "trustScore": 0.89,
+    "tags": [
+      "財經",
+      "商業"
+    ],
+    "category": "biz",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:41.365Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 878,
+      "primaryItems": 20,
+      "primaryUsable": 20,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s20",
+    "name": "Smashing Magazine",
+    "url": "https://www.smashingmagazine.com/feed/",
+    "language": "en",
+    "trustScore": 0.8,
+    "tags": [
+      "設計",
+      "學習",
+      "科技"
+    ],
+    "category": "tech",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.804Z",
+      "score": 80,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 141,
+      "primaryItems": 40,
+      "primaryUsable": 40,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": []
+    }
+  },
+  {
+    "id": "s21",
+    "name": "Google 新聞 · 游泳",
+    "url": "https://news.google.com/rss/search?q=%E6%B8%B8%E6%B3%B3+when:30d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.65,
+    "tags": [
+      "游泳",
+      "體育"
+    ],
+    "category": "sport",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.688Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 7,
+      "primaryItems": 82,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s22",
+    "name": "Google 新聞 · 門球",
+    "url": "https://news.google.com/rss/search?q=%E9%96%80%E7%90%83+OR+gateball+%E9%A6%99%E6%B8%AF&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.65,
+    "tags": [
+      "門球",
+      "體育"
+    ],
+    "category": "sport",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.700Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 11,
+      "primaryItems": 8,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s23",
+    "name": "Google 新聞 · SEN／特殊教育",
+    "url": "https://news.google.com/rss/search?q=SEN+OR+%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E9%9C%80%E8%A6%81+OR+%E7%89%B9%E6%95%99+%E9%A6%99%E6%B8%AF&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.67,
+    "tags": [
+      "SEN",
+      "特殊教育",
+      "教育"
+    ],
+    "category": "edu",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.716Z",
+      "score": 70,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 14,
+      "primaryItems": 35,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s24",
+    "name": "Google 新聞 · SEN 游泳",
+    "url": "https://news.google.com/rss/search?q=SEN+%E6%B8%B8%E6%B3%B3+OR+%E7%89%B9%E6%AE%8A%E9%9C%80%E8%A6%81%E6%B3%B3+OR+Splash+Foundation+%E6%B8%B8&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.68,
+    "tags": [
+      "SEN",
+      "游泳",
+      "特殊教育",
+      "教育"
+    ],
+    "category": "edu",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:40.722Z",
+      "score": 55,
+      "primaryOk": true,
+      "fallbackOk": false,
+      "primaryMs": 5,
+      "primaryItems": 1,
+      "primaryUsable": 0,
+      "fallbackItems": 0,
+      "fallbackUsable": 0,
+      "notes": [
+        "主源 Google 暫解不出原文連結"
+      ]
+    },
+    "enabled": true
+  },
+  {
+    "id": "s25",
+    "name": "明報 · 體育",
+    "url": "https://news.mingpao.com/rss/pns/s00015.xml",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:mingpao.com+(%E9%AB%94%E8%82%B2+OR+%E6%B8%B8%E6%B3%B3)+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "softBlock": true,
+    "language": "zh-Hant",
+    "trustScore": 0.82,
+    "tags": [
+      "體育",
+      "游泳"
+    ],
+    "category": "sport",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:41.074Z",
+      "score": 90,
+      "primaryOk": true,
+      "fallbackOk": true,
+      "primaryMs": 18,
+      "primaryItems": 27,
+      "primaryUsable": 27,
+      "fallbackItems": 100,
+      "fallbackUsable": 0,
+      "notes": [
+        "備援為 Google RSS（refresh 會解）"
+      ]
+    }
+  },
+  {
+    "id": "s26",
+    "name": "明報 · 教育",
+    "url": "https://news.mingpao.com/rss/pns/s00011.xml",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:mingpao.com+(%E6%95%99%E8%82%B2+OR+SEN)+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "softBlock": true,
+    "language": "zh-Hant",
+    "trustScore": 0.82,
+    "tags": [
+      "教育",
+      "SEN"
+    ],
+    "category": "edu",
+    "health": {
+      "checkedAt": "2026-11-18T05:12:41.168Z",
+      "score": 90,
+      "primaryOk": true,
+      "fallbackOk": true,
+      "primaryMs": 31,
+      "primaryItems": 35,
+      "primaryUsable": 35,
+      "fallbackItems": 100,
+      "fallbackUsable": 0,
+      "notes": [
+        "備援為 Google RSS（refresh 會解）"
+      ]
+    }
+  },
+  {
+    "id": "s27",
+    "name": "中央社 · 國際",
+    "url": "https://feeds.feedburner.com/rsscna/intl",
+    "language": "zh-Hant",
+    "trustScore": 0.88,
+    "tags": ["國際", "台灣"],
+    "category": "world"
+  },
+  {
+    "id": "s28",
+    "name": "NPR News",
+    "url": "https://feeds.npr.org/1001/rss.xml",
+    "language": "en",
+    "trustScore": 0.88,
+    "tags": ["國際"],
+    "category": "world"
+  },
+  {
+    "id": "s29",
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "language": "en",
+    "trustScore": 0.82,
+    "tags": ["國際"],
+    "category": "world"
+  },
+  {
+    "id": "s30",
+    "name": "The Guardian · World",
+    "url": "https://www.theguardian.com/world/rss",
+    "language": "en",
+    "trustScore": 0.86,
+    "tags": ["國際"],
+    "category": "world"
+  },
+  {
+    "id": "s31",
+    "name": "經濟日報",
+    "url": "https://www.hket.com/rss/hongkong",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:hket.com+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "softBlock": true,
+    "language": "zh-Hant",
+    "trustScore": 0.84,
+    "tags": ["財經", "香港"],
+    "category": "biz"
+  },
+  {
+    "id": "s32",
+    "name": "CNBC Top News",
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+    "language": "en",
+    "trustScore": 0.84,
+    "tags": ["財經", "市場"],
+    "category": "biz"
+  },
+  {
+    "id": "s33",
+    "name": "Reuters Business",
+    "url": "https://www.reutersagency.com/feed/?taxonomy=best-topics&post_type=best&best-topics=business-finance",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:reuters.com+business+when:3d&hl=en-US&gl=US&ceid=US:en",
+    "language": "en",
+    "trustScore": 0.9,
+    "tags": ["財經", "國際"],
+    "category": "biz"
+  },
+  {
+    "id": "s34",
+    "name": "Yahoo 財經 · 香港",
+    "url": "https://hk.finance.yahoo.com/news/rssindex",
+    "language": "zh-Hant",
+    "trustScore": 0.78,
+    "tags": ["財經", "香港"],
+    "category": "biz"
+  },
+  {
+    "id": "s35",
+    "name": "BBC Sport",
+    "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+    "language": "en",
+    "trustScore": 0.88,
+    "tags": ["體育"],
+    "category": "sport"
+  },
+  {
+    "id": "s36",
+    "name": "ESPN Top",
+    "url": "https://www.espn.com/espn/rss/news",
+    "language": "en",
+    "trustScore": 0.82,
+    "tags": ["體育"],
+    "category": "sport"
+  },
+  {
+    "id": "s37",
+    "name": "體路 Sportsroad",
+    "url": "https://www.sportsroad.hk/feed/",
+    "language": "zh-Hant",
+    "trustScore": 0.8,
+    "tags": ["體育", "香港"],
+    "category": "sport"
+  },
+  {
+    "id": "s38",
+    "name": "香港電台 · 體育",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_csport.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.9,
+    "tags": ["體育", "香港"],
+    "category": "sport"
+  },
+  {
+    "id": "s39",
+    "name": "EdSurge",
+    "url": "https://www.edsurge.com/feed",
+    "language": "en",
+    "trustScore": 0.8,
+    "tags": ["教育"],
+    "category": "edu"
+  },
+  {
+    "id": "s40",
+    "name": "Times Higher Education",
+    "url": "https://www.timeshighereducation.com/rss.xml",
+    "language": "en",
+    "trustScore": 0.82,
+    "tags": ["教育", "大學"],
+    "category": "edu"
+  },
+  {
+    "id": "s41",
+    "name": "Education Week",
+    "url": "https://www.edweek.org/feed",
+    "language": "en",
+    "trustScore": 0.8,
+    "tags": ["教育"],
+    "category": "edu"
+  },
+  {
+    "id": "s42",
+    "name": "香港教育局新聞稿",
+    "url": "https://www.edb.gov.hk/tc/about-edb/press/press-releases/rss.xml",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:edb.gov.hk+when:30d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.9,
+    "tags": ["教育", "香港", "政府"],
+    "category": "edu"
+  },
+  {
+    "id": "s43",
+    "name": "香港 01 · 港聞",
+    "url": "https://www.hk01.com/rss/最新",
+    "fallbackUrl": "https://news.google.com/rss/search?q=site:hk01.com+%E6%B8%AF%E8%81%9E+when:3d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "language": "zh-Hant",
+    "trustScore": 0.78,
+    "tags": ["香港", "本地"],
+    "category": "hk"
+  },
+  {
+    "id": "s44",
+    "name": "端傳媒",
+    "url": "https://theinitium.com/newsfeed/",
+    "language": "zh-Hant",
+    "trustScore": 0.86,
+    "tags": ["國際", "兩岸"],
+    "category": "world"
+  },
+  {
+    "id": "s45",
+    "name": "關鍵評論網",
+    "url": "https://feeds.feedburner.com/TheNewsLens",
+    "language": "zh-Hant",
+    "trustScore": 0.8,
+    "tags": ["國際", "台灣"],
+    "category": "other"
+  },
+  {
+    "id": "s46",
+    "name": "報導者",
+    "url": "https://www.twreporter.org/a/rss2.xml",
+    "language": "zh-Hant",
+    "trustScore": 0.88,
+    "tags": ["台灣", "深度"],
+    "category": "other"
+  }
+]
