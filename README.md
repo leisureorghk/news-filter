@@ -27,6 +27,20 @@ MINIMAX_REGION=cn   # 可選
 MINIMAX_MODEL=MiniMax-M3.1-Flash  # 可選
 ```
 
+在倉庫 Settings → Secrets and variables → Actions 設定；與 `news-relay` 封面用同一把金鑰即可。
+
+## Workflow 推送
+
+若 `git push` 因缺少 `workflow` scope 被拒，請在本機用有 workflow 權限的 token 推送，或於 GitHub 網頁新增 `.github/workflows/refresh.yml`（內容見本目錄同名檔）。
+
+```bash
+# 重新授權後再推
+gh auth refresh -h github.com -s workflow
+git add .github/workflows/refresh.yml
+git commit -m "ci: add refresh workflow"
+git push
+```
+
 ## 網站設定
 
 ```text
@@ -34,3 +48,5 @@ RELAY_FEED_URL=https://raw.githubusercontent.com/leisureorghk/news-filter/main/d
 ```
 
 排程：`0 */4 * * *`（UTC），亦可 `workflow_dispatch`。
+
+舊版 `news-relay` 的 **Refresh news relay** 請停用，避免兩份清單並行。
