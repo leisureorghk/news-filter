@@ -2,8 +2,8 @@ name: Refresh news filter
 
 on:
   schedule:
-    # 每 4 小時（UTC 0/4/8/12/16/20＝香港 8/12/16/20/0/4）
-    - cron: "0 */4 * * *"
+    # 每 2 小時（UTC）；免費 runner 可能延遲
+    - cron: "0 */2 * * *"
   workflow_dispatch:
 
 permissions:

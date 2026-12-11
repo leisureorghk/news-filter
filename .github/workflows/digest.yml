@@ -1,0 +1,74 @@
+name: NAS digest (HK 06:00 / 18:00)
+
+# 對公開 NAS 站觸發 cron_digest.php（晨報／午報＋heatmap 刷新）
+# Secrets：NEWS_SITE_URL、CRON_SECRET（與 NAS .news-minimax-env 相同）
+
+on:
+  schedule:
+    # 港時 06:00 = UTC 22:00（前一日）；免費 runner 可能延遲
+    - cron: "0 22 * * *"
+    # 港時 18:00 = UTC 10:00
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "強制時段（留空則依香港時間自動 am／pm）"
+        required: false
+        default: ""
+        type: choice
+        options:
+          - ""
+          - am
+          - pm
+
+permissions:
+  contents: read
+
+concurrency:
+  group: news-nas-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check secrets
+        env:
+          NEWS_SITE_URL: ${{ secrets.NEWS_SITE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$NEWS_SITE_URL" ]; then
+            echo "::error::缺少 secret NEWS_SITE_URL（例 https://example.com，勿尾斜線）"
+            exit 1
+          fi
+          if [ -z "$CRON_SECRET" ] || [ "${#CRON_SECRET}" -lt 16 ]; then
+            echo "::error::缺少 secret CRON_SECRET（須與 NAS .news-minimax-env 相同，至少 16 字）"
+            exit 1
+          fi
+
+      - name: Trigger cron_digest.php
+        env:
+          NEWS_SITE_URL: ${{ secrets.NEWS_SITE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SLOT: ${{ github.event.inputs.slot || '' }}
+        run: |
+          set -euo pipefail
+          BASE="${NEWS_SITE_URL%/}"
+          QS="secret=$(printf '%s' "$CRON_SECRET" | jq -sRr @uri)"
+          if [ -n "$SLOT" ]; then
+            QS="${QS}&slot=$(printf '%s' "$SLOT" | jq -sRr @uri)"
+          fi
+          URL="${BASE}/news/api/cron_digest.php?${QS}"
+          echo "POST/GET digest → ${BASE}/news/api/cron_digest.php (slot=${SLOT:-auto})"
+          # -f：HTTP 錯誤失敗；顯示 body 方便 Actions log
+          RESP="$(curl -fsS --connect-timeout 30 --max-time 600 "$URL")" || {
+            echo "::error::curl 失敗（檢查網域是否公網可達、CRON_SECRET、路徑 /news/api/）"
+            exit 1
+          }
+          echo "$RESP" | head -c 4000
+          echo
+          echo "$RESP" | jq -e '.ok == true' >/dev/null || {
+            echo "::error::回應 ok!=true"
+            exit 1
+          }

@@ -24,7 +24,11 @@ npm run refresh
 MINIMAX_API_KEY=（必填，才會有 AI 標籤）
 MINIMAX_BASE_URL=   # 可選
 MINIMAX_REGION=cn   # 可選
-MINIMAX_MODEL=MiniMax-M3.1-Flash  # 可選
+MINIMAX_MODEL=MiniMax-M4  # 可選；備援可用 MINIMAX_FALLBACK_MODEL=MiniMax-M3.1-Flash
+
+# 港時早晚日報（workflow: digest.yml）— 對 NAS 觸發 cron_digest.php
+NEWS_SITE_URL=https://你的網域   # 勿尾斜線；須公網可達
+CRON_SECRET=與 NAS .news-minimax-env 相同（至少 16 字）
 ```
 
 在倉庫 Settings → Secrets and variables → Actions 設定；與 `news-relay` 封面用同一把金鑰即可。
@@ -47,6 +51,19 @@ git push
 RELAY_FEED_URL=https://raw.githubusercontent.com/leisureorghk/news-filter/main/data/candidates.json
 ```
 
-排程：`0 */4 * * *`（UTC），亦可 `workflow_dispatch`。
+排程：`0 */2 * * *`（UTC，見 `refresh.yml`），亦可 `workflow_dispatch`。
+
+### 港時早晚 AI 日報（`digest.yml`）
+
+對 NAS 公開站呼叫 `/news/api/cron_digest.php`（刷新 heatmap＋產出晨報／午報）。
+
+| 港時 | UTC cron |
+|------|----------|
+| 06:00 | `0 22 * * *` |
+| 18:00 | `0 10 * * *` |
+
+需設定 Secrets：`NEWS_SITE_URL`、`CRON_SECRET`。可於 Actions 手動 **NAS digest** → Run workflow（可選 `am`／`pm`）。
+
+免費 runner 可能延遲；若 NAS 僅內網，請改用 Synology 排程（見 `nas-php/CRON.md`）。
 
 舊版 `news-relay` 的 **Refresh news relay** 請停用，避免兩份清單並行。
