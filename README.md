@@ -27,7 +27,7 @@ MINIMAX_REGION=cn   # 可選
 MINIMAX_MODEL=MiniMax-M4  # 可選；備援可用 MINIMAX_FALLBACK_MODEL=MiniMax-M3.1-Flash
 
 # 港時早晚日報（workflow: digest.yml）— 對 NAS 觸發 cron_digest.php
-NEWS_SITE_URL=https://你的網域   # 勿尾斜線；須公網可達
+NEWS_SITE_URL=https://www.leisure.org.hk   # 勿尾斜線；/news 須反代到 NAS
 CRON_SECRET=與 NAS .news-minimax-env 相同（至少 16 字）
 ```
 
