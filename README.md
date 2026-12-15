@@ -1,4 +1,4 @@
-# 新聞過濾（GitHub Actions）
+﻿# 新聞過濾（GitHub Actions）
 
 每 **4 小時**抓取 RSS，去重後依七類各保留最新最多 **100** 則；對本輪新網址在作業記憶體讀全文，交給 MiniMax 抽出主題標籤與短述，**丟棄全文**後寫入 `data/candidates.json`。
 
@@ -27,7 +27,7 @@ MINIMAX_REGION=cn   # 可選
 MINIMAX_MODEL=MiniMax-M4  # 可選；備援可用 MINIMAX_FALLBACK_MODEL=MiniMax-M3.1-Flash
 
 # 港時早晚日報（workflow: digest.yml）— 對 NAS 觸發 cron_digest.php
-NEWS_SITE_URL=https://www.leisure.org.hk   # 勿尾斜線；/news 須反代到 NAS
+NEWS_SITE_URL=https://cpoffice203.diskstation.me:9443   # 勿尾斜線；/news 須反代到 NAS
 CRON_SECRET=與 NAS .news-minimax-env 相同（至少 16 字）
 ```
 
