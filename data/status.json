@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-16T03:28:27.299Z",
-  "count": 423,
+  "generatedAt": "2026-12-16T15:04:06.222Z",
+  "count": 411,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 65,
     "world": 100,
     "biz": 70,
-    "tech": 100,
-    "sport": 55,
-    "edu": 5,
+    "tech": 87,
+    "sport": 54,
+    "edu": 7,
     "other": 28
   },
   "shortfall": {
     "hk": 35,
     "world": 0,
     "biz": 30,
-    "tech": 0,
-    "sport": 45,
-    "edu": 95,
+    "tech": 13,
+    "sport": 46,
+    "edu": 93,
     "other": 72
   },
   "sourcesTotal": 46,
@@ -27,18 +27,18 @@
   "sourcesOk": 41,
   "sourcesFail": 5,
   "fallbackUsed": 7,
-  "bodyFetchOk": 22,
-  "bodyFetchFail": 58,
+  "bodyFetchOk": 30,
+  "bodyFetchFail": 50,
   "bodyFetchMax": 80,
-  "aiOk": 80,
-  "aiFail": 0,
-  "junkCount": 4,
-  "bodyFetched": 29,
+  "aiOk": 72,
+  "aiFail": 8,
+  "junkCount": 6,
+  "bodyFetched": 34,
   "errors": [
+    "Hacker News: https://hnrss.org/frontpage: fetch failed",
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
     "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
     "體路 Sportsroad: https://www.sportsroad.hk/feed/: HTTP 403",
-    "Times Higher Education: https://www.timeshighereducation.com/rss.xml: HTTP 403",
     "端傳媒: https://theinitium.com/newsfeed/: HTTP 404"
   ],
   "warnings": [
@@ -53,9 +53,11 @@
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
     "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 100）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 20）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 19）",
     "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
   ],
-  "aiErrors": []
+  "aiErrors": [
+    "http_422"
+  ]
 }
