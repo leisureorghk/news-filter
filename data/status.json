@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:34:54.732Z",
-  "count": 425,
+  "generatedAt": "2026-12-19T01:01:38.228Z",
+  "count": 426,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
@@ -8,7 +8,7 @@
     "world": 100,
     "biz": 68,
     "tech": 100,
-    "sport": 56,
+    "sport": 57,
     "edu": 8,
     "other": 28
   },
@@ -17,7 +17,7 @@
     "world": 0,
     "biz": 32,
     "tech": 0,
-    "sport": 44,
+    "sport": 43,
     "edu": 92,
     "other": 72
   },
@@ -27,13 +27,13 @@
   "sourcesOk": 42,
   "sourcesFail": 4,
   "fallbackUsed": 7,
-  "bodyFetchOk": 34,
-  "bodyFetchFail": 46,
+  "bodyFetchOk": 31,
+  "bodyFetchFail": 49,
   "bodyFetchMax": 80,
   "aiOk": 80,
   "aiFail": 0,
-  "junkCount": 8,
-  "bodyFetched": 91,
+  "junkCount": 15,
+  "bodyFetched": 106,
   "errors": [
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
     "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
