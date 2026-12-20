@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:46:02.550Z",
+  "generatedAt": "2026-12-20T03:31:36.667Z",
   "count": 416,
   "target": 700,
   "targetPerCategory": 100,
@@ -21,8 +21,8 @@
     "edu": 92,
     "other": 72
   },
-  "bodyFetched": 119,
-  "junkCount": 15,
+  "bodyFetched": 128,
+  "junkCount": 14,
   "errors": [
     "Hacker News: https://hnrss.org/frontpage: fetch failed",
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
@@ -48,32 +48,1972 @@
   ],
   "items": [
     {
-      "id": "f607fd56bbc900c54",
+      "id": "f1d0445b1b44393f8",
+      "sourceId": "s8",
+      "sourceName": "BBC 中文",
+      "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
+      "summary": "從護照號碼到醫療資訊，預訂假期可能令我們生活中一些出乎意料的私密資料面臨外洩風險。隨著網絡攻擊日益頻繁，專家解釋如何降低風險。",
+      "url": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3a6/live/921c9890-fb02-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-20T03:24:45.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "繁中",
+        "網絡安全",
+        "個人資料",
+        "旅遊業",
+        "資料外洩",
+        "航空",
+        "酒店"
+      ],
+      "aiTags": [
+        "網絡安全",
+        "個人資料",
+        "旅遊業",
+        "資料外洩",
+        "航空",
+        "酒店"
+      ],
+      "aiBrief": "旅遊預訂涉及大量第三方及敏感個資，專家警告外洩風險並提出減輕方法。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb9b0b51f086a11a4",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "元旦夜 陳茂波：紅磡海濱無人機匯演加入煙火元素",
+      "summary": "財政司司長陳茂波表示，聖誕新年將至，維港兩岸已亮起節日燈飾。本月30日，紅磡海濱預計將首次動用5000架無人機舉行匯演，元旦當晚，有關匯演更會加入煙火元素，進一步豐富視覺層次和效果。市民亦可到灣仔海濱，體驗維港首個充氣水上匹克球場。 陳茂波在網誌表示，「冬日中環海濱聖誕市集」除了有巨型聖誕樹，現場設有70多個美食和文創攤檔，以及舞台表演。首批4個輕食飲品攤檔將於在中環和尖沙咀海濱試業，提供港式麵食、懷舊鹹甜小食和精品咖啡。今年除夕的倒數煙花匯演，將以慶祝香港特區成立30周年為主題。 他提到，優化海濱的工作延展至九龍西，連接西九文化區和大角咀，長近1公里的",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882204-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882204_1_M_20261220112054.jpg",
+      "publishedAt": "2026-12-20T03:16:18.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地",
+        "紅磡",
+        "無人機",
+        "煙火匯演",
+        "聖誕新年"
+      ],
+      "aiTags": [
+        "香港",
+        "紅磡",
+        "無人機",
+        "煙火匯演",
+        "聖誕新年"
+      ],
+      "aiBrief": "陳茂波表示紅磡海濱將舉行5000架無人機匯演，元旦加入煙火效果。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f59d37ddfe06a68e7",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "生產力局說網安事故續升 人均已流失一次個人資料數據",
+      "summary": "生產力促進局表示，根據公開資料，上月本港有25宗網絡安全事故，而本月截至中下旬已遠超上月數字，趨勢仍在上升。涉及個人資料人次已超過750多萬，每人平均已流失過一次數據。 政府為合資格中小企業及非政府機構的高風險系統，提供單次免費人工智能保安掃描及整改後複檢。負責的生產力局、數字信任及人工智能轉型部總經理林浩諾在一個電台節目呼籲企業和機構盡快申請，截至昨晚已接獲850宗申請，正進行掃描的有逾100宗，另有20多宗即將完成。他說，會在首次掃描後提供報告，標示風險級別，給予3至4個月時間修改，再安排掃描複檢。 林浩諾說，人工智能加速網絡攻擊速度，並大幅降低門檻",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882203-20261220.htm",
+      "imageUrl": "",
+      "publishedAt": "2026-12-20T03:09:48.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地",
+        "網絡安全",
+        "資料外洩",
+        "人工智能",
+        "企業保安",
+        "政府支援"
+      ],
+      "aiTags": [
+        "香港",
+        "網絡安全",
+        "資料外洩",
+        "人工智能",
+        "企業保安",
+        "政府支援"
+      ],
+      "aiBrief": "本港網安事故急升，生產力局為高風險機構提供免費AI保安掃描。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe5aee4d255099282",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free a",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "imageUrl": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f",
+      "publishedAt": "2026-12-20T03:07:36.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "澳洲",
+        "威廉王子",
+        "地球獎",
+        "環境領袖",
+        "雪梨"
+      ],
+      "aiTags": [
+        "澳洲",
+        "威廉王子",
+        "地球獎",
+        "環境領袖",
+        "雪梨"
+      ],
+      "aiBrief": "威廉王子將相隔13年再訪澳洲，雪梨獲選為Earthshot獎主辦地。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f329c7c399e3f66c2",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+      "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts ear",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4067d490-062d-4d3b-988d-09752689a032_79aa2476.jpg?itok=DwUOVSgJ&v=1797605240",
+      "publishedAt": "2026-12-20T03:00:05.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "人工智能",
+        "應用數學",
+        "香港學者",
+        "人類思維",
+        "科技"
+      ],
+      "aiTags": [
+        "人工智能",
+        "應用數學",
+        "香港學者",
+        "人類思維",
+        "科技"
+      ],
+      "aiBrief": "香港學者探討AI強化數學能力後，人類在发现问题與思考上的價值。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f4d4ee44a8b60d2d2",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/06/AFP__20180920__19A31O__v1__MidRes__SafricaDefenceEconomy-1780576551.jpg?resize=1800%2C1200&quality=80",
+      "publishedAt": "2026-12-20T02:47:23.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "美國",
+        "利比亞",
+        "軍售",
+        "軍機",
+        "政治分裂",
+        "軍事合作"
+      ],
+      "aiTags": [
+        "美國",
+        "利比亞",
+        "軍售",
+        "軍機",
+        "政治分裂",
+        "軍事合作"
+      ],
+      "aiBrief": "美國擬向利比亞提供60億美元軍備，望藉軍事合作統合交戰勢力。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb8e7a9930f73a332",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Hong Kong records 10.3-degree winter low amid strong monsoon signal",
+      "summary": "Temperatures in Hong Kong fell to a winter low of 10.3 degrees Celsius (50.5 Fahrenheit) on Sunday morning, with the weather expected to be cool over the Christmas period, according to the Observatory. Elsewhere, the city’s highest peak, Tai Mo Shan, recorded the lowest temperatu",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/904ac6ce-993d-46d8-91f3-089b7a840823_99758234.jpg?itok=8MGcrZpM&v=1797733802",
+      "publishedAt": "2026-12-20T02:31:26.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "天文台",
+        "冬季",
+        "強烈季風",
+        "氣溫"
+      ],
+      "aiTags": [
+        "香港",
+        "天文台",
+        "冬季",
+        "強烈季風",
+        "氣溫"
+      ],
+      "aiBrief": "受強烈季風影響，香港氣溫跌至冬季偏低的攝氏10.3度。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f8e2a7fd8bf7bf9a6",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches <a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-out",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "imageUrl": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801",
+      "publishedAt": "2026-12-20T02:27:23.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "澳洲",
+        "網絡攻擊",
+        "人工智能",
+        "資料外洩",
+        "零售業",
+        "企業保安"
+      ],
+      "aiTags": [
+        "澳洲",
+        "網絡攻擊",
+        "人工智能",
+        "資料外洩",
+        "零售業",
+        "企業保安"
+      ],
+      "aiBrief": "澳洲逾60家機構遭網攻，AI降低犯案門檻，未來數月衝擊料續增。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f29bba7cc121b36d3",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+      "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm ele",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/ddea80d4-be5c-47ae-9f0e-fa44d82b2287_20550866.jpg?itok=vAlhzQen&v=1797733493",
+      "publishedAt": "2026-12-20T02:24:58.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "美國政治",
+        "萬斯",
+        "共和黨",
+        "伊朗戰爭",
+        "保守派"
+      ],
+      "aiTags": [
+        "美國政治",
+        "萬斯",
+        "共和黨",
+        "伊朗戰爭",
+        "保守派"
+      ],
+      "aiBrief": "副總統萬斯在美國保守派大會遭噓聲，凸顯共和黨因伊朗戰爭路線分歧加深。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2c29c94b3313281c",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "大帽山低見1度 多區氣溫10度以下",
+      "summary": "強烈冬季季候風帶來寒冷天氣，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。根據天文台網站，大帽山今早接近4時低見2.8度，至早上9時半左右更跌至1度。 本港多個地區在10度以下，大老山曾低至4.1度，昂坪最低4.5度，大美督最低7.7度，打鼓嶺曾低至8.4度。 天文台科學主任黃子鈞表示，今日會漸轉天晴乾燥，但受季候風持續影響，今明兩日早晚仍然寒冷，市區最低氣溫在10度左右，新界部分地區嚴寒，大約7度以下，而高地氣溫更會接近冰點，由於風勢頗大，預計高地及空曠地方風寒效應會比較明顯，提醒市民注意保暖。 天文台預計，冬至早上仍然會相當清涼，隨住季後風稍為",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882200-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882200_2_M_20261220103756.jpg",
+      "publishedAt": "2026-12-20T02:19:36.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地",
+        "香港天氣",
+        "冬季季候風",
+        "寒冷天氣",
+        "大帽山"
+      ],
+      "aiTags": [
+        "香港天氣",
+        "冬季季候風",
+        "寒冷天氣",
+        "大帽山"
+      ],
+      "aiBrief": "強烈冬季季候風令大帽山降至1度，多區氣溫低於10度。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f32b457702d26c9b1",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-20T02:13:56.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "以色列",
+        "反政府抗議",
+        "特拉維夫",
+        "內塔尼亞胡",
+        "阿拉伯少數族裔"
+      ],
+      "aiTags": [
+        "以色列",
+        "反政府抗議",
+        "特拉維夫",
+        "內塔尼亞胡",
+        "阿拉伯少數族裔"
+      ],
+      "aiBrief": "數千人聚集特拉維夫抗議新政府，警方受傷並拘逾20人。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb2748460cb300538",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move",
+      "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai. Li Yaofen, from Yunnan provi",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/33ab609b-7664-4659-b164-e778460085a6_551370b7.jpg?itok=a4hjSB48&v=1797732704",
+      "publishedAt": "2026-12-20T02:11:53.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "中國",
+        "殘疾運動員",
+        "醫療援助",
+        "手術",
+        "公益"
+      ],
+      "aiTags": [
+        "中國",
+        "殘疾運動員",
+        "醫療援助",
+        "手術",
+        "公益"
+      ],
+      "aiBrief": "殘疾少女獲「上海爸爸」資助手術，重拾行走及參與運動的能力。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa20a6f846979982e",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "法國總統安全組車輛涉撞死行人 檢察機關展開調查",
+      "summary": "法國傳媒報道，載有兩名法國總統安全組成員的公務車，涉嫌在巴黎以西的伊夫林省撞死一名行人，當地檢察機關展開調查。 事發在當地時間前晚，兩名總統安全組成員將總統馬克龍送至朗泰訥官邸後，駕車離開途中撞倒一名男子，他其後傷重不治，報道指事發時他衝紅燈橫過馬路。 檢察當局正循存在過失殺人嫌疑的方向調查。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882198-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882198_1_M_20261220100725.jpg",
+      "publishedAt": "2026-12-20T02:04:23.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際",
+        "法國",
+        "馬克龍",
+        "總統安保",
+        "交通事故",
+        "司法調查"
+      ],
+      "aiTags": [
+        "法國",
+        "馬克龍",
+        "總統安保",
+        "交通事故",
+        "司法調查"
+      ],
+      "aiBrief": "法國總統安保車隊涉嫌撞死行人，檢方按過失殺人方向調查。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f30895d7e795b75ed",
+      "sourceId": "s8",
+      "sourceName": "BBC 中文",
+      "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
+      "summary": "亞馬遜與沃爾瑪投資快速配送，競逐零售市場主導權。",
+      "url": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-20T02:01:47.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "繁中",
+        "亞馬遜",
+        "沃爾瑪",
+        "零售競爭",
+        "快速配送",
+        "電商"
+      ],
+      "aiTags": [
+        "亞馬遜",
+        "沃爾瑪",
+        "零售競爭",
+        "快速配送",
+        "電商"
+      ],
+      "aiBrief": "亞馬遜與沃爾瑪投資快速配送，競逐零售市場主導權。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fee5e2aba121c66cc",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Saved at birth, denied a family? Japan’s infant-care subsidies draw fire",
+      "summary": "Child welfare campaigners are challenging Japan’s long-held practice of placing unwanted infants in institutions rather than with foster or adoptive families, after a city in Osaka prefecture announced in July plans to build a new care facility for children under three. The local",
+      "url": "https://www.scmp.com/week-asia/people/article/3378578/saved-birth-denied-family-japans-infant-care-subsidies-draw-fire",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/98a72062-33e2-4eeb-b766-fa67a48bc11b_21216ebd.jpg?itok=ZDTnjqNz&v=1797573315",
+      "publishedAt": "2026-12-20T02:00:10.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "日本",
+        "嬰兒照顧",
+        "寄養家庭",
+        "收养制度",
+        "兒童福利"
+      ],
+      "aiTags": [
+        "日本",
+        "嬰兒照顧",
+        "寄養家庭",
+        "收养制度",
+        "兒童福利"
+      ],
+      "aiBrief": "日本嬰兒照顧補貼政策受挑戰，孤兒院安置模式再受質疑。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc2ff590ec7e745a1",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost n",
+      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/0d164f46-e64a-4a18-8af7-3f64f8b790cc_31bf5638.jpg?itok=1n-R_Ii1&v=1797504118",
+      "publishedAt": "2026-12-20T02:00:07.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "建築成本",
+        "工業地產",
+        "物業開發",
+        "投資"
+      ],
+      "aiTags": [
+        "香港",
+        "建築成本",
+        "工業地產",
+        "物業開發",
+        "投資"
+      ],
+      "aiBrief": "香港建造成本高企壓縮工業地產回報，促使業界重整項目模式。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7aa3aab8aeff52ec",
+      "sourceId": "s12",
+      "sourceName": "unwire.hk",
+      "title": "Meta Muse 聊天喜好將用於廣告 關閉分享仍可沿用已分享摘要",
+      "summary": "Meta 為今年 9 月推出的個人 AI Agent Muse 新增「Interests」連接器，把用戶對話中 [&#8230;]",
+      "url": "https://unwire.hk/2026/12/20/meta-muse-interests-facebook-instagram-ads/ai",
+      "imageUrl": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_meta-muse-interests-facebook-instagram-ads.png",
+      "publishedAt": "2026-12-20T02:00:00.000Z",
+      "category": "tech",
+      "language": "zh-Hant",
+      "tags": [
+        "科技",
+        "香港",
+        "Meta",
+        "Muse AI",
+        "個資隱私",
+        "廣告定向",
+        "社群平台"
+      ],
+      "aiTags": [
+        "Meta",
+        "Muse AI",
+        "個資隱私",
+        "廣告定向",
+        "社群平台"
+      ],
+      "aiBrief": "Meta測試讓Muse對話摘要用於廣告，部分新戶預設開啟且關閉後舊資料仍可沿用。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7ab2acaffe97e5ad",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Malaysia says BTS concerts not direct source of flu, Covid-19 infections",
+      "summary": "Those displaying symptoms of influenza and Covid-19 after attending a BTS concert on December 12 and 13 in Kuala Lumpur cannot attribute their infection to the event, according to Malaysia’s health ministry. In a statement on Saturday, the ministry said exposure could have occurr",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/857bece4-f6c5-444b-8646-ea910ebe5b34_1a399f27.jpg?itok=dZBUe_iv&v=1797731474",
+      "publishedAt": "2026-12-20T01:51:19.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "馬來西亞",
+        "BTS演唱會",
+        "流感",
+        "COVID-19",
+        "公共衛生"
+      ],
+      "aiTags": [
+        "馬來西亞",
+        "BTS演唱會",
+        "流感",
+        "COVID-19",
+        "公共衛生"
+      ],
+      "aiBrief": "馬來西亞衛生部門稱，參加BTS演唱會後感染流感或新冠者無直接證據指向演唱會。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7b6643c6aab7a868",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "塞爾維亞將尋求國際專家協助調查炸藥廠爆炸事故",
+      "summary": "塞爾維亞國家安全委員會開會後決定應檢察當局請求，尋求國際專家協助調查早前的炸藥廠爆炸事故。 代行總統職權的塞爾維亞國會議長丘皮奇在會後向傳媒表示，塞方已收到多項國際協助提議，將交由主管檢察機關自主決定所需協助的形式與進度，相信有關決定有助提升調查公信力。 丘皮奇說炸藥廠廠區內部勘查已啟動幾日，打擊有組織犯罪檢察院亦持續取證，扣查服務器、電腦及手機等，並錄取相關人員的口供。 位於貝爾格萊德西南郊巴里奇地區的涉事炸藥廠，本月12日凌晨爆炸，官方指造成最少16人喪生，超過1700人受傷。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882199-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882199_1_M_20261220095254.jpg",
+      "publishedAt": "2026-12-20T01:50:29.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際",
+        "塞爾維亞",
+        "炸藥廠爆炸",
+        "刑事調查",
+        "國際協助",
+        "國家安全"
+      ],
+      "aiTags": [
+        "塞爾維亞",
+        "炸藥廠爆炸",
+        "刑事調查",
+        "國際協助",
+        "國家安全"
+      ],
+      "aiBrief": "塞爾維亞將評估國際專家協助調查炸藥廠爆炸，並已扣押設備及錄取相關人員口供。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f6262cf137835e5f1",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-01.37.24-1797730747.png?resize=1200%2C675",
+      "publishedAt": "2026-12-20T01:41:09.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "伊朗",
+        "足球賽",
+        "女性入場",
+        "觀眾"
+      ],
+      "aiTags": [
+        "伊朗",
+        "足球賽",
+        "女性入場",
+        "觀眾"
+      ],
+      "aiBrief": "13歲伊朗女孩衝入球場擁抱心儀球員，獲觀眾喝采，亦凸顯女性赴球賽觀賽限制。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe9cb24b49ac4ea05",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "How Hong Kong can play a vital role in China’s reunification project",
+      "summary": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can pla",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/bf2d2d31-afdd-4622-98b4-bb271347c03f_21414b2b.jpg?itok=wTaMqunK&v=1797497273",
+      "publishedAt": "2026-12-20T01:30:06.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "中國統一",
+        "孫中山",
+        "一國兩制",
+        "歷史記憶"
+      ],
+      "aiTags": [
+        "香港",
+        "中國統一",
+        "孫中山",
+        "一國兩制",
+        "歷史記憶"
+      ],
+      "aiBrief": "文章藉孫中山誕辰160周年紀念，探討香港如何發揮橋樑作用推動中國統一進程。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f6a61608dc543ab44",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Why are US servicemen leaving the military?",
+      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797729115.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-20T01:12:41.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "美軍",
+        "軍人退伍",
+        "伊朗戰爭",
+        "良心危機",
+        "軍事"
+      ],
+      "aiTags": [
+        "美軍",
+        "軍人退伍",
+        "伊朗戰爭",
+        "良心危機",
+        "軍事"
+      ],
+      "aiBrief": "因反對對伊朗開戰等理由退伍的美國軍人增加，反映軍隊內部正擴大良心與信仰危機。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f98a8ff16e7ff6634",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Why is share of Hong Kong’s non-local graduates earning top honours falling?",
+      "summary": "The share of non-local graduates earning top honours at Hong Kong’s eight public universities has fallen from 34 to 29 per cent over the past decade, even as their overall numbers surged by two-thirds, official data shows. Over the same period, the proportion of local graduates s",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378725/why-share-hong-kongs-non-local-graduates-earning-top-honours-falling",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/2396de13-cc0b-405e-8428-631ebd71df9f_68dd856c.jpg?itok=cvYB8ntO&v=1797690385",
+      "publishedAt": "2026-12-20T01:00:10.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "非本地畢業生",
+        "八所大學",
+        "優等成績",
+        "教育"
+      ],
+      "aiTags": [
+        "香港",
+        "非本地畢業生",
+        "八所大學",
+        "優等成績",
+        "教育"
+      ],
+      "aiBrief": "非本地畢業生人數十年增六成，但獲最高 honours 比例由34%降至29%。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0ddca0584157b6a2",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Iraqi militias protest government disarmament order",
+      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-20T01:00:05.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "伊拉克",
+        "真主黨旅",
+        "解除武裝",
+        "巴士拉",
+        "伊朗支持"
+      ],
+      "aiTags": [
+        "伊拉克",
+        "真主黨旅",
+        "解除武裝",
+        "巴士拉",
+        "伊朗支持"
+      ],
+      "aiBrief": "受伊朗支持的伊拉克真主黨旅支持者在巴士拉集會，抗議政府解除武裝命令。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0634ef79a32a050f",
+      "sourceId": "s19",
+      "sourceName": "Bloomberg Markets",
+      "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "imageUrl": "",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "商業",
+        "香港",
+        "首次公開招股",
+        "IPO",
+        "集資",
+        "人工智能"
+      ],
+      "aiTags": [
+        "香港",
+        "首次公開招股",
+        "IPO",
+        "集資",
+        "人工智能"
+      ],
+      "aiBrief": "香港IPO集資熱潮因AI交易動盪降溫，逾600宗上市申請積壓。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1b2b6561328da71d",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b27181e24-1797724190.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-20T00:54:42.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "約旦",
+        "死刑",
+        "教堂攻擊",
+        "恐怖主義",
+        "司法"
+      ],
+      "aiTags": [
+        "約旦",
+        "死刑",
+        "教堂攻擊",
+        "恐怖主義",
+        "司法"
+      ],
+      "aiBrief": "約旦將處決三名涉致命教堂攻擊男子，案件造成九人死亡。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f33ef46138d3efb73",
+      "sourceId": "s12",
+      "sourceName": "unwire.hk",
+      "title": "GPT-6.3 Astra Ultra 降智？ 用戶稱改用舊版 Codex 後改善",
+      "summary": "GPT-6.3 Astra Ultra 有用戶反映突然「降智」，改用舊版 Codex 桌面程式後，重做同一段動 [&#8230;]",
+      "url": "https://unwire.hk/2026/12/20/gpt-6-3-astra-ultra-codex-rollback/ai",
+      "imageUrl": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_gpt-6-3-astra-ultra-codex-rollback.png",
+      "publishedAt": "2026-12-20T00:50:00.000Z",
+      "category": "tech",
+      "language": "zh-Hant",
+      "tags": [
+        "科技",
+        "香港",
+        "OpenAI",
+        "GPT-6.3",
+        "Codex",
+        "模型退化",
+        "程式開發"
+      ],
+      "aiTags": [
+        "OpenAI",
+        "GPT-6.3",
+        "Codex",
+        "模型退化",
+        "程式開發"
+      ],
+      "aiBrief": "用戶指Codex更新後輸出質素下降，改用舊版後有所改善。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2616f8a1b4e68ef3",
+      "sourceId": "s18",
+      "sourceName": "BBC Technology",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "人工智慧",
+        "AI電話",
+        "客服",
+        "語音機器人",
+        "科技風險"
+      ],
+      "aiTags": [
+        "人工智慧",
+        "AI電話",
+        "客服",
+        "語音機器人",
+        "科技風險"
+      ],
+      "aiBrief": "AI代理已代用戶致電客服 millions次，試用顯示潛力與風險並存。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f510081a3d097a6dd",
+      "sourceId": "s28",
+      "sourceName": "NPR News",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here&apos;s what to know",
+      "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2250+0+204/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fca%2Fa40ed0b64ce19ec59ee6b6e60800%2Fgettyimages-2309769556.jpg",
+      "publishedAt": "2026-12-20T00:38:41.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "美國",
+        "軍人",
+        "電信欺詐",
+        "預測市場",
+        "機密資訊"
+      ],
+      "aiTags": [
+        "美國",
+        "軍人",
+        "電信欺詐",
+        "預測市場",
+        "機密資訊"
+      ],
+      "aiBrief": "美軍士兵利用突襲委內瑞拉總統的機密消息下注，被判電信欺詐罪。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc3720bd68b57488a",
+      "sourceId": "s12",
+      "sourceName": "unwire.hk",
+      "title": "啟德體育園智能儲物櫃 離線核對身份原理及私隱分析",
+      "summary": "演唱會散場時，定有大批觀眾同時上網打咭或 PO 社交網絡，網絡很可能變慢。傳統智能儲物櫃一般要經網絡連接系統才 [&#8230;]",
+      "url": "https://unwire.hk/2026/12/20/kai-tak-sports-park-y-carry-offline-lockers/life-tech",
+      "imageUrl": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_548396.png",
+      "publishedAt": "2026-12-20T00:30:04.000Z",
+      "category": "tech",
+      "language": "zh-Hant",
+      "tags": [
+        "科技",
+        "香港",
+        "啟德體育園",
+        "智能儲物櫃",
+        "離線驗證",
+        "數碼鑰匙",
+        "私隱"
+      ],
+      "aiTags": [
+        "啟德體育園",
+        "智能儲物櫃",
+        "離線驗證",
+        "數碼鑰匙",
+        "私隱"
+      ],
+      "aiBrief": "啟德體育園以離線櫃鎖核對手機鑰匙，減少網塞並引發身分私隱疑問。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3143922344ba29cc",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , <a href=\"https://app.adjus",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "imageUrl": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f",
+      "publishedAt": "2026-12-20T00:29:45.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "澳洲",
+        "網絡攻擊",
+        "政府部門",
+        "Aldi",
+        "Kmart"
+      ],
+      "aiTags": [
+        "澳洲",
+        "網絡攻擊",
+        "政府部門",
+        "Aldi",
+        "Kmart"
+      ],
+      "aiBrief": "澳洲逾60個機構近期遭駭，內政部關閉部分服務，零售商亦受影響。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffd6730d6ee98b466",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
-      "title": "Match of the Day",
-      "summary": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg",
-      "publishedAt": "2026-12-19T23:37:55.000Z",
+      "title": "India's Kumar extends Asia record as Aspinall shines",
+      "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7764/live/2ac06250-fbf0-11f1-867a-df84f06698d8.jpg",
+      "publishedAt": "2026-12-20T00:22:01.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "桌球",
+        "飛鏢",
+        "PDC世界錦標賽",
+        "賽事"
+      ],
+      "aiBrief": "艾什頓不敵奇斯納爾，葛瑞夫斯成為桌球世锦赛僅存女將。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f8f1d216517acb316",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Calvert-Lewin hitting his peak and getting better",
+      "summary": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4365/live/ec3d0a70-fc07-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-20T00:15:33.000Z",
       "category": "sport",
       "language": "en",
       "tags": [
         "體育",
-        "英超",
         "足球",
-        "賽事預覽",
-        "曼城",
-        "利物浦"
+        "英超",
+        "卡爾維特路因",
+        "李斯城",
+        "富勒姆"
+      ],
+      "aiTags": [
+        "足球",
+        "英超",
+        "卡爾維特路因",
+        "李斯城",
+        "富勒姆"
+      ],
+      "aiBrief": "卡爾維特路因梅開二度助李斯城3比0擊敗富勒姆，被看好正處生涯高峰。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb96b4b91a034ec83",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "李家超抵達機場 啟程前往北京述職",
+      "summary": "行政長官李家超早上約8時抵達香港機場，準備前往北京述職，向國家領導人匯報香港各方面最新情況。特首辦主任葉文娟隨行。 李家超抵達機場時向在場的傳媒揮手，預計他會在北京逗留至星期二。李家超離港期間，由政務司司長陳國基署理行政長官職務。 今次是李家超上任後第五次述職，上次是在去年12月16日，當時國家主席習近平在中南海，聽取李家超對香港形勢和特區政府工作情況的匯報，國務院總理李強等領導人亦有參與會面。 澳門特區政府亦公布，行政長官岑浩輝同樣在今日至星期二到北京述職，向國家領導人匯報過去一年的施政工作和明年施政重點。 編輯：汪溟曦",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882193-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882193_1_M_20261220081741.jpg",
+      "publishedAt": "2026-12-20T00:12:16.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地",
+        "香港政治",
+        "行政長官",
+        "述職",
+        "北京"
+      ],
+      "aiTags": [
+        "香港政治",
+        "行政長官",
+        "述職",
+        "北京"
+      ],
+      "aiBrief": "李家超抵港機場赴北京述職，匯報香港近況，陳國基署理特首職務。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f85ba111d8daa481d",
+      "sourceId": "s13",
+      "sourceName": "The Verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "imageUrl": "",
+      "publishedAt": "2026-12-20T00:06:08.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "AI"
+      ],
+      "aiTags": [
+        "人工智慧",
+        "科技",
+        "年度回顧",
+        "AI"
+      ],
+      "aiBrief": "回顧人工智慧年內技術進展，以及各界反對聲浪升高的趨勢。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f03235cbf9d15a730",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797725122.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-20T00:05:33.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "古巴",
+        "美國",
+        "軍事衝突",
+        "外交"
+      ],
+      "aiTags": [
+        "古巴",
+        "美國",
+        "軍事衝突",
+        "外交"
+      ],
+      "aiBrief": "古巴總統稱若遭美國入侵將面臨「地獄」，但表示不希望發生軍事對抗。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f87a938a5742aff42",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Anti-govt protests erupt in Israel",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-23.57.52-1797724754.png?resize=1200%2C675",
+      "publishedAt": "2026-12-20T00:04:24.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "以色列",
+        "反政府抗議",
+        "內政",
+        "網紅"
+      ],
+      "aiTags": [
+        "以色列",
+        "反政府抗議",
+        "內政",
+        "網紅"
+      ],
+      "aiBrief": "以色列特拉維夫爆發反政府示威，內塔尼亞胡透過直播向集會者發言。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb391c2fbe170d328",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-20T00:01:47.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育",
+        "足球",
+        "英超",
+        "曼市",
+        "門將",
+        "失誤"
+      ],
+      "aiTags": [
+        "足球",
+        "英超",
+        "曼市",
+        "門將",
+        "失誤"
+      ],
+      "aiBrief": "曼城门将多纳鲁马低级失误送礼，被评述其出击决策导致城池失守。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7cd9b718b6adb786",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-20T00:01:36.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
       ],
       "aiTags": [
         "英超",
+        "曼徹斯特城",
+        "唐納魯馬",
+        "守門員"
+      ],
+      "aiBrief": "唐納魯馬再度出現致命失误，本季已五次直接導致失球，引發曼城的守門員憂慮。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f87c9af2eba35553f",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-20T00:01:33.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育",
         "足球",
-        "賽事預覽",
-        "曼城",
+        "英超",
+        "布伦特福德",
+        "纽卡斯尔",
+        "自由球"
+      ],
+      "aiTags": [
+        "足球",
+        "英超",
+        "布伦特福德",
+        "纽卡斯尔",
+        "自由球"
+      ],
+      "aiBrief": "专家分析瓦尔迪马森未能扑出巴恩斯任意球，布伦特福德最终负于纽卡斯尔。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f73d98480d29c3f1d",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-20T00:00:26.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "伊朗",
+        "美國",
+        "戰事",
+        "中東",
+        "聯合國"
+      ],
+      "aiTags": [
+        "伊朗",
+        "美國",
+        "戰事",
+        "中東",
+        "聯合國"
+      ],
+      "aiBrief": "德黑兰警告若战事重燃将带来更严重后果，尼泊尔并要求追究以军空襲責任。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f5ee10193c109918b",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
+      "summary": "The text message to South Korea’s 112 emergency line reported suspected child abuse. The alleged offence? A mother who wanted her son to eat his kimchi. Police officers visited the family’s Seoul home on the strength of the schoolboy’s message – but after questioning, they found",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/e093fbbb-73d3-425e-9974-cf60f2c56295_1b5112bc.jpg?itok=tsW0LH8_&v=1797587285",
+      "publishedAt": "2026-12-20T00:00:06.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "南韓",
+        "人工智能",
+        "兒童",
+        "家庭",
+        "緊急服務"
+      ],
+      "aiTags": [
+        "南韓",
+        "人工智能",
+        "兒童",
+        "家庭",
+        "緊急服務"
+      ],
+      "aiBrief": "南韓兒童向AI尋求生活建議，錯誤處方甚至引來警方到家調查虐待疑雲。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f49eff2136b7db7f4",
+      "sourceId": "s19",
+      "sourceName": "Bloomberg Markets",
+      "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+      "summary": "Efforts to boost Japan’s tiny listed options market could finally start paying off.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+      "imageUrl": "",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "商業",
+        "日本",
+        "金融市場",
+        "選擇權",
+        "改革"
+      ],
+      "aiTags": [
+        "日本",
+        "金融市場",
+        "選擇權",
+        "改革"
+      ],
+      "aiBrief": "日本推動小型上市選擇權市場改革，冀望提升交投量並重振市場活力。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7cedbb6b8421e679",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "2027元旦新制懶人包（上）：最低工資破3萬、勞保費率觸頂，產假14週與育兒津貼一次看",
+      "summary": "2027年元旦起，最低工資調為月薪3萬900元、時薪205元，勞保費率升至13%。產假、陪產假等亦延長，惟部分新制施行日待定。",
+      "url": "https://www.thenewslens.com/article/271852",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/f931d38f-febd-4000-b77b-fc49cfb51e8c.webp",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣",
+        "勞工政策",
+        "最低工資",
+        "勞保",
+        "育假津貼",
+        "制度新制"
+      ],
+      "aiTags": [
+        "勞工政策",
+        "最低工資",
+        "勞保",
+        "育假津貼",
+        "制度新制"
+      ],
+      "aiBrief": "整理2027年元旦最低工資、勞保費率、產假及育兒津貼等新制。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f844ab7f2cb4bf05f",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "從沈伯洋「洋流效應」看選舉動員轉型：粉絲文化遇上政策參與，如何牽動2028大選？",
+      "summary": "本文旨在剖析「洋流效應」此一政治動員模型。其結合數位傳播與青年參與，形成複合式動員。本文探討其運作機制、政治影響與侷限，並評估其對台灣選舉文化的可能轉變。",
+      "url": "https://www.thenewslens.com/article/271741",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/6df58456-3e44-4a62-b791-9b9ca1486338.webp",
+      "publishedAt": "2026-12-19T23:59:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣",
+        "台灣政治",
+        "選舉動員",
+        "青年參與",
+        "社群媒體",
+        "政策參與"
+      ],
+      "aiTags": [
+        "台灣政治",
+        "選舉動員",
+        "青年參與",
+        "社群媒體",
+        "政策參與"
+      ],
+      "aiBrief": "分析沈伯洋洋流效應如何結合社群文化與政策參與，影響2028大選。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffb61131e78436d79",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "讀譚洋〈在旭海，一個上午〉：在變動不居的海岸感受「當下即永恆」",
+      "summary": "詩人譚洋〈在旭海，一個上午〉從礁石磨成細沙、港堤百年後會合，寫到海產店的時價與將被遺忘的軍歌，處處是變動；但在海風與浪聲前，時間彷彿慢了下來，當下即是永恆。",
+      "url": "https://www.thenewslens.com/column/modernpoetry/271677",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/3b91e1cf-0e99-4f0b-89cb-fd9ecb513bdc.webp",
+      "publishedAt": "2026-12-19T23:58:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣",
+        "詩作賞析",
+        "文學",
+        "海岸",
+        "時間",
+        "台灣文學"
+      ],
+      "aiTags": [
+        "詩作賞析",
+        "文學",
+        "海岸",
+        "時間",
+        "台灣文學"
+      ],
+      "aiBrief": "透過譚洋詩作描寫海岸變遷，詮釋時間流逝與當下即永恆。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f9904e10ad9492314",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Spurs crying out for a goalscorer",
+      "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+      "publishedAt": "2026-12-19T23:57:30.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育",
+        "足球",
+        "英超",
+        "熱刺",
+        "射手",
         "利物浦"
       ],
-      "aiBrief": "介紹五場英超賽事，包括赫爾城作客曼城及利物浦對熱刺。",
+      "aiTags": [
+        "足球",
+        "英超",
+        "熱刺",
+        "射手",
+        "利物浦"
+      ],
+      "aiBrief": "熱刺不敵利物浦後仍缺乏高效射手，佐朗基錯失多次破門良機。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f72e5835cdb21a1fc",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "截至早上7時半天文台錄得最低10.3度 入冬以來最低紀錄",
+      "summary": "寒冷天氣警告及強烈季候風信號繼續生效。截至早上7時半，天文台錄得最低氣溫10.3度，是入冬以來的最低紀錄。 天文台預測，本港今早市區氣溫普遍下降至10度左右，而新界再低一、兩度。 明早仍然寒冷，高地及新界部分地區嚴寒，冬至早上相當清涼。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882192-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882192_2_M_20261220083835.jpg",
+      "publishedAt": "2026-12-19T23:57:17.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地",
+        "天文台",
+        "氣溫",
+        "寒冷天氣",
+        "季候風"
+      ],
+      "aiTags": [
+        "香港",
+        "天文台",
+        "氣溫",
+        "寒冷天氣",
+        "季候風"
+      ],
+      "aiBrief": "天文台錄得入冬最低10.3度，寒冷警告及強烈季候風持續生效。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa17425554ecf5962",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "743萬同意票背後的能源算盤：藍白贏了公投，民進黨卻拿到轉向台階？",
+      "summary": "廢除非核家園公投通過後，行政院隨即提案修法。藍白贏得公投，民進黨卻能以「尊重公投結果」降低能源政策轉向的政治成本，但公投不能替執政者免除說明核安與核廢標準的責任。",
+      "url": "https://www.thenewslens.com/article/271824",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/942064ba-dde9-4bbb-a0a0-b3ae9c16dcc0.webp",
+      "publishedAt": "2026-12-19T23:57:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣",
+        "能源政策",
+        "核電",
+        "公投",
+        "民進黨",
+        "藍白合作"
+      ],
+      "aiTags": [
+        "能源政策",
+        "核電",
+        "公投",
+        "民進黨",
+        "藍白合作"
+      ],
+      "aiBrief": "解析廢核公投後的能量政策轉向，以及藍白與民進黨的政治布局。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f6f1b0bbda9403f19",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Why has Nigeria’s national power grid crashed again?",
+      "summary": "Electricity cuts hit Africa&#039;s most populous nation and largest oil producer.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b27076227c4f-1797719906.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-19T23:48:26.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "奈及利亞",
+        "電力系統",
+        "停電",
+        "能源",
+        "選舉政治"
+      ],
+      "aiTags": [
+        "奈及利亞",
+        "電力系統",
+        "停電",
+        "能源",
+        "選舉政治"
+      ],
+      "aiBrief": "奈及利亞全國電網再度崩潰，探究停電原因及對總統選舉的影響。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2bd04a15c4f78dac",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26f40fa4aa-1797714959.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-19T23:46:30.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "孟加拉",
+        "政治衝突",
+        "哈西娜",
+        "安全部隊",
+        "示威"
+      ],
+      "aiTags": [
+        "孟加拉",
+        "政治衝突",
+        "哈西娜",
+        "安全部隊",
+        "示威"
+      ],
+      "aiBrief": "孟加拉哈西娜支持者與安全部隊衝突，造成至少7死、60多人受傷。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f832972ea9332e8d5",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-12T180253Z_460060072_RC2PZIA6MVX7_RTRMADP_3_IRAN-ECONOMY-PROTESTS-1768300088.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-19T23:44:32.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "伊朗",
+        "美國",
+        "異見人士",
+        "武器走私",
+        "中東局勢"
+      ],
+      "aiTags": [
+        "伊朗",
+        "美國",
+        "異見人士",
+        "武器走私",
+        "中東局勢"
+      ],
+      "aiBrief": "伊朗指控美國向反政府武裝提供武器，並稱近月查獲近500件走私武器。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "feb64d480d5097cb7",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , <a href=\"https:",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "imageUrl": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
+      "publishedAt": "2026-12-19T23:43:01.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "塔斯馬尼亞",
+        "古松年輪",
+        "氣候變遷",
+        "科學研究"
+      ],
+      "aiBrief": "研究以古松年輪重建兩千年夏季氣溫，顯示近數十年升溫前所未有。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb6add33696a7436f",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Cacace beats Ball in thriller to retain world title",
+      "summary": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58f5/live/553e2c50-fc05-11f1-bf3e-87ac3690044f.jpg",
+      "publishedAt": "2026-12-19T23:39:27.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育",
+        "拳擊",
+        "世界拳王",
+        "超羽量級",
+        "安東尼・卡卡切",
+        "尼克・鮑爾"
+      ],
+      "aiTags": [
+        "拳擊",
+        "世界拳王",
+        "超羽量級",
+        "安東尼・卡卡切",
+        "尼克・鮑爾"
+      ],
+      "aiBrief": "卡卡切在貝爾法斯特以一致判定擊敗鮑爾，衛冕WBA超羽量級世界冠軍。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc6d89eaad3959a57",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
+      "summary": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her. “Your accusations and innuendo are lie",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/45b02571-1fc1-41ff-9224-e3c95f964496_6b4e6d22.jpg?itok=lnWc2s5v&v=1797722900",
+      "publishedAt": "2026-12-19T23:28:29.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "梅拉尼亞・川普",
+        "愛普斯坦",
+        "國會議員",
+        "美國政治"
+      ],
+      "aiTags": [
+        "梅拉尼亞・川普",
+        "愛普斯坦",
+        "國會議員",
+        "美國政治"
+      ],
+      "aiBrief": "梅拉尼亞・川普要求一名共和黨議員就涉及愛普斯坦的指責道歉。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fce43d020079d9fef",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "imageUrl": "https://i.guim.co.uk/img/media/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/master/3726.jpg?width=140&quality=85&auto=format&fit=max&s=5715038251dfe736e8942faada00724f",
+      "publishedAt": "2026-12-19T23:16:17.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "查爾斯國王",
+        "聖誕節致詞",
+        "英國王室",
+        "海格羅夫莊園"
+      ],
+      "aiTags": [
+        "查爾斯國王",
+        "聖誕節致詞",
+        "英國王室",
+        "海格羅夫莊園"
+      ],
+      "aiBrief": "查爾斯國王首次於海格羅夫莊園錄製聖誕節致詞，部分畫面將公開。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd7be31868bcbac7b",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26fb329819-1797716786.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-19T23:11:19.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "聯合國",
+        "秘書長",
+        "代理領導人",
+        "安理會",
+        "國際組織"
+      ],
+      "aiTags": [
+        "聯合國",
+        "秘書長",
+        "代理領導人",
+        "安理會",
+        "國際組織"
+      ],
+      "aiBrief": "聯合國安理會將表決代理秘書長人選，以銜接即將卸任的古特雷斯。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f60ec1e0073215912",
+      "sourceId": "s18",
+      "sourceName": "BBC Technology",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "publishedAt": "2026-12-19T23:05:29.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "南韓",
+        "人工智慧",
+        "考試作弊",
+        "李進宇",
+        "教育壓力"
+      ],
+      "aiTags": [
+        "南韓",
+        "人工智慧",
+        "考試作弊",
+        "李進宇",
+        "教育壓力"
+      ],
+      "aiBrief": "南韓天才應試coach李進宇捲入AI作弊疑雲，死後引發對升學競爭的關注。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2423e4ca8a261a22",
+      "sourceId": "s32",
+      "sourceName": "CNBC Top News",
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T23:05:22.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "市場",
+        "法國",
+        "反政府抗議",
+        "聖誕購物季",
+        "警方",
+        "社會動盪"
+      ],
+      "aiTags": [
+        "法國",
+        "反政府抗議",
+        "聖誕購物季",
+        "警方",
+        "社會動盪"
+      ],
+      "aiBrief": "法國聖誕節期間爆發大規模反政府抗議，估計7.3萬人上街，警方逮捕數百人。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe019fcdd48448ae9",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
+      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morn",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/26882997-d64b-4d05-845e-221be2c79513_fd2b7581.jpg?itok=JLKYvKkh&v=1797697611",
+      "publishedAt": "2026-12-19T23:00:10.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際",
+        "東帝汶",
+        "東協",
+        "經濟貿易中心",
+        "古斯毛"
+      ],
+      "aiTags": [
+        "東帝汶",
+        "香港",
+        "東協",
+        "經濟貿易中心",
+        "古斯毛"
+      ],
+      "aiBrief": "古斯毛稱東帝汶因應香港新設東協經貿中心的合作傳聞，已立即採取預防措施。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd6bb45eafe5f1ac4",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "summary": "Why Spurs should have been given a penalty in Liverpool loss",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg",
+      "publishedAt": "2026-12-19T22:58:57.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育",
+        "足球",
+        "英超",
+        "利物浦",
+        "熱刺",
+        "點球判斷"
+      ],
+      "aiTags": [
+        "足球",
+        "英超",
+        "利物浦",
+        "熱刺",
+        "點球判斷"
+      ],
+      "aiBrief": "利物浦擊敗熱刺後，文章分析熱刺是否應獲判點球及球隊表現。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f48b4507322852287",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "截至6時半天文台錄得最低氣溫10.4度 是入冬以來最低",
+      "summary": "寒冷天氣警告和強烈季候風信號生效。截至早上6時半，天文台錄得最低氣溫10.4度，是入冬以來的最低紀錄。 天文台表示，受強烈冬季季候風影響，本港風勢頗大，今明兩日早晚寒冷，市區最低氣溫10度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，在早上6時半的過去一小時，橫瀾島及長洲分別錄得的最高持續風速為每小時60及58公里，最高陣風分別為每小時70及83公里。 編輯：許敬軒",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882190-20261220.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882190_1_M_20261220065022.jpg",
+      "publishedAt": "2026-12-19T22:50:22.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地",
+        "天氣",
+        "寒冷天氣警告",
+        "強烈季候風",
+        "氣溫"
+      ],
+      "aiTags": [
+        "香港",
+        "天氣",
+        "寒冷天氣警告",
+        "強烈季候風",
+        "氣溫"
+      ],
+      "aiBrief": "強烈冬季季候風吹襲香港，天文台錄得入冬最低氣溫10.4度。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f70d201f1ee21c8d9",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
+      "publishedAt": "2026-12-19T22:50:08.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "足球",
+        "英超",
+        "轉會",
+        "曼聯",
+        "利物浦"
+      ],
+      "aiBrief": "英超轉會傳聞聚焦沃特金斯回歸、曼聯左後衛人選及索博斯洛伊去留。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff8c3e08a777033c7",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "imageUrl": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=1c05f4d06f14a3295e9a4f956b87d053",
+      "publishedAt": "2026-12-19T22:46:48.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際",
+        "以色列",
+        "特拉維夫",
+        "示威衝突",
+        "警察",
+        "內塔尼亞胡"
+      ],
+      "aiTags": [
+        "以色列",
+        "特拉維夫",
+        "示威衝突",
+        "警察",
+        "內塔尼亞胡"
+      ],
+      "aiBrief": "特拉維夫反對新政府的示威演變為衝突，29名警察受傷並拘捕騷亂者。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -90,12 +2030,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "美國",
-        "暴風雪",
-        "雷暴",
-        "交通",
-        "假期出行"
+        "國際"
       ],
       "aiTags": [
         "美國",
@@ -121,12 +2056,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "阿仙奴",
-        "艾特塔",
-        "波赫蒂尼"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -145,7 +2075,7 @@
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
       "title": "以色列特拉維夫數千人示威抗議新政府觸發警民衝突 六名警員受傷",
-      "summary": "以色列特拉維夫有數千名右翼支持者，響應前總理內塔尼亞胡號召上街，抗議艾森科特領導的新政府，觸發警民衝突。 以色列警方表示，示威者擲石和放煙花，又在馬路上縱火，至少六名警員受傷。路透社報道，示威者在特拉維夫的主要公路縱火，警方出動水砲車驅散。 內塔尼亞胡較早時透過視像向民眾發表講話，批評艾森科特領導的新政府充滿謊言、欺騙與背信棄義，呼籲支持者繼續抗議，直至推翻新政府，又重申政府的組成不應該包含阿拉伯裔政黨，而是需要穩固的猶太人多數。 編輯：許敬軒",
+      "summary": "以色列特拉維夫有數千名右翼支持者，響應前總理內塔尼亞胡號召上街，抗議現任總理艾森科特領導的新政府，觸發警民衝突。 以色列警方表示，示威者擲石和放煙花，又在馬路上縱火，至少六名警員受傷。路透社報道，示威者在特拉維夫的主要公路縱火，警方出動水砲車驅散。 內塔尼亞胡較早時透過視像向民眾發表講話，批評艾森科特領導的新政府充滿謊言、欺騙與背信棄義，呼籲支持者繼續抗議，直至推翻新政府，又重申政府的組成不應該包含阿拉伯裔政黨，而是需要穩固的猶太人多數。 編輯：許敬軒",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882189-20261220.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882189_1_M_20261220062140.jpg",
       "publishedAt": "2026-12-19T22:21:40.000Z",
@@ -153,12 +2083,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "以色列",
-        "特拉維夫",
-        "示威",
-        "警民衝突",
-        "內塔尼亞胡"
+        "國際"
       ],
       "aiTags": [
         "以色列",
@@ -169,31 +2094,6 @@
       ],
       "aiBrief": "特拉維夫右翼示威引發衝突，示威者縱火及投擲物品，至少六名警員受傷。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ffd6730d6ee98b466",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "India's Kumar extends record return for Asian darts",
-      "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7764/live/2ac06250-fbf0-11f1-867a-df84f06698d8.jpg",
-      "publishedAt": "2026-12-19T22:21:09.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "桌球",
-        "飛鏢",
-        "PDC世界錦標賽",
-        "賽事"
-      ],
-      "aiBrief": "艾什頓不敵奇斯納爾，葛瑞夫斯成為桌球世锦赛僅存女將。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -209,12 +2109,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "英超",
-        "足球",
-        "阿仙奴",
-        "曼聯",
-        "賽事預覽"
+        "國際"
       ],
       "aiTags": [
         "英超",
@@ -240,12 +2135,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "PFL",
-        "MMA",
-        "Fabian Edwards",
-        "中量級",
-        "降服"
+        "體育"
       ],
       "aiTags": [
         "PFL",
@@ -272,12 +2162,7 @@
       "language": "en",
       "tags": [
         "香港",
-        "國際",
-        "以色列",
-        "示威",
-        "警民衝突",
-        "內塔尼亞胡",
-        "艾森科特"
+        "國際"
       ],
       "aiTags": [
         "以色列",
@@ -303,12 +2188,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "孟加拉",
-        "示威",
-        "安全部隊",
-        "哈西娜",
-        "暴力衝突"
+        "國際"
       ],
       "aiTags": [
         "孟加拉",
@@ -335,12 +2215,7 @@
       "language": "en",
       "tags": [
         "香港",
-        "國際",
-        "秘魯",
-        "礦產",
-        "供應鏈",
-        "港口",
-        "中國"
+        "國際"
       ],
       "aiTags": [
         "秘魯",
@@ -366,11 +2241,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英超",
-        "利物浦",
-        "加克波",
-        "足球"
+        "體育"
       ],
       "aiTags": [
         "英超",
@@ -396,11 +2267,7 @@
       "language": "en",
       "tags": [
         "財經",
-        "市場",
-        "萬斯",
-        "美國政治",
-        "年輕保守派",
-        "2028大選"
+        "市場"
       ],
       "aiTags": [
         "萬斯",
@@ -426,10 +2293,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "本地",
-        "天文台",
-        "寒冷天氣",
-        "季候風"
+        "本地"
       ],
       "aiTags": [
         "香港",
@@ -454,12 +2318,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "法國",
-        "抗議",
-        "警察",
-        "通脹",
-        "生活成本"
+        "國際"
       ],
       "aiTags": [
         "法國",
@@ -477,7 +2336,7 @@
       "id": "fd47ccdf3fbf5d761",
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
-      "title": "美軍在東太平洋打擊販毒船 船上三名倖存者獲救",
+      "title": "美軍在東太平洋打擊販毒船 船上三人獲救",
       "summary": "美軍在東太平洋打擊一艘販毒船，船上三名倖存者獲救。 美軍南方司令部表示，美軍西半球聯合特遣部隊星期五對一艘在東太平洋既定販毒路線上的船隻，實施打擊，三名毒品恐怖份子倖存，南方司令部隨後通知海岸警衛隊搜救。 《華爾街日報》引述美國和哥倫比亞官員說，三名倖存者被附近一艘商船救起，及後轉移至美國海岸警衛隊的巡邏艦。海岸警衛隊證實，三人已被轉移至艦上，將會與哥倫比亞方面協調移交工作。 編輯：許敬軒",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882187-20261220.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882187_1_M_20261220055131.jpg",
@@ -486,11 +2345,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "美軍",
-        "販毒船",
-        "東太平洋",
-        "哥倫比亞"
+        "國際"
       ],
       "aiTags": [
         "美軍",
@@ -516,11 +2371,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "北韓",
-        "金正恩",
-        "勞動黨",
-        "中央委員會"
+        "國際"
       ],
       "aiTags": [
         "北韓",
@@ -545,11 +2396,7 @@
       "category": "tech",
       "language": "en",
       "tags": [
-        "科技",
-        "沙丘第三部",
-        "科幻",
-        "電影",
-        "影評"
+        "科技"
       ],
       "aiTags": [
         "沙丘第三部",
@@ -575,10 +2422,7 @@
       "language": "en",
       "tags": [
         "香港",
-        "國際",
-        "城市發展",
-        "經濟",
-        "社會"
+        "國際"
       ],
       "aiTags": [
         "香港",
@@ -605,12 +2449,7 @@
       "tags": [
         "科技",
         "創業",
-        "AI",
-        "紐約",
-        "監控定價",
-        "隱私",
-        "消費者保護",
-        "科技政策"
+        "AI"
       ],
       "aiTags": [
         "紐約",
@@ -637,12 +2476,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "沙特阿拉伯",
-        "也門",
-        "胡塞武裝",
-        "紅海",
-        "港口"
+        "國際"
       ],
       "aiTags": [
         "沙特阿拉伯",
@@ -668,12 +2502,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "美國",
-        "太平洋",
-        "海上打擊",
-        "毒品走私",
-        "搜救"
+        "國際"
       ],
       "aiTags": [
         "美國",
@@ -699,13 +2528,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "盧比奧",
-        "索馬利",
-        "美國",
-        "移民",
-        "遣返",
-        "外交"
+        "國際"
       ],
       "aiTags": [
         "盧比奧",
@@ -732,12 +2555,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "古巴",
-        "美國",
-        "狄亞斯－卡內爾",
-        "軍事衝突",
-        "外交"
+        "國際"
       ],
       "aiTags": [
         "古巴",
@@ -764,11 +2582,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "本地",
-        "季候風",
-        "強烈信號",
-        "天氣",
-        "風速"
+        "本地"
       ],
       "aiTags": [
         "香港",
@@ -794,12 +2608,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "以色列",
-        "約旦河西岸",
-        "軍事行動",
-        "交通限制",
-        "安全"
+        "國際"
       ],
       "aiTags": [
         "以色列",
@@ -826,12 +2635,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "以色列",
-        "內塔尼亞胡",
-        "艾森科特",
-        "政治抗議",
-        "族群衝突"
+        "國際"
       ],
       "aiTags": [
         "以色列",
@@ -841,37 +2645,6 @@
         "族群衝突"
       ],
       "aiBrief": "以色列新政府遭右翼抗議，內塔尼亞胡呼籲民眾以議會與街頭行動抵抗。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f70d201f1ee21c8d9",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Watkins attracting Premier League interest - Sunday's gossip",
-      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
-      "publishedAt": "2026-12-19T20:47:37.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "轉會",
-        "曼聯",
-        "利物浦"
-      ],
-      "aiTags": [
-        "足球",
-        "英超",
-        "轉會",
-        "曼聯",
-        "利物浦"
-      ],
-      "aiBrief": "英超轉會傳聞聚焦沃特金斯回歸、曼聯左後衛人選及索博斯洛伊去留。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -890,12 +2663,7 @@
       "tags": [
         "科技",
         "創業",
-        "AI",
-        "人工智慧",
-        "航空管制",
-        "美國聯邦航空總署",
-        "安全風險",
-        "吹哨人"
+        "AI"
       ],
       "aiTags": [
         "人工智慧",
@@ -921,13 +2689,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "熱刺",
-        "利物浦",
-        "VAR",
-        "十二碼球"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -954,12 +2716,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英甲",
-        "羅瑟勒姆",
-        "換帥",
-        "史提夫麥克克萊恩"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -985,12 +2742,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "利物浦",
-        "熱刺",
-        "安東尼伊拉奧拉"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -1016,12 +2768,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "網路攻擊",
-        "個資外洩",
-        "西班牙",
-        "鐵路",
-        "資訊安全"
+        "國際"
       ],
       "aiTags": [
         "網路攻擊",
@@ -1048,13 +2795,7 @@
       "language": "en",
       "tags": [
         "香港",
-        "國際",
-        "俄羅斯",
-        "塞爾維亞",
-        "軍情總監局",
-        "爆炸案",
-        "情報",
-        "美國"
+        "國際"
       ],
       "aiTags": [
         "俄羅斯",
@@ -1081,12 +2822,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "利物浦",
-        "托特納姆熱刺",
-        "加克波"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -1113,12 +2849,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "人工智慧",
-        "國際治理",
-        "外交",
-        "王毅",
-        "安全"
+        "國際"
       ],
       "aiTags": [
         "人工智慧",
@@ -1144,12 +2875,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "英國政治",
-        "王室",
-        "國會改革",
-        "政治簡報",
-        "國王查爾斯"
+        "國際"
       ],
       "aiTags": [
         "英國政治",
@@ -1177,12 +2903,7 @@
       "tags": [
         "科技",
         "創業",
-        "AI",
-        "人工智慧",
-        "Anthropic",
-        "模型安全",
-        "研究限制",
-        "反壟斷"
+        "AI"
       ],
       "aiTags": [
         "人工智慧",
@@ -1208,12 +2929,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "葉門",
-        "胡塞武裝",
-        "沙烏地阿拉伯",
-        "紅海",
-        "軍事衝突"
+        "國際"
       ],
       "aiTags": [
         "葉門",
@@ -1239,12 +2955,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "Spotify",
-        "數位隱私",
-        "音樂串流",
-        "個人資料",
-        "行銷"
+        "國際"
       ],
       "aiTags": [
         "Spotify",
@@ -1270,12 +2981,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "考文垂",
-        "伯明翰",
-        "薩卡莫托"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -1301,12 +3007,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "紐卡素",
-        "布倫特福德",
-        "巴恩斯"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -1332,12 +3033,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英超",
-        "足球",
-        "利茲聯",
-        "富勒姆",
-        "卡爾弗特-劉易文"
+        "體育"
       ],
       "aiTags": [
         "英超",
@@ -1363,12 +3059,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英超",
-        "足球",
-        "曼徹斯特城",
-        "赫爾城",
-        "哈蘭德"
+        "體育"
       ],
       "aiTags": [
         "英超",
@@ -1395,12 +3086,7 @@
       "language": "en",
       "tags": [
         "財經",
-        "商業",
-        "金融",
-        "債券",
-        "對沖基金",
-        "人工智慧",
-        "企業債"
+        "商業"
       ],
       "aiTags": [
         "金融",
@@ -1426,12 +3112,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "英超",
-        "足球",
-        "利物浦",
-        "熱刺",
-        "加克波"
+        "國際"
       ],
       "aiTags": [
         "英超",
@@ -1457,12 +3138,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "倫敦",
-        "阿拉伯語",
-        "語言文化",
-        "社會",
-        "移民"
+        "國際"
       ],
       "aiTags": [
         "倫敦",
@@ -1489,11 +3165,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "本地",
-        "北京",
-        "述職",
-        "李家超",
-        "一國兩制"
+        "本地"
       ],
       "aiTags": [
         "香港",
@@ -1519,12 +3191,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "奈及利亞",
-        "選舉",
-        "卡諾州",
-        "政治",
-        "提努布"
+        "國際"
       ],
       "aiTags": [
         "奈及利亞",
@@ -1543,7 +3210,7 @@
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
       "title": "法國周末再有示威抗議生活成本高漲 至少660人被捕",
-      "summary": "法國全國多處星期六再有示威，抗議生活成本高漲，部分演變成警民衝突，警方發射催淚氣體驅散，內政部長努內茲表示，至少660人被捕。 內政部估計，全國共有73000人上街，其中巴黎有5500人，當局部署7萬名警員和安保人員維持秩序。雖然未傳出嚴重暴力或搶劫事件，但在馬賽、里昂等城市，都有幾十至幾百人規模的民眾遊行。 自10月17日的示威演變成騷亂以來，法國一直處於高度戒備狀態，雖然近期參與抗議的人數大幅減少，但努內茲日前表示，有人號召民眾周末再次干擾巴黎、里昂、馬賽等地的公共生活，加上臨近聖誕，當局已做好應對的準備，巴黎很多商店與銀行以木板封住櫥窗。 路透社報",
+      "summary": "法國全國多處星期六再有示威，抗議生活成本高漲，部分演變成警民衝突，警方發射催淚氣體驅散，內政部長努內茲表示，至少660人被捕。 內政部估計，全國共有73000人上街，其中巴黎有5500人，當局部署7萬名警員和安保人員維持秩序。雖然未傳出嚴重暴力或搶劫事件，但在馬賽、里昂等城市，都有幾十至幾百人規模的民眾遊行。 自10月17日的示威演變成騷亂以來，法國一直處於高度戒備狀態，雖然近期參與抗議的人數大幅減少，但努內茲日前表示，有人號召民眾周末再次干擾巴黎、里昂、馬賽等地的公共生活，加上臨近聖誕，當局已做好應對準備，巴黎很多商店與銀行以木板封住櫥窗。 路透社報道",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882180-20261220.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882180_1_M_20261220033240.jpg",
       "publishedAt": "2026-12-19T19:32:37.000Z",
@@ -1551,12 +3218,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "法國",
-        "示威",
-        "生活成本",
-        "警方",
-        "逮捕"
+        "國際"
       ],
       "aiTags": [
         "法國",
@@ -1567,35 +3229,6 @@
       ],
       "aiBrief": "法國多地示威抗議生活成本上漲，警方驅散人群，至少660人被捕。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fe3b344ff283fbb4d",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797708524.jpg?resize=1620%2C1080&quality=80",
-      "publishedAt": "2026-12-19T19:28:57.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際",
-        "加薩",
-        "教會",
-        "和平",
-        "人權"
-      ],
-      "aiTags": [
-        "加薩",
-        "教會",
-        "和平",
-        "人權"
-      ],
-      "aiBrief": "耶路撒冷拉丁宗主教訪加薩，呼籲國際社會採取行動，推動正義與和平。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -1612,11 +3245,7 @@
       "language": "zh-Hant",
       "tags": [
         "體育",
-        "香港",
-        "英超",
-        "利物浦",
-        "熱刺",
-        "足球"
+        "香港"
       ],
       "aiTags": [
         "英超",
@@ -1641,11 +3270,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "橄欖球",
-        "聯盟錦標賽",
-        "萊因斯特",
-        "格拉斯哥"
+        "體育"
       ],
       "aiTags": [
         "橄欖球",
@@ -1670,11 +3295,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英超",
-        "利物浦",
-        "熱刺",
-        "球員評分"
+        "體育"
       ],
       "aiTags": [
         "英超",
@@ -1699,11 +3320,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英冠",
-        "諾威治",
-        "狼隊",
-        "克萊門特"
+        "體育"
       ],
       "aiTags": [
         "英冠",
@@ -1728,11 +3345,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "法國",
-        "抗議",
-        "警方法院",
-        "生活成本"
+        "國際"
       ],
       "aiTags": [
         "法國",
@@ -1758,12 +3371,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "俄羅斯",
-        "烏克蘭",
-        "美國",
-        "三方談判",
-        "外交"
+        "國際"
       ],
       "aiTags": [
         "俄羅斯",
@@ -1789,12 +3397,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英超",
-        "富勒姆",
-        "利茲聯",
-        "裁判",
-        "爭議"
+        "體育"
       ],
       "aiTags": [
         "英超",
@@ -1820,11 +3423,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "蘇格蘭",
-        "嘉年華",
-        "遊樂設施事故",
-        "公共安全"
+        "國際"
       ],
       "aiTags": [
         "蘇格蘭",
@@ -1833,35 +3432,6 @@
         "公共安全"
       ],
       "aiBrief": "格拉斯哥室內嘉年華發生遊樂設施事故，三人受傷後停辦至冬季結束。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "feb64d480d5097cb7",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-      "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news ema",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "imageUrl": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
-      "publishedAt": "2026-12-19T19:00:45.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際",
-        "塔斯馬尼亞",
-        "古松年輪",
-        "氣候變遷",
-        "科學研究"
-      ],
-      "aiTags": [
-        "塔斯馬尼亞",
-        "古松年輪",
-        "氣候變遷",
-        "科學研究"
-      ],
-      "aiBrief": "研究以古松年輪重建兩千年夏季氣溫，顯示近數十年升溫前所未有。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -1879,11 +3449,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "法國",
-        "生活成本",
-        "示威抗議",
-        "警民衝突"
+        "國際"
       ],
       "aiTags": [
         "法國",
@@ -1908,11 +3474,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "蘇格蘭足球",
-        "格拉斯哥流浪",
-        "金玟秀",
-        "聯賽杯"
+        "體育"
       ],
       "aiTags": [
         "蘇格蘭足球",
@@ -1921,35 +3483,6 @@
         "聯賽杯"
       ],
       "aiBrief": "金玟秀加盟格拉斯哥流浪後漸露鋒芒，並在聯賽杯決賽攻入精彩進球。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7cd9b718b6adb786",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
-      "publishedAt": "2026-12-19T18:46:10.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育",
-        "英超",
-        "曼徹斯特城",
-        "唐納魯馬",
-        "守門員"
-      ],
-      "aiTags": [
-        "英超",
-        "曼徹斯特城",
-        "唐納魯馬",
-        "守門員"
-      ],
-      "aiBrief": "唐納魯馬再度出現致命失误，本季已五次直接導致失球，引發曼城的守門員憂慮。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -1990,11 +3523,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英女超",
-        "倫敦城",
-        "阿斯頓維拉",
-        "瑪麗·厄普斯"
+        "體育"
       ],
       "aiTags": [
         "英女超",
@@ -2019,11 +3548,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "英女超",
-        "車路士",
-        "白禮頓",
-        "連續不敗"
+        "體育"
       ],
       "aiTags": [
         "英女超",
@@ -2048,12 +3573,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "烏克蘭",
-        "基輔",
-        "汽車炸彈",
-        "俄烏戰爭",
-        "情治"
+        "國際"
       ],
       "aiTags": [
         "烏克蘭",
@@ -2079,12 +3599,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "厄瓜多",
-        "強降雨",
-        "洪災",
-        "聖嬰現象",
-        "災難"
+        "國際"
       ],
       "aiTags": [
         "厄瓜多",
@@ -2111,11 +3626,7 @@
       "language": "en",
       "tags": [
         "財經",
-        "商業",
-        "建築設計",
-        "辦公室",
-        "市場預測",
-        "Gensler"
+        "商業"
       ],
       "aiTags": [
         "建築設計",
@@ -2125,6 +3636,36 @@
       ],
       "aiBrief": "Gensler預測2027年辦公室需求將回升，設計業迎來复苏機會。",
       "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff8640f166172ed56",
+      "sourceId": "s9",
+      "sourceName": "Yahoo 新聞 · 香港",
+      "title": "天氣｜寒冷天氣警告生效 今晨錄10.3度創入冬新低 大帽山低至1.4度",
+      "summary": "強烈冬季季候風吹襲廣東沿岸，本港今日（20日）天氣顯著轉冷，寒冷天氣警告現正生效。天文台尖沙咀總部今晨（截至上午6時30分曾錄得10.4度）最低氣溫進一步跌至10.3度，創下入冬以來最低紀錄，新界高地大帽山更錄得1.4度低溫。天文台於清晨5時45分發出特別天氣提示，指出受強烈冬季季候風影響，本港風勢頗大，今明兩日早晚寒冷，市區最低氣溫約10度，新界部分地區嚴寒，高地氣溫更有機會接近冰點。當局呼籲市民注意保暖，並多加關顧長者及慢性病患者；若計劃前往高地或空曠地方活動，亦須提防風寒效應及天氣變化。",
+      "url": "https://hk.news.yahoo.com/%E5%A4%A9%E6%B0%A3-%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3%E8%AD%A6%E5%91%8A%E7%94%9F%E6%95%88-%E4%BB%8A%E6%99%A8%E9%8C%8410-3%E5%BA%A6%E5%89%B5%E5%85%A5%E5%86%AC%E6%96%B0%E4%BD%8E-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E4%BD%8E%E8%87%B31-023000836.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/18f54ad2f539986d6954bafa5f10d4fc99b862ee2b0f9fe79cf8522d16348936/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fam730_578%2Fdd759b057e1ec27794c968c3ae124a3c.jpg",
+      "publishedAt": "2026-12-19T18:30:00.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "天氣",
+        "寒冷天氣警告",
+        "強烈季候風",
+        "大帽山"
+      ],
+      "aiTags": [
+        "香港",
+        "天氣",
+        "寒冷天氣警告",
+        "強烈季候風",
+        "大帽山"
+      ],
+      "aiBrief": "香港今晨氣溫降至10.3度創入冬新低，大帽山僅錄得1.4度。",
+      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -2141,11 +3682,7 @@
       "language": "en",
       "tags": [
         "財經",
-        "市場",
-        "美股",
-        "華爾街",
-        "市場波動",
-        "投資策略"
+        "市場"
       ],
       "aiTags": [
         "美股",
@@ -2171,11 +3708,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "本地",
-        "季候風",
-        "強烈信號",
-        "長洲",
-        "天文台"
+        "本地"
       ],
       "aiTags": [
         "香港",
@@ -2202,13 +3735,7 @@
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際",
-        "羅馬尼亞",
-        "俄羅斯",
-        "黑海",
-        "無人機",
-        "商船",
-        "航運安全"
+        "國際"
       ],
       "aiTags": [
         "羅馬尼亞",
@@ -2235,12 +3762,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "板球",
-        "英格蘭",
-        "南非",
-        "測試賽",
-        "Harry Brook"
+        "體育"
       ],
       "aiTags": [
         "板球",
@@ -2266,12 +3788,7 @@
       "category": "sport",
       "language": "en",
       "tags": [
-        "體育",
-        "足球",
-        "英超",
-        "曼城",
-        "赫爾城",
-        "Maresca"
+        "體育"
       ],
       "aiTags": [
         "足球",
@@ -2298,11 +3815,7 @@
       "language": "en",
       "tags": [
         "財經",
-        "商業",
-        "彭博",
-        "新聞 quizzes",
-        "風險",
-        "市場知識"
+        "商業"
       ],
       "aiTags": [
         "彭博",
@@ -2312,37 +3825,6 @@
       ],
       "aiBrief": "彭博推出風險挑戰型週報新聞測驗，結合時事知識與判斷信心。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fe9f50a4ef898e3e4",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-19T18:04:30.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際",
-        "中國",
-        "電影",
-        "沙丘",
-        "達賴喇嘛",
-        "審批"
-      ],
-      "aiTags": [
-        "中國",
-        "電影",
-        "沙丘",
-        "達賴喇嘛",
-        "審批"
-      ],
-      "aiBrief": "《沙丘》第三部因服裝被指受達賴喇嘛啟發，取消中國首映及提前放映。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -2395,32 +3877,6 @@
         "科技"
       ],
       "aiBrief": "Xteink X4 Classic小巧便攜，但應用商店仍可能分散閱讀注意力。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f056d7d9f9b0c44ef",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "summary": "About 48m people lived in food-insecure households in the US, according to 2024 data from the US Department of Agriculture.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/sade-and-husband-fax-1796871507.jpeg?resize=1600%2C1080",
-      "publishedAt": "2026-12-19T17:52:54.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "美國",
-        "糧食援助",
-        "慈善",
-        "食物不足",
-        "社會"
-      ],
-      "aiBrief": "美國削減食物援助，首都慈善機構面臨需求增加的壓力。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -2557,31 +4013,6 @@
       "junkReason": "屬媒體整理的旅行科技裝備推薦，非單純廣告"
     },
     {
-      "id": "f63135f538409d7f2",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675",
-      "publishedAt": "2026-12-19T17:22:24.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "奈及利亞",
-        "爆炸事故",
-        "拉各斯",
-        "加油站"
-      ],
-      "aiBrief": "奈及利亞拉各斯一座加油站爆炸起火，造成三人受傷並損壞周邊車輛。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": "國際突發事故新聞"
-    },
-    {
       "id": "fb947b44f6e7adafb",
       "sourceId": "s19",
       "sourceName": "Bloomberg Markets",
@@ -2594,10 +4025,7 @@
       "language": "en",
       "tags": [
         "財經",
-        "商業",
-        "Podcast",
-        "川普政策",
-        "Mangione"
+        "商業"
       ],
       "aiTags": [
         "財經",
@@ -2609,58 +4037,6 @@
       "bodyFetched": false,
       "junk": true,
       "junkReason": "財經 podcast 節目宣傳與內容導讀，無完整新聞正文"
-    },
-    {
-      "id": "fffeaed2554315b83",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700813.jpg?resize=1620%2C1080&quality=80",
-      "publishedAt": "2026-12-19T17:20:20.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "加薩",
-        "以色列",
-        "空襲",
-        "平民傷亡",
-        "巴勒斯坦"
-      ],
-      "aiBrief": "以色列空襲加薩民宅，15歲女孩與母親遇難，另有兩名男孩在踢球時死亡。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": "國際戰事與平民傷亡報導"
-    },
-    {
-      "id": "fc1dbcbceb471f1a5",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700703.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-19T17:19:35.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "葉門",
-        "沙烏地阿拉伯",
-        "荷台斯",
-        "空襲",
-        "能源設施"
-      ],
-      "aiBrief": "沙烏地主導的聯軍襲擊薩那瓦斯燃料設施，胡塞武裝則攻擊沙國發電站。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": "國際軍事衝突新聞"
     },
     {
       "id": "f48cb7c34cc3f9227",
@@ -2767,36 +4143,10 @@
       "junkReason": ""
     },
     {
-      "id": "f8a1a668ee9442eae",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "summary": "Protesters gathered at Israel’s London embassy to protest Israel&#039;s amended death penalty law.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-19T16:46:55.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "以色列",
-        "巴勒斯坦",
-        "死刑",
-        "倫敦",
-        "抗議"
-      ],
-      "aiBrief": "巴勒斯坦囚犯支持者在倫敦以色列使館外抗議修訂死刑法。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f14be34f66d1e29b1",
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
-      "title": "劍橋校監涉嚴重不當行為指控受查 承認曾雙方合意親吻成年男學生",
+      "title": "劍橋校監受查已暫停部分職責 稱願為失誤承責但否認作出不當行為",
       "summary": "英國劍橋大學校監、前文化大臣冼敏治，因為過往涉及的嚴重不當行為指控接受調查，已暫停履行部分職責。 劍橋大學及下屬彭布羅克學院在聲明中指出，今年4月收到對冼敏治在擔任彭布羅克學院院長期間的投訴，涉及師生之間的嚴重不當行為，以及違反學院行為準則等，校方5月啟動獨立調查，並在10月收到調查結果，校方極度重視有關指控，為確保程序公平，暫時不會再作評論。 冼敏治向《每日電訊報》承認，2018年曾經與一名成年男研究生，有一次雙方合意的親吻，並感到後悔，願意為判斷上的失誤承擔全部責任，但否認對學生或其他人作出不當行為，不認為事件影響自己擔任校監的能力，亦不足以構成免職",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882171-20261220.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882171_1_M_20261220002253.jpg",
@@ -2843,6 +4193,37 @@
       ],
       "aiBrief": "寒冷警告與強烈季候風生效，市區最低降至約10度，高地或近冰點。",
       "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2ed4bb8e07a88b19",
+      "sourceId": "s4",
+      "sourceName": "香港政府新聞網",
+      "title": "匯集警賢 學院啟航",
+      "summary": "全球警務挑戰瞬息萬變，跨地區合作和交流成為提升執法能力的重要手段。 香港國際警務學院 上月成立，憑藉香港警隊的豐厚實戰經驗，統籌20多個免費警務課程，吸引各地執法人員來港學習交流。 指揮課程 精益求精 黃睫澎是新加坡警察部隊馬林百列鄰里警局地面應對部隊隊長，剛晉升為團隊領袖的他在上司建議下，報讀學院的初級指揮課程，專程赴港學習，精益求精。 課程其中一天，黃睫澎到香港警務處爆炸品處理課考察，觀看示範並了解不同炸藥的性能。 「作為處理緊急情況的前線部隊隊長，這次現場示範使我獲益良多，讓我掌握在各種情況下應注意的事項，以及如何作出評估。」 為期八天的課程，除涵",
+      "url": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_123705_346.html",
+      "imageUrl": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_123705_346/images/20261218124812390.JPG",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "政府",
+        "警務",
+        "國際合作",
+        "培訓",
+        "科技罪案"
+      ],
+      "aiTags": [
+        "香港",
+        "警務",
+        "國際合作",
+        "培訓",
+        "科技罪案"
+      ],
+      "aiBrief": "香港國際警務學院推出免費課程，推動各地警隊交流並提升跨境執法能力。",
+      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -2920,32 +4301,6 @@
         "約瑟夫・魯特"
       ],
       "aiBrief": "魯特攻上148分未出局，率英格蘭在首場測試賽第三天取得明顯優勢。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7affedbc755bc6ea",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1-1797688331.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-19T15:45:05.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "以色列",
-        "黎巴嫩",
-        "真主黨",
-        "聯合國",
-        "無人機攻擊"
-      ],
-      "aiBrief": "以色列空襲黎南車輛造成兩死，聯合國維和人員同時準備撤離。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -3084,58 +4439,6 @@
       "junkReason": ""
     },
     {
-      "id": "f718aa5191827cab6",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-19T15:11:58.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "以色列",
-        "巴勒斯坦",
-        "約旦河西岸",
-        "加薩",
-        "軍事行動"
-      ],
-      "aiBrief": "以色列在約旦河西岸展開大規模行動，加薩空襲亦造成多人死亡。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3bff40591dd3b9a3",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b269795-1797691285.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-19T15:11:18.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "美國",
-        "軍人",
-        "預測市場",
-        "內線交易",
-        "司法審訊"
-      ],
-      "aiBrief": "美軍士兵利用機密押注委內瑞拉局勢，電線欺詐罪成，其餘指控獲判無罪。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f92a4fa3e5a9684d9",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -3211,32 +4514,6 @@
         "臨床試驗"
       ],
       "aiBrief": "英國NHS將試驗居家戒酒方案，讓五百名酒精依賴者接受遠端監測與照護。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc98041fe7a97af72",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
-      "summary": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “ Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selli",
-      "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
-      "imageUrl": "https://i.guim.co.uk/img/media/b3dfdee6260e628b294b7a0bed7d4b3fba31502e/0_0_4317_3454/master/4317.jpg?width=140&quality=85&auto=format&fit=max&s=4b0fc20b02a934db8f4ef42c24307353",
-      "publishedAt": "2026-12-19T15:00:39.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "英國",
-        "BBC",
-        "公共廣播",
-        "資費爭議",
-        "媒體政治"
-      ],
-      "aiBrief": "英國圍繞BBC經費與特許條例的爭議，引發媒體政治口水戰。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -3350,32 +4627,6 @@
       "junkReason": ""
     },
     {
-      "id": "fa7b31bab3f3eaae1",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Liverpool 2-1 Tottenham Hotspur: Premier League",
-      "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b26c27765-1797702263.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-19T14:30:00.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "足球",
-        "英超",
-        "利物浦",
-        "托特納姆熱刺",
-        "賽事直播"
-      ],
-      "aiBrief": "英超利物浦對托特納姆熱刺賽事提供即時賽況、前瞻與文字 commentary。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f35ad4d664d6dc86c",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -3399,32 +4650,6 @@
       ],
       "aiBrief": "WHO主管赴剛果東部推動停火，但暴力事件持續阻礙伊波拉疫情控制。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ffbc8d639dbf15e0e",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-      "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Photo-5-1797116203-rotated.jpeg?resize=1200%2C675",
-      "publishedAt": "2026-12-19T14:28:08.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "麻將",
-        "年輕人",
-        "美國潮流",
-        "社交活動",
-        "線上教學"
-      ],
-      "aiBrief": "美國年輕人重拾麻將，透過牌局增進線下互動並擺脫手機生活。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -3482,31 +4707,6 @@
       "junkReason": ""
     },
     {
-      "id": "f885cbb0b8be733ce",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797689222.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-19T14:07:34.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "俄烏戰爭",
-        "札波羅熱",
-        "空襲",
-        "兒童傷亡"
-      ],
-      "aiBrief": "俄軍空襲烏克蘭札波羅熱，擊斃一名五歲女童並傷及三人。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fa2efc85c215dbb54",
       "sourceId": "s19",
       "sourceName": "Bloomberg Markets",
@@ -3556,32 +4756,6 @@
         "科研資助"
       ],
       "aiBrief": "Claude提出數萬個生物學猜想，Anthropic將撥最多1億美元資助實驗驗證。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3745436818d53816",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a <a href=\"https://ww",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "imageUrl": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a3e6dd33301233859d0d5ff3dc45ed80",
-      "publishedAt": "2026-12-19T14:00:38.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "澳洲",
-        "打工度假",
-        "英國年輕人",
-        "移民政策",
-        "签证延宕"
-      ],
-      "aiBrief": "澳洲收緊移民政策並延審打工度假簽證，令大批英國青年陷於停滯。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -4401,30 +5575,6 @@
       "junkReason": ""
     },
     {
-      "id": "fff5ae638b671acb7",
-      "sourceId": "s8",
-      "sourceName": "BBC 中文",
-      "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
-      "summary": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
-      "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "publishedAt": "2026-12-19T11:52:35.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "繁中"
-      ],
-      "aiTags": [
-        "國際",
-        "繁中"
-      ],
-      "aiBrief": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fe3fdd9e4abf8feb3",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -4985,12 +6135,7 @@
       "category": "world",
       "language": "en",
       "tags": [
-        "國際",
-        "人工智慧",
-        "OpenAI",
-        "Anthropic",
-        "模型安全",
-        "訴訟"
+        "國際"
       ],
       "aiTags": [
         "人工智慧",
@@ -5167,33 +6312,6 @@
       "junkReason": "政府活動及政策宣傳公告"
     },
     {
-      "id": "fb954dd78c1c5947e",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "再有駐日本沖繩美軍涉嫌酒駕被捕",
-      "summary": "日本共同社報道，沖繩縣警方凌晨拘捕一名涉嫌酒後駕駛的駐沖繩美軍士兵。 警方說，這名29歲的美軍駕車經過警方檢查站時，被驗出酒精呼氣測試超標。車上還有另一名美軍士兵。 本月以來，已有至少兩名駐沖繩美軍涉嫌酒駕被捕。警方本月6日拘捕一名涉嫌酒後駕駛的美國海軍陸戰隊士兵。 日本媒體報道，駐日美軍日前宣佈，原則上禁止所有駐日美軍，每日零時至凌晨5時在基地外飲酒，規定已於本月7日中午起生效。 編輯：方潤南",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882154-20261219.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882154_1_M_20261219171342.jpg",
-      "publishedAt": "2026-12-19T09:13:42.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "沖繩",
-        "美軍",
-        "酒駕",
-        "被捕",
-        "駐日美軍"
-      ],
-      "aiBrief": "一名駐沖繩美軍士兵因涉嫌酒駕被捕，本月同類個案至少兩宗。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f827214eb34a5a2ae",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -5213,54 +6331,6 @@
         "台灣"
       ],
       "aiBrief": "七個AI代理人用真實資金經營公司12天，總營收96美元。若AI能自主締約、作成經營決策，交易歸屬、契約效力與董事責任都需現行法律回答，《人工智慧基本法》的兩年調適期正是檢視時機。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f31aeb705ae8b8fdd",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Minors among 79 arrested in 3-day Hong Kong anti-triad operation",
-      "summary": "Hong Kong police have arrested 79 people, including minors as young as 11, in a three-day crackdown on violent crime and triad-related activities. The force said on Saturday that its organised crime and triad bureau carried out the operation across the city from Wednesday to Frid",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378705/minors-among-79-arrested-3-day-hong-kong-anti-triad-operation",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/417f7169-88d5-4450-8552-aa8991e2f289_a79e2b1e.jpg?itok=TicSp4_X&v=1797670695",
-      "publishedAt": "2026-12-19T08:58:25.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Hong Kong police have arrested 79 people, including minors as young as 11, in a three-day crackdown on violent crime and",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3e5b7bc13e095129",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "天文台：冷鋒已橫過廣東沿岸 本港下午氣溫普遍較昨日低5至7度",
-      "summary": "寒冷天氣警告及強烈季候風信號現正生效。天文台表示，一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風及雲雨帶正影響該區。本港下午各區氣溫普遍較昨日低5至7度。 天文台在特別天氣提示表示，明日及星期一早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，市民請注意保暖，並關顧長者及慢性病患者。 由於風勢頗大，高地及空曠地方風寒效應明顯，市民特別是進行戶外活動的人士請留意天氣變化，注意安全及天文台發出的天氣警告及提示信息。 編輯：任順熙",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882152-20261219.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T08:43:12.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "寒冷天氣警告及強烈季候風信號現正生效。天文台表示，一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風及雲雨帶正影響該區。本港下午各區氣溫普遍較昨日低5至7度。 天文台在特別天氣提示表示，明日及星期一早晚寒冷，市區最低氣溫在10、11度左右，新",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5290,294 +6360,6 @@
       "junkReason": ""
     },
     {
-      "id": "f3c5492ea35cc33a2",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Is China’s meme culture doomed to be lost in translation?",
-      "summary": "On Chinese social media, the act of answering a sensible question with an irrelevant reply has a name: yidu luanhui, or “read and reply at random”. A family chat can suddenly become a game. Elsewhere online, sharks wearing trainers chant mock Italian, and singing heads emerge fro",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378542/chinas-meme-culture-doomed-be-lost-translation",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/c258881e-e531-4742-9900-33426ab534d2_86a28710.jpg?itok=QfB_wrtQ&v=1797559783",
-      "publishedAt": "2026-12-19T08:30:05.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "On Chinese social media, the act of answering a sensible question with an irrelevant reply has a name: yidu luanhui, or",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3ae7224098acd1af",
-      "sourceId": "s12",
-      "sourceName": "unwire.hk",
-      "title": "日本FamilyMart影印App遭入侵 36萬件印刷資料疑外洩",
-      "summary": "日本 FamilyMart（全家便利店）周四（18 日）公布，店內多功能影印機的手機列印服務「Famima N [&#8230;]",
-      "url": "https://unwire.hk/2026/12/19/japan-familymart-network-print-app-data-leak/tech-secure",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T08:20:46.000Z",
-      "category": "tech",
-      "language": "zh-Hant",
-      "tags": [
-        "科技",
-        "香港"
-      ],
-      "aiTags": [
-        "科技",
-        "香港"
-      ],
-      "aiBrief": "日本 FamilyMart（全家便利店）周四（18 日）公布，店內多功能影印機的手機列印服務「Famima N [&#8230;]",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f89b1609187a2c2c2",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "14歲少女離開隆亨邨住所後懷疑失蹤 警方呼籲提供資料",
-      "summary": "一名14歲少女離開隆亨邨住所後懷疑失蹤，警方呼籲提供資料。 警方表示，14歲少女楊芯蕎本月13日上午離開其位於隆亨邨的住所後失蹤，其家人昨日向警方報案。 少女身高約1.6米，體重約55公斤，中等身材。她最後露面時身穿淺色長袖外套、白色短褲、白色鞋，及攜有一個黑色斜孭袋。 編輯：任順熙",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882149-20261219.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T08:11:32.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "一名14歲少女離開隆亨邨住所後懷疑失蹤，警方呼籲提供資料。 警方表示，14歲少女楊芯蕎本月13日上午離開其位於隆亨邨的住所後失蹤，其家人昨日向警方報案。 少女身高約1.6米，體重約55公斤，中等身材。她最後露面時身穿淺色長袖外套、白色短褲、",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdf4ad1bec3a773b4",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Why Turkey and Central Asia are joining a US-backed route around Russia and Iran",
-      "summary": "Turkey and Central Asia’s two largest economies have joined a US-backed transport corridor meant to end three decades of war in the South Caucasus – a move analysts say could transform the politics and economics of a landlocked region long dominated by Russia. Turkish President R",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/c2da61bc-50a4-417e-a782-8eb42dca73d9_114f197e.jpg?itok=9lhx79DH&v=1797654024",
-      "publishedAt": "2026-12-19T08:00:13.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Turkey and Central Asia’s two largest economies have joined a US-backed transport corridor meant to end three decades of",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa2a554507be67d08",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
-      "summary": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui",
-      "url": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/010c6c24-c790-4e60-8fd5-f3245a7acac9_f4e70e87.jpg?itok=lVTyGhag&v=1797598336",
-      "publishedAt": "2026-12-19T08:00:11.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted atte",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ffa1ce799e248792d",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
-      "summary": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, th",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fbeecd7a4abd29d0f",
-      "sourceId": "s12",
-      "sourceName": "unwire.hk",
-      "title": "Excel變遊戲機 瑪利歐賽車等24款遊戲搬入試算表",
-      "summary": "Excel 平日用來計算、統計和整理資料，但在開發者「Just a Spreadsheet」手上，試算表亦可以 [&#8230;]",
-      "url": "https://unwire.hk/2026/12/19/excel-mario-kart-spreadsheet-game-free-demo/software",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T07:56:22.000Z",
-      "category": "tech",
-      "language": "zh-Hant",
-      "tags": [
-        "科技",
-        "香港"
-      ],
-      "aiTags": [
-        "科技",
-        "香港"
-      ],
-      "aiBrief": "Excel 平日用來計算、統計和整理資料，但在開發者「Just a Spreadsheet」手上，試算表亦可以 [&#8230;]",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3e653513f120a8f8",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Singapore unveils first F-35B jet in US under F-16 replacement plan",
-      "summary": "Singapore unveiled the first of 20 F-35 fighter jets it is acquiring at Lockheed Martin’s production facility in Fort Worth, Texas, on Friday. The aircraft is the first of 12 F-35Bs that Singapore is acquiring, alongside eight F-35As, as part of plans to modernise the air force’s",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378703/singapore-unveils-first-f-35b-jet-us-under-f-16-replacement-plan",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/d660741d-0e97-4332-afca-0ff518d2c9b3_5506f0d0.jpg?itok=J2Shvx4r&v=1797666261",
-      "publishedAt": "2026-12-19T07:46:47.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Singapore unveiled the first of 20 F-35 fighter jets it is acquiring at Lockheed Martin’s production facility in Fort Wo",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fbf04e68f13f7f9cf",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
-      "summary": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest monthly growth in the second half of the year, according to the National Energy Administration.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T07:40:51.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest mon",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd9999fc4f94e0651",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "陳國基：建和諧共融社會及推動青年發展成長一直是政府施政重點",
-      "summary": "政務司司長陳國基表示，建立和諧共融的社會，以及推動青年發展成長，一直都是特區政府的施政重點。 陳國基在一個多元共融青少年短片創作比賽頒獎典禮上致辭指，香港是國際大都會，非華裔青年是香港大家庭重要一員，在本港生活、學習、追夢，並為香港這個家的發展作出貢獻，他們的故事，就是香港的故事。 陳國基表示，提到追夢，大家一定會想起香港首位載荷專家黎家盈的故事。她在天宮空間站工作189日之後，凱旋返回地球。她本身是一名警務人員，從香港警察變成太空人，用行動證明，只要有夢想，就可以飛得高、去得遠。 陳國基表示，與黎家盈乘坐同一艘飛船返航的，還有首位進駐中國空間站的外國太",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882147-20261219.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T07:36:33.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "政務司司長陳國基表示，建立和諧共融的社會，以及推動青年發展成長，一直都是特區政府的施政重點。 陳國基在一個多元共融青少年短片創作比賽頒獎典禮上致辭指，香港是國際大都會，非華裔青年是香港大家庭重要一員，在本港生活、學習、追夢，並為香港這個家的",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fad8d13f3ab249232",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "HK$3.3 billion return partly why SHKP-led team won transit system deal: official",
-      "summary": "A financial return of HK$3.3 billion (US$421.3 million) was one of the key reasons the Hong Kong government favoured a Sun Hung Kai Properties-led consortium’s bid over that of rail giant the MTR Corporation for the city’s first elevated smart mass transit system, an official has",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3378702/hk33-billion-return-partly-why-shkp-led-team-won-transit-system-deal-official",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/062023dc-6604-4e93-966e-e7a64bc407d2_915e9010.jpg?itok=ckDTmkSn&v=1797665639",
-      "publishedAt": "2026-12-19T07:34:07.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "A financial return of HK$3.3 billion (US$421.3 million) was one of the key reasons the Hong Kong government favoured a S",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3e6b52542eb7c881",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷",
-      "summary": "香港仔華貴邨華孝樓早上有單位發生火警，並傳出爆炸聲，初步調查指一部在睡房的抽濕機起火，無人受傷，約10人疏散。 警方早上10時50分接報，消防到場，早上約11時將火救熄。 編輯：任順熙",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882146-20261219.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T07:32:51.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "香港仔華貴邨華孝樓早上有單位發生火警，並傳出爆炸聲，初步調查指一部在睡房的抽濕機起火，無人受傷，約10人疏散。 警方早上10時50分接報，消防到場，早上約11時將火救熄。 編輯：任順熙",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f31b746626d5ce69f",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -5602,52 +6384,6 @@
       "junkReason": ""
     },
     {
-      "id": "f2a814e34556b15d4",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-      "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
-      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T07:29:05.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Lo",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f6cbc7a3d4d31b417",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hopes fade for missing Indian miners after blast kills 42",
-      "summary": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion that has killed 42 people. With more than a dozen workers still ‌missing after last",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/def8a51b-c53a-4b7b-96d6-f3c15992273a_f6f55c73.jpg?itok=M_tGjLiX&v=1797664054",
-      "publishedAt": "2026-12-19T07:27:06.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and dam",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f5117d622a7f3c81c",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -5667,60 +6403,6 @@
         "台灣"
       ],
       "aiBrief": "沙國政府債務占GDP的35.6%，主權基金PIF的投資從NEOM、LIV Golf到EA。這些資金能否換成石油以外的產業能力，才是2030願景的考驗。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ff4697472980d5de5",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increas",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "imageUrl": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
-      "publishedAt": "2026-12-19T06:49:56.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "秘魯",
-        "巴拉圭",
-        "山崩",
-        "洪水",
-        "聖嬰現象",
-        "氣候災難"
-      ],
-      "aiBrief": "強烈聖嬰引發秘魯山崩及巴拉圭洪水，造成死傷與逾三萬戶流離失所。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f8ba31323f9f415c8",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "United States approves US$6 billion in arms sales to Israel",
-      "summary": "The White House has approved the sale of US$6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release on Friday, saying that despite being optimis",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/d6235a4d-581c-468d-8ab5-e4d62274cc45_099f1523.jpg?itok=IF8TXqeH&v=1797661860",
-      "publishedAt": "2026-12-19T06:31:38.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "美國",
-        "以色列",
-        "軍售",
-        "國會",
-        "中東局勢"
-      ],
-      "aiBrief": "美國批准向以色列出售價值60億美元武器，据報繞過國會審議程序。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5752,112 +6434,6 @@
       "junkReason": ""
     },
     {
-      "id": "f1bc4003774eb9381",
-      "sourceId": "s12",
-      "sourceName": "unwire.hk",
-      "title": "粵港澳消委會聯合提示 跨境買家電氣體爐認清認證保修",
-      "summary": "廣東省消費者委員會、香港消費者委員會及澳門經科局消委會 12 月 18 日聯合發出消費提示，指不少居民跨境選購 [&#8230;]",
-      "url": "https://unwire.hk/2026/12/19/cross-border-appliance-shopping-hong-kong-ccc-gu/shop_guide",
-      "imageUrl": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_cross-border-appliance-shopping-hong-kong-ccc-gu.png",
-      "publishedAt": "2026-12-19T06:10:55.000Z",
-      "category": "tech",
-      "language": "zh-Hant",
-      "tags": [
-        "科技",
-        "香港"
-      ],
-      "aiTags": [
-        "粵港澳",
-        "消費提示",
-        "家電安全",
-        "氣體爐",
-        "跨境消費"
-      ],
-      "aiBrief": "粵港澳消委會提醒跨境購買家電及氣體爐須核對認證、插頭規格與保修。",
-      "bodyFetched": true,
-      "junk": true,
-      "junkReason": "三地消委會聯合消費提示公告"
-    },
-    {
-      "id": "fdb5c8af4a04b9ceb",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hong Kong issues strong monsoon signal ahead of winter solstice",
-      "summary": "Temperatures in Hong Kong’s urban areas are forecast to fall from Saturday night, reaching as low as 10 degrees Celsius (50 Fahrenheit) on Monday, with even lower readings in the New Territories. The Hong Kong Observatory said an intense winter monsoon would bring cold weather to",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378698/hongkongers-mark-winter-solstice-early-observatory-issues-cold-weather-warning",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/f3d07be4-5dac-4fdd-ae58-28073418765a_4a3d2f4a.jpg?itok=5farrB2Z&v=1797682873",
-      "publishedAt": "2026-12-19T06:07:08.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "冬至",
-        "天文氣",
-        "寒冷天氣"
-      ],
-      "aiBrief": "香港發布寒冷天氣警告，市民因氣溫下降提早慶祝冬至。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f09c72d2882a0e27d",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Brit",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "imageUrl": "https://i.guim.co.uk/img/media/c808798f8dc5a0cf5d9987e32c5c7f36baff4e19/984_0_5120_4098/master/5120.jpg?width=140&quality=85&auto=format&fit=max&s=d359b00a7deea6d176f39a40a7e33a21",
-      "publishedAt": "2026-12-19T06:00:29.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "英國",
-        "瑞典",
-        "移民",
-        "遣返",
-        "無家者"
-      ],
-      "aiBrief": "一名英籍男子被瑞典遣返後在英國露宿，失去原本在瑞典的家庭生活。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f2f86869ee16a003a",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "What will China’s funding of governance research in Africa mean for its soft power?",
-      "summary": "Moving beyond railways, airports and power plants, Beijing is expanding its footprint inside Africa’s public sector through a string of newly launched joint research centres under a 2024 pledge. In October, Chinese and local scholars gathered at South Africa’s National School of",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/3ca0e7ad-a2f2-4789-9779-b33dd27d2051_0592c5b3.jpg?itok=GlrceL7m&v=1797600742",
-      "publishedAt": "2026-12-19T06:00:11.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "中國",
-        "非洲",
-        "治理研究",
-        "軟實力",
-        "公共政策"
-      ],
-      "aiBrief": "中國透過資助非洲治理研究及合辦研究中心，擴大對非洲公共部門的軟實力影響。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "ffe7c00a530ba1688",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -5880,107 +6456,6 @@
       ],
       "aiBrief": "各國加速發展低成本小型模組化核反應爐，但對資負擔方式仍有分歧。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f85ba111d8daa481d",
-      "sourceId": "s13",
-      "sourceName": "The Verge",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "imageUrl": "",
-      "publishedAt": "2026-12-19T05:56:32.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "AI"
-      ],
-      "aiTags": [
-        "人工智慧",
-        "科技",
-        "年度回顧",
-        "AI"
-      ],
-      "aiBrief": "回顧人工智慧年內技術進展，以及各界反對聲浪升高的趨勢。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f53967e8d2f4663d2",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Trump ties future of US troops in South Korea to trade deficit",
-      "summary": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two leaders agreed to continue consultations. Escalating pressure on a key ally before",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/f36033e4-bf11-49e9-b35f-a6989f133246_01fbedaf.jpg?itok=73T2J8kY&v=1797657410",
-      "publishedAt": "2026-12-19T05:18:42.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "美國",
-        "南韓",
-        "美軍",
-        "貿易失衡",
-        "川普"
-      ],
-      "aiBrief": "川普將駐韓美軍的未來與兩國貿易逆差及駐軍成本掛鈎，向李在明施壓。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fb3c5d6655692eafc",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Some rides at AIA Carnival not available after late shipments delay safety tests",
-      "summary": "Some amusement rides at the AIA Carnival to be held at Hong Kong’s Central harbourfront will not be available to the public when it opens on Tuesday, after delayed shipments left insufficient time for safety tests, prompting the organiser to offer redress. The organiser, Great Ch",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378697/some-rides-aia-carnival-not-available-after-late-shipments-delay-safety-tests",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/8ce0b2d3-b95f-4428-84d0-88263315ac71_b1a69d7c.jpg?itok=9nWGHsvv&v=1797664829",
-      "publishedAt": "2026-12-19T05:17:27.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "嘉年華",
-        "遊樂設施",
-        "安全檢測"
-      ],
-      "aiBrief": "AIA嘉年華部分遊樂設施因到貨延誤、安全測試未完成，開幕後暫不開放。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa25473293e0b6737",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, wi",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "imageUrl": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
-      "publishedAt": "2026-12-19T05:00:28.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -6035,34 +6510,6 @@
       "junkReason": ""
     },
     {
-      "id": "f8492988cf1e78fe6",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "李在明訪美晤特朗普 談及貿易與駐韓美軍等議題",
-      "summary": "美國總統特朗普表示，美國對韓國的貿易逆差非常大，同時又向韓國提供基本上免費的軍隊，但美方甚麼也得不到，並不公平，問題必須解決，否則駐韓美軍應該撤離。他又說雙方正努力達成一項協議，既讓美軍繼續駐紮在韓國，又能讓各方都滿意。 韓聯社報道，特朗普與訪美的韓國總統李在明，在佛羅里達州海湖莊園會面時又談及韓朝對話和朝美對話問題。特朗普表示，他與朝鮮相處得非常好，想與朝鮮領袖金正恩安排在明年會面，又說希望無對話過的金正恩與李在明，能夠對話，認為將是一件好事。 李在明說，韓國經濟實力已大幅提升，防衛費支出也達到相當水平，韓方正持續加大防衛費支出。 編輯：羅宇光",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882144-20261219.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882144_1_M_20261219125904.jpg",
-      "publishedAt": "2026-12-19T04:52:55.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "李在明",
-        "特朗普",
-        "韓美",
-        "駐韓美軍",
-        "貿易",
-        "朝鮮"
-      ],
-      "aiBrief": "李在明訪美會晤特朗普，討論貿易逆差、駐韓美軍及朝美對話等議題。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fe801858ff26a2a7b",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -6090,33 +6537,6 @@
       "junkReason": ""
     },
     {
-      "id": "fa463103ae9f19b46",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hong Kong considers HK$50 to HK$60 fee at Po Pin Chau to deter no-shows",
-      "summary": "Hong Kong authorities are considering a peak-season fee of HK$50 to HK$60 (US$6.40 to US$7.70) per person at a popular Unesco geological attraction in Sai Kung, aiming to curb no-shows for pre-booked slots after the city’s first real-name reservation trial led to a 50 per cent dr",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378695/possible-hk50-hk60-charge-po-pin-chau-deter-no-shows-official-says",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0cb243b4-09a4-436b-b8e9-1ee27df96bb9_2b7f952e.jpg?itok=PEBjiRZw&v=1797654739",
-      "publishedAt": "2026-12-19T04:32:28.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "蒲鹽洲",
-        "世界遺產",
-        "收費",
-        "旅遊"
-      ],
-      "aiBrief": "當局考慮於旺季向蒲鹽洲訪客收取每人50至60港元，減少預約後缺席。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f09cb67ceb564e81e",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -6139,59 +6559,6 @@
         "Maduro突襲"
       ],
       "aiBrief": "美軍士兵范戴克因涉及Maduro突襲相關Polymarket下注案，被判電信詐欺罪成立。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f119ed83f58ec71ee",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "陳健波：醫管局重視保障病人私隱 確保科研機構取用數據符合法規",
-      "summary": "醫管局主席陳健波日前提及在保障私隱情況下，研究是否可以將病人資料數據出售予大學作科研用途，醫管局回覆查詢時說，醫管局擁有龐大醫療數據資料庫，過去一向有為科研機構提供匿名化數據，推動醫療健康科研或研發新藥用途。現時醫管局的數據實驗室，載有超過55億組醫療數據。這些數據涵蓋人口特徵、醫院及診所就診紀錄、臨床診斷、手術及其他醫療程序 、藥物及檢查結果等 。 醫管局強調，已按照相關私隱條例的規定，將這些數據匿名化處理，數據中所有病人姓名、身份證號碼及地址電話等個人資料，均已被刪除，因此不會出現泄露私隱的風險。發言人提到，有極為嚴格機制監管科研機構取用醫療數據，向",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882143-20261219.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882143_1_M_20261219123225.jpg",
-      "publishedAt": "2026-12-19T04:27:11.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "醫管局",
-        "病人私隱",
-        "醫療數據",
-        "科研"
-      ],
-      "aiBrief": "醫管局稱提供匿名化病人數據予科研使用，並強調須符合私隱與法律規範。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f09bd2609cc2fda69",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "天文台發出寒冷天氣警告 明天及後天市區最低氣溫約10、11度",
-      "summary": "天文台早上11時45分發出寒冷天氣警告。 天文台同時發出特別天氣提示，表示一道冷鋒正橫過廣東沿岸，受其相關的強烈冬季季候風影響，本港今日天氣轉冷，北風增強及有雨。明日及星期一早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於風勢頗大，高地及空曠地方風寒效應明顯，市民特別是進行戶外活動的人士請留意天氣變化，注意安全及天文台發出的天氣警告及提示信息。 衞生署表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882140-20261219.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882140_1_M_20261219120651.jpg",
-      "publishedAt": "2026-12-19T03:49:37.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "寒冷天氣",
-        "天文台",
-        "氣溫"
-      ],
-      "aiBrief": "天文台發出寒冷天氣警告，明後天市區最低氣溫約10至11度。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -6507,33 +6874,6 @@
       "junkReason": ""
     },
     {
-      "id": "f09562dcd23c526ea",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "內戰中誕生的國民音樂Coupé-Décalé：象牙海岸如何用跳舞對抗焦慮？",
-      "summary": "從阿比讓的露天小餐館出發，用炫耀性消費與集體歡騰，解讀內戰期間誕生的Coupé-Décalé為何在最不安的年代流行，也談它與台灣人愛熱鬧的相通處。",
-      "url": "https://www.thenewslens.com/article/271709",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/47060ba6-c6e9-4f5d-b97d-c175fc21eec1.webp",
-      "publishedAt": "2026-12-18T23:57:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "象牙海岸",
-        "內戰",
-        "音樂文化",
-        "Coupé-Décalé",
-        "社會史"
-      ],
-      "aiBrief": "象牙海岸內戰催生Coupé-Décalé，以舞蹈、炫耀消費與集體歡騰紓解不安。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f481c83b1b73df290",
       "sourceId": "s13",
       "sourceName": "The Verge",
@@ -6556,33 +6896,6 @@
         "科技評論"
       ],
       "aiBrief": "Google Books推出完整Chrome桌面版，補足長期缺乏的Linux閱讀體驗。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f896ddc415611d877",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "移工爭勞權、雇主爭照顧權，週日北車集會雙方訴求一次看",
-      "summary": "家事移工工會為爭取薪資調整與休假權益將舉行集會。雇主方則訴求履行契約與避免照顧空窗。勞動部已允諾研議縮短空窗期措施以回應雇主，惟對移工之薪資與休假訴求，目前尚無具體回應。",
-      "url": "https://www.thenewslens.com/article/271823",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/e1dbbffc-dfaa-4bd1-a9a5-0d667cdfd045.webp",
-      "publishedAt": "2026-12-18T23:46:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "移工",
-        "勞動權",
-        "集會",
-        "照顧責任",
-        "勞資爭議"
-      ],
-      "aiBrief": "家事移工與雇主雙方將在北車集會，分別訴求薪資休假保障、契約履行及避免照顧空窗。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -7365,31 +7678,6 @@
       "junkReason": ""
     },
     {
-      "id": "f0622f88a9236db45",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-      "publishedAt": "2026-12-18T20:14:31.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "Netflix",
-        "世界盃",
-        "體育轉播",
-        "串流媒體"
-      ],
-      "aiBrief": "Netflix以31億英鎊取得2030及2034年男足世界盃轉播權。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f5b96a9b11135268b",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -7514,33 +7802,6 @@
       "junkReason": "活動行事曆與報名推廣公告"
     },
     {
-      "id": "f8633c3452a69d21c",
-      "sourceId": "s32",
-      "sourceName": "CNBC Top News",
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-      "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-18T19:25:48.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "市場"
-      ],
-      "aiTags": [
-        "Amazon",
-        "Zipline",
-        "無人機",
-        "物流",
-        "同日送達"
-      ],
-      "aiBrief": "Amazon與無人機公司Zipline合作，明年將在部分地區推出快速無人機配送。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f9afbe77e57c3890d",
       "sourceId": "s9",
       "sourceName": "Yahoo 新聞 · 香港",
@@ -7655,31 +7916,6 @@
       ],
       "aiBrief": "歐洲採購群鯊無人機，以魚群式通訊保護海底電纜並偵測水雷。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0af9fc4c11ab6d6c",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Dujardin wins record seventh London dressage title",
-      "summary": "Charlotte Dujardin claims a record-breaking seventh dressage World Cup Grand Prix freestyle title at the London International Horse Show.",
-      "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a17/live/ce9920f0-fb0b-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-18T17:55:02.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "馬術",
-        "盛裝舞步",
-        "世界盃",
-        "倫敦"
-      ],
-      "aiBrief": "杜嘉琳在倫敦國際馬展奪得世界盃大獎賽自由演繹賽冠軍，創七度奪冠紀錄。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -7907,32 +8143,6 @@
       ],
       "aiBrief": "AI投資推升商品進口，美國第三季經常帳赤字擴大至3614億美元。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f2d13c6392a468162",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-18T16:35:49.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "足球",
-        "水晶宮",
-        "聯賽杯",
-        "賽程",
-        "球員福利"
-      ],
-      "aiBrief": "水晶宮主帥法蘭克以筆記批評密集賽程，並關注球員福利。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -8318,54 +8528,6 @@
       "junkReason": ""
     },
     {
-      "id": "f96dab241c75c9d8d",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "半藤一利《日本最漫長的一天》：終戰廣播前夕，少壯派軍官政變崩潰的最後一小時",
-      "summary": "1945年8月14日中午到15日正午，《終戰詔書》發布前二十四個小時，二十四幕跌宕起伏的人性劇場。這天是日本最漫長的一天，人類史上最大的悲劇終於畫下句點。",
-      "url": "https://www.thenewslens.com/article/271650",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/79393729-2561-4d89-b78b-c48e9d698dd0.webp",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "國際",
-        "台灣"
-      ],
-      "aiBrief": "1945年8月14日中午到15日正午，《終戰詔書》發布前二十四個小時，二十四幕跌宕起伏的人性劇場。這天是日本最漫長的一天，人類史上最大的悲劇終於畫下句點。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fbdba92f73ad20c23",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "莊錦豪《過河卒子II》：資深醫師談「阿基里斯之踵」與身體的致命警訊",
-      "summary": "全書共分九個篇章，從屢見危及生命的童年到有品質苟活的老年，盼望野人獻曝，有利於讀者在有限的時間和精力內，體驗作者的微言心意，有本事繼續「樂活」下去。",
-      "url": "https://www.thenewslens.com/article/271551",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/0d472bf8-4d26-41ba-b009-a9b0d8afc2e5.webp",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "國際",
-        "台灣"
-      ],
-      "aiBrief": "全書共分九個篇章，從屢見危及生命的童年到有品質苟活的老年，盼望野人獻曝，有利於讀者在有限的時間和精力內，體驗作者的微言心意，有本事繼續「樂活」下去。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f5963e650d6a892f4",
       "sourceId": "s3",
       "sourceName": "香港電台 · 財經",
@@ -8385,28 +8547,6 @@
         "財經"
       ],
       "aiBrief": "在岸人民幣收市報6.70269元兌1美元，較昨日收市價升約96點子，中間價升至6.706元兌1美元，再度轉為較市場預測偏弱45點子。 有市場人士指，美元指數在亞洲時段高位反覆，預料人民幣短期或進入整固格局，但相信調整空間有限。 編輯：宋家樑",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f98d6c7aef3d0d60d",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Purdy powers 49ers past Chargers for seventh straight win",
-      "summary": "Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/830c/live/1e361e70-fad4-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-18T11:21:04.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -9906,31 +10046,6 @@
       "junkReason": ""
     },
     {
-      "id": "f92e787d0f5b6be51",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Russo scores hat-trick as Arsenal thrash Inter",
-      "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
-      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-17T11:53:02.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "足球",
-        "Arsenal",
-        "歐洲女子冠軍聯賽",
-        "Alessia Russo"
-      ],
-      "aiBrief": "Russo上演帽子戲法，Arsenal大勝Inter米蘭，鎖定女子歐冠淘汰賽附加賽席位。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f8fe8bd84d3c7b72f",
       "sourceId": "s15",
       "sourceName": "MIT Technology Review",
@@ -10059,68 +10174,6 @@
       "junkReason": ""
     },
     {
-      "id": "fbd212fda80f434bf",
-      "sourceId": "s18",
-      "sourceName": "BBC Technology",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-      "publishedAt": "2026-12-17T02:23:09.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "Nvidia",
-        "晶片出口",
-        "中國",
-        "商務部",
-        "Lutnick"
-      ],
-      "aiTags": [
-        "Nvidia",
-        "晶片出口",
-        "中國",
-        "商務部",
-        "Lutnick"
-      ],
-      "aiBrief": "美國參議院將質詢商務部長Lutnick，釐清Nvidia晶片流入中國案。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fe7e388c64799fe63",
-      "sourceId": "s18",
-      "sourceName": "BBC Technology",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "publishedAt": "2026-12-17T01:19:32.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "人工智慧",
-        "安全監管",
-        "OpenAI",
-        "Google",
-        "訴訟"
-      ],
-      "aiTags": [
-        "人工智慧",
-        "安全監管",
-        "OpenAI",
-        "Google",
-        "訴訟"
-      ],
-      "aiBrief": "美國四州起訴主要AI業者，要求限制高風險模型並追究模型危害責任。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f05c6801c886ae128",
       "sourceId": "s39",
       "sourceName": "EdSurge",
@@ -10195,30 +10248,6 @@
       "junkReason": ""
     },
     {
-      "id": "ff461236b43117e6a",
-      "sourceId": "s4",
-      "sourceName": "香港政府新聞網",
-      "title": "初創數目續增 企業看好前景",
-      "summary": "香港致力發展成為國際創新科技中心，政府推出多項措施吸引具潛力的創新科技企業落戶香港。 投資推廣署 2026年初創企業統計調查 顯示，香港初創生態圈發展蓬勃，初創企業總數在2026年增至近5,654間，創歷史新高，僱用人數逾二萬。這些企業涵蓋不同行業，其中以金融科技和資訊、電腦及科技領域數目最多。 來自深圳的人形機器人公司看準香港市場機遇，2023年來港上市，成為人形機器人第一股。公司首席品牌官譚旻說︰「在香港成立辦公室可更方便地連接全球市場，這是香港極大的優勢。」 他稱讚本港院校質素上佳，科研基礎全球領先，企業在香港可招攬到全球最優秀的人才。 譚旻又看好",
-      "url": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_152105_625.html",
-      "imageUrl": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_152105_625/images/20261216180817873.JPG",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "政府"
-      ],
-      "aiTags": [
-        "香港",
-        "政府"
-      ],
-      "aiBrief": "香港致力發展成為國際創新科技中心，政府推出多項措施吸引具潛力的創新科技企業落戶香港。 投資推廣署 2026年初創企業統計調查 顯示，香港初創生態圈發展蓬勃，初創企業總數在2026年增至近5,654間，創歷史新高，僱用人數逾二萬。這些企業涵蓋",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f21ea73ff049e151b",
       "sourceId": "s46",
       "sourceName": "報導者",
@@ -10256,10 +10285,7 @@
       "tags": [
         "科技",
         "AI",
-        "學習",
-        "人工智慧",
-        "網路機器人",
-        "科技 newsletter"
+        "學習"
       ],
       "aiTags": [
         "人工智慧",
@@ -10285,10 +10311,7 @@
       "tags": [
         "科技",
         "AI",
-        "學習",
-        "網路機器人",
-        "人工智慧",
-        "網路流量"
+        "學習"
       ],
       "aiTags": [
         "網路機器人",
@@ -10315,11 +10338,7 @@
       "tags": [
         "科技",
         "AI",
-        "學習",
-        "企業IT",
-        "AI基礎設施",
-        "雲端運算",
-        "數位轉型"
+        "學習"
       ],
       "aiTags": [
         "企業IT",
@@ -10394,28 +10413,6 @@
         "香港"
       ],
       "aiBrief": "港珠澳大橋珠海口岸昨傍晚出境往香港及澳門方向懷疑系統故障，出現嚴重擠塞，官網通關訊息顯示「當前時段」是「極為高峰」；出境港澳的車龍長逾500米，候檢時間逾40分鐘；入境珠海方向則暢順。 運輸署亦引述珠海方面表示，大橋珠海口岸往香港方向的車輛",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f25eb9a976bd1a11d",
-      "sourceId": "s9",
-      "sourceName": "Yahoo 新聞 · 香港",
-      "title": "擬修訂私隱條例 資料外洩須48小時內通報 違規最高罰800萬或本地營業額一成",
-      "summary": "本港近月接連發生個人資料外洩事故。政府建議修訂《個人資料(私隱)條例》，引入強制通報機制，規定企業及機構須在察覺資料外洩後48小時內通報，違規最高可罰款800萬元；若機構上一財政年度本地營業額超過8,000萬元，最高罰款為營業額一成。修例亦涵蓋人工智能(AI)自動化決策及資料處理外判商的規管。政制及內地事務局與個人資料私隱專員公署向立法會提交文件透露，截至11月底，私隱專員公署接獲345宗資料外洩事故通報，按年增加53%。單是10月至11月已有128宗，佔全年約37%。部分事故涉及數十萬甚至逾百萬人，亦有個案引發詐騙，10月發生的一宗資料外洩事故更引發5",
-      "url": "https://hk.news.yahoo.com/%E6%93%AC%E4%BF%AE%E8%A8%82%E7%A7%81%E9%9A%B1%E6%A2%9D%E4%BE%8B-%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%A0%8848%E5%B0%8F%E6%99%82%E5%85%A7%E9%80%9A%E5%A0%B1-%E9%81%95%E8%A6%8F%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E6%88%96%E6%9C%AC%E5%9C%B0%E7%87%9F%E6%A5%AD%E9%A1%8D-%E6%88%90-200000970.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港"
-      ],
-      "aiTags": [
-        "香港"
-      ],
-      "aiBrief": "本港近月接連發生個人資料外洩事故。政府建議修訂《個人資料(私隱)條例》，引入強制通報機制，規定企業及機構須在察覺資料外洩後48小時內通報，違規最高可罰款800萬元；若機構上一財政年度本地營業額超過8,000萬元，最高罰款為營業額一成。修例亦",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
