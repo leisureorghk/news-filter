@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:55:49.158Z",
+  "generatedAt": "2026-12-20T15:33:19.156Z",
   "count": 429,
   "target": 700,
   "targetPerCategory": 100,
@@ -27,13 +27,13 @@
   "sourcesOk": 42,
   "sourcesFail": 4,
   "fallbackUsed": 7,
-  "bodyFetchOk": 45,
-  "bodyFetchFail": 35,
+  "bodyFetchOk": 35,
+  "bodyFetchFail": 45,
   "bodyFetchMax": 80,
   "aiOk": 80,
   "aiFail": 0,
-  "junkCount": 15,
-  "bodyFetched": 130,
+  "junkCount": 20,
+  "bodyFetched": 115,
   "errors": [
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
     "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
@@ -52,7 +52,7 @@
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
     "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 100）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 17）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 19）",
     "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
   ],
