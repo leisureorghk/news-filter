@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T19:46:54.834Z",
-  "count": 418,
+  "generatedAt": "2026-12-24T23:54:07.960Z",
+  "count": 403,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 65,
     "world": 100,
     "biz": 69,
-    "tech": 100,
+    "tech": 85,
     "sport": 52,
     "edu": 6,
     "other": 26
@@ -16,14 +16,15 @@
     "hk": 35,
     "world": 0,
     "biz": 31,
-    "tech": 0,
+    "tech": 15,
     "sport": 48,
     "edu": 94,
     "other": 74
   },
-  "bodyFetched": 81,
+  "bodyFetched": 87,
   "junkCount": 1,
   "errors": [
+    "Hacker News: https://hnrss.org/frontpage: fetch failed",
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
     "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
     "體路 Sportsroad: https://www.sportsroad.hk/feed/: HTTP 403",
@@ -41,11 +42,869 @@
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
     "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 100）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 18）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 17）",
     "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
   ],
   "items": [
+    {
+      "id": "fa23ea7970c7b29f2",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Christmas Day warnings issued to avoid dangerous surf on NSW beaches amid windy, wet weather",
+      "summary": "Damaging winds, dangerous surf conditions and abnormally high tides dampen festivities in Australia’s south-east, including Sydney Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from so",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "imageUrl": "https://i.guim.co.uk/img/media/1535ddcd251c768ae536ab3b2e602f545158df99/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=eff6d9f8b34c4a79bfd7da83e972cc17",
+      "publishedAt": "2026-12-24T23:39:50.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Damaging winds, dangerous surf conditions and abnormally high tides dampen festivities in Australia’s south-east, inc",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f588dc34703e4222a",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "summary": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2d92ba288f1-1798148794.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-24T23:37:00.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket frid",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff5ed5631c0bc5956",
+      "sourceId": "s19",
+      "sourceName": "Bloomberg Markets",
+      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+      "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T23:31:33.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "商業"
+      ],
+      "aiTags": [
+        "財經",
+        "商業"
+      ],
+      "aiBrief": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd2adcf3b95653d51",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Kate says need for connection ‘never greater’ in Christmas message",
+      "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human connection has never been greater” in a Christmas message. Catherine said there were “tim",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
+      "imageUrl": "https://i.guim.co.uk/img/media/bb5bb34392ce1cb583bc35c33139aaaf043fb3d4/155_0_2472_1977/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=47a20f4184589599d57405e66c7ffdd2",
+      "publishedAt": "2026-12-24T23:31:04.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service<",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0cf7564f9da45b36",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "summary": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-24T23:28:18.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffb71b3f7c34a6628",
+      "sourceId": "s38",
+      "sourceName": "香港電台 · 體育",
+      "title": "列查利臣將由熱刺轉投土超球會特拉布宗",
+      "summary": "英超熱刺公布，與土耳其超級聯賽球隊特拉布宗，就列查利臣的轉會達成協議，這名29歲巴西前鋒將於1月1日離隊，轉戰土超，祝願列查利臣在往後的日子一切順利。 英國廣播公司報道，今次轉會費為1000萬歐元，以及200萬歐元的附加條款，熱刺亦在合約中保留了列查利臣未來兩成的二次轉售分成。 列查利臣在社交平台發文說，在熱刺的四年時光充滿挑戰、成就，以及起跌，形容好像人生一樣，感謝球會與球迷的愛戴，並回想起去年5月熱刺在歐霸盃決賽擊敗曼聯的當晚。 自2022年7月從愛華頓轉投以來，列查利臣累計為熱刺上陣134場，攻入32球，不過他今季不受重用，上次在聯賽上陣是8月對賓",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882789-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882789_1_M_20261225064227.jpg",
+      "publishedAt": "2026-12-24T23:18:53.000Z",
+      "category": "sport",
+      "language": "zh-Hant",
+      "tags": [
+        "體育",
+        "香港"
+      ],
+      "aiTags": [
+        "體育",
+        "香港"
+      ],
+      "aiBrief": "英超熱刺公布，與土耳其超級聯賽球隊特拉布宗，就列查利臣的轉會達成協議，這名29歲巴西前鋒將於1月1日離隊，轉戰土超，祝願列查利臣在往後的日子一切順利。 英國廣播公司報道，今次轉會費為1000萬歐元，以及200萬歐元的附加條款，熱刺亦在合約中",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fad39be4bfed0d390",
+      "sourceId": "s32",
+      "sourceName": "CNBC Top News",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T23:09:22.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "市場"
+      ],
+      "aiTags": [
+        "財經",
+        "市場"
+      ],
+      "aiBrief": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and sub",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0ab9bc58778730da",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
+      "publishedAt": "2026-12-24T23:02:45.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's Worl",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffefa4dd3ed0857c6",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+      "summary": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction",
+      "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/44497722-9581-4cc8-b4dc-eca800dcf83e_43845637.jpg?itok=r3cr-iMb&v=1798153318",
+      "publishedAt": "2026-12-24T23:02:08.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1e9d549c16898626",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcemen",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "imageUrl": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=140&quality=85&auto=format&fit=max&s=c259a6612ab68292451041e4e5fa42b9",
+      "publishedAt": "2026-12-24T22:56:45.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Internal memo said military brass had approved 800 flight mission hours for support for next year <a href=\"http",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3648b67fca532474",
+      "sourceId": "s19",
+      "sourceName": "Bloomberg Markets",
+      "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T22:48:39.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "商業"
+      ],
+      "aiTags": [
+        "財經",
+        "商業"
+      ],
+      "aiBrief": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe4016698b066d768",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
+      "publishedAt": "2026-12-24T22:41:12.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe10b56b5b2ab3624",
+      "sourceId": "s32",
+      "sourceName": "CNBC Top News",
+      "title": "Business is booming in the year-round Christmas town",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T22:35:24.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "市場"
+      ],
+      "aiTags": [
+        "財經",
+        "市場"
+      ],
+      "aiBrief": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-a",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3dc1480859fdc333",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "US military to support deportation efforts with planes and National Guard, memos say",
+      "summary": "The US military agreed this week to provide planes for hundreds of hours to support the Trump administration’s deportation efforts, with the Defence Department authorising nine flights a week to transport immigrants in the country illegally, according to a memorandum of understan",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379295/us-military-support-deportation-efforts-planes-and-national-guard-memos-say",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/d956e034-c700-4b41-b459-7bb82e3c4b2d_a5f52e62.jpg?itok=jxw_a2wJ&v=1798151581",
+      "publishedAt": "2026-12-24T22:33:11.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "The US military agreed this week to provide planes for hundreds of hours to support the Trump administration’s deportati",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff6f284264a260735",
+      "sourceId": "s3",
+      "sourceName": "香港電台 · 財經",
+      "title": "港股ADR與本港收市比較個別發展",
+      "summary": "港股美國預託證券（ADR）與本港收市比較個別發展。 金融股方面，滙控ADR較本港收市跌約0.4%，友邦則升約0.5%。 至於科技股，小米ADR較本港收市跌約0.6%，美團升逾0.1%。 編輯：張詩民",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882788_1_M_20261225062725.jpg",
+      "publishedAt": "2026-12-24T22:32:49.000Z",
+      "category": "biz",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "財經"
+      ],
+      "aiTags": [
+        "香港",
+        "財經"
+      ],
+      "aiBrief": "港股美國預託證券（ADR）與本港收市比較個別發展。 金融股方面，滙控ADR較本港收市跌約0.4%，友邦則升約0.5%。 至於科技股，小米ADR較本港收市跌約0.6%，美團升逾0.1%。 編輯：張詩民",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff7c704d042f052c5",
+      "sourceId": "s14",
+      "sourceName": "TechCrunch",
+      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "創業",
+        "AI"
+      ],
+      "aiTags": [
+        "科技",
+        "創業",
+        "AI"
+      ],
+      "aiBrief": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd27ae5de27524706",
+      "sourceId": "s3",
+      "sourceName": "香港電台 · 財經",
+      "title": "國際油價收市個別發展",
+      "summary": "國際油價收市個別發展。 倫敦布蘭特期油收市報每桶90.8美元，升15美仙，升幅近0.2%。 紐約期油報每桶80.93美元，跌36美仙，跌幅0.4%。 編輯：張詩民",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882787_1_M_20261225062208.jpg",
+      "publishedAt": "2026-12-24T22:32:23.000Z",
+      "category": "biz",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "財經"
+      ],
+      "aiTags": [
+        "香港",
+        "財經"
+      ],
+      "aiBrief": "國際油價收市個別發展。 倫敦布蘭特期油收市報每桶90.8美元，升15美仙，升幅近0.2%。 紐約期油報每桶80.93美元，跌36美仙，跌幅0.4%。 編輯：張詩民",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f9ad9b39f2aa7ea07",
+      "sourceId": "s3",
+      "sourceName": "香港電台 · 財經",
+      "title": "美元回軟帶動金價向上",
+      "summary": "金價上升，受美元走弱帶動。 現貨金在每盎司3600美元以上徘徊，一度升至3662美元水平，升幅逾1%，較早時報3636.52美元，升幅近0.4%。 紐約2月期金收市報3646.7美元，升幅近0.8%。 編輯：張詩民",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882786_1_M_20261225061817.jpg",
+      "publishedAt": "2026-12-24T22:31:29.000Z",
+      "category": "biz",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "財經"
+      ],
+      "aiTags": [
+        "香港",
+        "財經"
+      ],
+      "aiBrief": "金價上升，受美元走弱帶動。 現貨金在每盎司3600美元以上徘徊，一度升至3662美元水平，升幅逾1%，較早時報3636.52美元，升幅近0.4%。 紐約2月期金收市報3646.7美元，升幅近0.8%。 編輯：張詩民",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd6e825f5b9ea3718",
+      "sourceId": "s3",
+      "sourceName": "香港電台 · 財經",
+      "title": "美元指數偏軟 債息大致持平",
+      "summary": "節假日期間交投清淡，美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。 歐元兌美元升近0.3%，較早時報1.0702美元。英鎊兌美元升0.3%，報1.2788美元。美元兌日圓靠穩，報161.92日圓。 債息大致持平，指標10年期國債孳息率在5.02厘以上。 編輯：張詩民",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882784_1_M_20261225060851.jpg",
+      "publishedAt": "2026-12-24T22:30:31.000Z",
+      "category": "biz",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "財經"
+      ],
+      "aiTags": [
+        "香港",
+        "財經"
+      ],
+      "aiBrief": "節假日期間交投清淡，美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。 歐元兌美元升近0.3%，較早時報1.0702美元。英鎊兌美元升0.3%，報1.2788美元。美元兌日圓靠穩，報161.92日圓。 債息大致持平",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb75d8fb0245e30b2",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "imageUrl": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=140&quality=85&auto=format&fit=max&s=59b04497af7f08d6d87af4c3b08eb5ae",
+      "publishedAt": "2026-12-24T22:30:27.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Hol",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe0aac737225405c9",
+      "sourceId": "s3",
+      "sourceName": "香港電台 · 財經",
+      "title": "英法股市連升6日 本周累升逾2%",
+      "summary": "英國和法國股市在聖誕節前夕都提早收市，兩者都連升6個交易日。德國股市假期休市。 英國富時100指數收市報10938點，升30點，升幅近0.3%。 法國CAC指數報8382點，升26點，升幅0.3%。 英法德股市將於聖誕節休市，本星期英股升近2.4%，法股升近2.8%，德股升3.3%。 編輯：張詩民",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882783_1_M_20261225054411.jpg",
+      "publishedAt": "2026-12-24T22:30:01.000Z",
+      "category": "biz",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "財經"
+      ],
+      "aiTags": [
+        "香港",
+        "財經"
+      ],
+      "aiBrief": "英國和法國股市在聖誕節前夕都提早收市，兩者都連升6個交易日。德國股市假期休市。 英國富時100指數收市報10938點，升30點，升幅近0.3%。 法國CAC指數報8382點，升26點，升幅0.3%。 英法德股市將於聖誕節休市，本星期英股升近",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f9118da22bc62dc84",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "天文台料氣溫將降至晚上市區最低約14度 新界部分地區寒冷",
+      "summary": "天文台表示，一道冷鋒正橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，今日氣溫由初時的大約20度，逐步下降至晚上市區最低約14度，新界部分地區寒冷。 天文台預測，周末天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台說，由於風勢頗大，空曠地方、特別是高地的風寒效應明顯，星期六稍後至星期日，高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。 編輯：許敬軒",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882785-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882785_1_M_20261225061643.jpg",
+      "publishedAt": "2026-12-24T22:16:42.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台表示，一道冷鋒正橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，今日氣溫由初時的大約20度，逐步下降至晚上市區最低約14度，新界部分地區寒冷。 天文台預測，周末天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒。星期一早上輻",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f18995cfbdced329f",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-24T22:08:21.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fcdc35639ab272171",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "China must build up home-grown AI for ethnic minority languages: expert",
+      "summary": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsh",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/5f61573d-abde-4af8-a748-e9537f282cc6_7b7a4b71.jpg?itok=ZOYGyh0_&v=1798088553",
+      "publishedAt": "2026-12-24T22:00:11.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, accor",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f5c0b0a7b1bdc01f7",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most o",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/0bd30236-f8fc-4d79-ac00-5f7d0dcff439_718c2971.jpg?itok=jvwPgSwX&v=1798149119",
+      "publishedAt": "2026-12-24T21:52:08.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, t",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe1192911e8cd81b2",
+      "sourceId": "s3",
+      "sourceName": "香港電台 · 財經",
+      "title": "道指高收432點 晶片股多數下跌",
+      "summary": "美股在聖誕節前夕交易時間縮短，3大指數收市上升，大型科技股多數向上，中美延長貿易休戰亦帶動市場氣氛。 道瓊斯指數收市報50539點，升432點，升幅近0.9%。納斯達克指數報25187點，升158點，升幅0.6%。標準普爾500指數報7430點，升52點，升幅0.7%。 Anthropic創上市新高，高見161.87美元，收市升近3%。Meta、蘋果、Alphabet和微軟升近1%或以上，亞馬遜靠穩；Tesla則偏軟。 美國總統特朗普證實將簽署晶片出口管制法案，費城半導體指數低收近1%，英特爾、美光科技和AMD跌逾1%，但Nvidia升近1%。 美股在聖",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882781-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882781_1_M_20261225053054.jpg",
+      "publishedAt": "2026-12-24T21:43:51.000Z",
+      "category": "biz",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "財經"
+      ],
+      "aiTags": [
+        "香港",
+        "財經"
+      ],
+      "aiBrief": "美股在聖誕節前夕交易時間縮短，3大指數收市上升，大型科技股多數向上，中美延長貿易休戰亦帶動市場氣氛。 道瓊斯指數收市報50539點，升432點，升幅近0.9%。納斯達克指數報25187點，升158點，升幅0.6%。標準普爾500指數報743",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f9f17a3d28b1012d2",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798147746.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-24T21:29:16.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f34f1a84eaee2d393",
+      "sourceId": "s28",
+      "sourceName": "NPR News",
+      "title": "Greetings from Nairobi&apos;s Machakos &apos;airport,&apos; a hub for holiday travel",
+      "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg",
+      "publishedAt": "2026-12-24T21:27:24.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f9d96b68b70c59983",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/d179a460-fcc4-428f-a560-9ec36e3924a2_108050ea.jpg?itok=WqQmUbaU&v=1798146435",
+      "publishedAt": "2026-12-24T21:07:24.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export con",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa35fa3d74b4ce7ff",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+      "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 2",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+      "imageUrl": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e1107c0a5d2bfa9465d5a2f36b6f6a46",
+      "publishedAt": "2026-12-24T20:47:19.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa9ad21306ae043ba",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "荷蘭有法庭裁定Meta須停售旗下智能眼鏡 Meta表明上訴",
+      "summary": "荷蘭有法院裁定，美國科企Meta必須即時停止在荷蘭銷售旗下智能眼鏡。 設於阿姆斯特丹的地方法庭指出，Meta在未有提供足夠及有效措施保護私隱之下，銷售涉訟眼鏡，必須承擔責任。裁決同時禁止Meta使用荷蘭民眾的影片訓練人工智能。 Meta表明上訴。聲明指裁決是基於對旗下產品及私隱保護方式的錯誤評估，強調旗下智能眼鏡配備的私隱保障措施遠超任何智能手機，符合包括歐盟條例在內的適用法規。 報道指涉訟人工智能眼鏡配備鏡頭，一直備受全球各地消費者團體的私隱關注，今次荷蘭的禁令是該產品至今面臨的最嚴厲限制之一。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882780-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882780_1_M_20261225053252.jpg",
+      "publishedAt": "2026-12-24T20:35:25.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "荷蘭有法院裁定，美國科企Meta必須即時停止在荷蘭銷售旗下智能眼鏡。 設於阿姆斯特丹的地方法庭指出，Meta在未有提供足夠及有效措施保護私隱之下，銷售涉訟眼鏡，必須承擔責任。裁決同時禁止Meta使用荷蘭民眾的影片訓練人工智能。 Meta表明",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2941fc429219ef3c",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-24T20:30:39.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Palestinians mark a muted Christmas Eve under occupation.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fdb8ca3432e6ae1a8",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-24T20:24:59.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1786939f4a43762c",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798139042.jpg?resize=1919%2C1080&quality=80",
+      "publishedAt": "2026-12-24T20:19:29.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f87a6495264dbc9d2",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "剛果民主共和國暴雨成災造成過百人遇難",
+      "summary": "剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882779-20261225.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882779_1_M_20261225052859.jpg",
+      "publishedAt": "2026-12-24T20:17:25.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f8958830c64ae491b",
+      "sourceId": "s19",
+      "sourceName": "Bloomberg Markets",
+      "title": "Bloomberg News Now",
+      "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Repor",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T20:00:49.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "商業"
+      ],
+      "aiTags": [
+        "財經",
+        "商業"
+      ],
+      "aiBrief": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f16a92c488aa6e343",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798151935.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-24T19:52:23.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
     {
       "id": "fae80f171f9ee9bb1",
       "sourceId": "s28",
@@ -64,6 +923,28 @@
         "國際"
       ],
       "aiBrief": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewal",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fddaae8479f3c9cb4",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+      "summary": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-24T19:36:19.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -89,6 +970,28 @@
       ],
       "aiBrief": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds",
       "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2433f153a3564e0d",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "summary": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798140488.jpg?resize=1351%2C1080&quality=80",
+      "publishedAt": "2026-12-24T19:28:18.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -178,28 +1081,6 @@
         "國際"
       ],
       "aiBrief": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0c82bddd0220ea2b",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the <a href=\"htt",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "imageUrl": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=140&quality=85&auto=format&fit=max&s=bafec26f905950efb42efc42973285e6",
-      "publishedAt": "2026-12-24T18:55:21.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -302,7 +1183,7 @@
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
       "title": "特朗普稱出口管制法案或引發很多問題但會簽署成法",
-      "summary": "美國總統特朗普於當地星期四接受當地傳媒電話訪問時說，他將批准採取行動，打擊中國獲取美國的敏感晶片技術，並會簽署改革美國出口管制的法案。他指這項法案可能會引發許多問題，但他不會行使否決權，將於法案送抵後簽署成法。 美國國會兩院早前分別通過一項出口管制法案，賦予國會對先進晶片出口的監督權，並對企業追蹤晶片流向提出新要求，以打擊走私，同時要求美國政府施壓盟友進一步限制向中國銷售晶片製造設備。 在北京，外交部昨日回應有關美國的晶片出口管制法案時指出，有關法案嚴重背離兩國元首重要共識及雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施將嚴重破壞國際經貿秩序，嚴重衝擊",
+      "summary": "美國總統特朗普於當地星期四接受當地傳媒電話訪問時說，他將批准採取行動，限制中國獲取美國的敏感晶片技術，並會簽署改革美國出口管制的法案。他指這項法案可能會引發許多問題，但他不會行使否決權，將於法案送抵後簽署成法。 美國國會兩院早前分別通過一項出口管制法案，賦予國會對先進晶片出口的監督權，並對企業追蹤晶片流向提出新要求，以打擊走私，同時要求美國政府施壓盟友進一步限制向中國銷售晶片製造設備。 在北京，外交部昨日回應有關美國的晶片出口管制法案時指出，有關法案嚴重背離兩國元首重要共識及雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施將嚴重破壞國際經貿秩序，嚴重衝擊",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882776-20261225.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882776_1_M_20261225025114.jpg",
       "publishedAt": "2026-12-24T18:39:43.000Z",
@@ -368,30 +1249,6 @@
       "junkReason": ""
     },
     {
-      "id": "ffc20c858d01185c2",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "An Ode to Header Files",
-      "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 32 # Comments: 11",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T18:33:57.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fa60aa13da8bc9f95",
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
@@ -409,30 +1266,6 @@
         "國際"
       ],
       "aiBrief": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several f",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f4f79ac5f3dabf222",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 20 # Comments: 12",
-      "url": "https://github.com/margelo/nitro-ui",
-      "imageUrl": "https://opengraph.githubassets.com/a670ec12d210059142048cc8a0c1ec506b373d7e58c86ed39a446f436f05ef60/margelo/nitro-ui",
-      "publishedAt": "2026-12-24T18:29:22.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 20",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -501,30 +1334,6 @@
         "國際"
       ],
       "aiBrief": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f8b456f025d032b61",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "The App Store and the end of software scarcity",
-      "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 39 # Comments: 18",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "imageUrl": "https://s3.amazonaws.com/micro.blog/opengraph/2026/12/24/6120306.png",
-      "publishedAt": "2026-12-24T17:56:56.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/ite",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -834,30 +1643,6 @@
       "junkReason": ""
     },
     {
-      "id": "f4bedb03a2bfe3f34",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 91 # Comments: 22",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "imageUrl": "https://nsarchive.gwu.edu/sites/default/files/2026-09/cover.png",
-      "publishedAt": "2026-12-24T17:05:01.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassin",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f38db5fca09b72e64",
       "sourceId": "s29",
       "sourceName": "Al Jazeera English",
@@ -875,28 +1660,6 @@
         "國際"
       ],
       "aiBrief": "Meta says it will appeal after court finds smart glasses enable covert filming.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f526825cb9f46092b",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provi",
-      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-      "imageUrl": "https://i.guim.co.uk/img/media/22f75d03f9cfd2af88427e087ce9ab6ea39bb973/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=3f3c35de18567bf6594b57ceb89490ad",
-      "publishedAt": "2026-12-24T17:00:28.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relation",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -941,28 +1704,6 @@
         "國際"
       ],
       "aiBrief": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa&#039;s biggest hydroelectric plant.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fb75d8fb0245e30b2",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-      "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. In the north-east, heavy rai",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-      "imageUrl": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=140&quality=85&auto=format&fit=max&s=59b04497af7f08d6d87af4c3b08eb5ae",
-      "publishedAt": "2026-12-24T16:56:34.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Hol",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -1228,30 +1969,6 @@
       "junkReason": ""
     },
     {
-      "id": "fe10b56b5b2ab3624",
-      "sourceId": "s32",
-      "sourceName": "CNBC Top News",
-      "title": "Business is booming in the year-round Christmas town",
-      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T16:08:01.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "市場"
-      ],
-      "aiTags": [
-        "財經",
-        "市場"
-      ],
-      "aiBrief": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-a",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f426850a76836f81e",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -1324,52 +2041,6 @@
       "junkReason": ""
     },
     {
-      "id": "f104113e3a873c246",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-      "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
-      "imageUrl": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=140&quality=85&auto=format&fit=max&s=7bd35f08ec4e4959bb862dfefe29bcc9",
-      "publishedAt": "2026-12-24T16:00:27.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government<",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fb8fad7ac463edd24",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Tell HN: Merry Christmas",
-      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T15:58:26.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that play",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f02867357cc52914d",
       "sourceId": "s29",
       "sourceName": "Al Jazeera English",
@@ -1433,30 +2104,6 @@
         "體育"
       ],
       "aiBrief": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f6729f521f3f0adcf",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 273 # Comments: 125",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T15:42:51.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.yco",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -1886,28 +2533,6 @@
       "junkReason": ""
     },
     {
-      "id": "f2dffb369bbe43fd2",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d30ce031b-1798123726.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-24T14:39:19.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f46b407c5da4152aa",
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
@@ -1932,52 +2557,6 @@
       "junkReason": ""
     },
     {
-      "id": "fb311c1a5d69ec137",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "Stocks pare gains after final inflation print of the year",
-      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T14:38:22.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Wa",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd6c79164e9270609",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c74af-1795978415.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-24T14:36:36.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fcaaf58bc6005924f",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -1998,28 +2577,6 @@
       ],
       "aiBrief": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that th",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7df2af4c760eea3c",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/16x9-clean-1798121920.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-24T14:19:26.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -2116,30 +2673,6 @@
       "junkReason": ""
     },
     {
-      "id": "fdd1247ec1e41ca69",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
-      "summary": "What’s the best way to get a stain out of a shirt? Is it really seltzer water? Zachary Pozniak, Vice President of operations of Jeeves New York, a professional dry cleaner, debunks a common household remedy for stains (Source: Bloomberg)",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T14:00:32.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "What’s the best way to get a stain out of a shirt? Is it really seltzer water? Zachary Pozniak, Vice President of operat",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f78502e3b5cad0cae",
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
@@ -2166,7 +2699,7 @@
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
       "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-      "summary": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news ema",
+      "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking",
       "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
       "imageUrl": "https://i.guim.co.uk/img/media/5d521bcc799c2e63b28d2fd18aeb1479f18f8e06/272_0_3737_2991/master/3737.jpg?width=140&quality=85&auto=format&fit=max&s=e3703a6b75f4263a06a5391b8277df1c",
       "publishedAt": "2026-12-24T14:00:26.000Z",
@@ -2230,28 +2763,6 @@
       "junkReason": ""
     },
     {
-      "id": "f3b8b29121599552a",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-      "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
-      "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T13:54:46.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f41106006afea7801",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -2301,8 +2812,8 @@
       "id": "f3e98d67bc29ccae9",
       "sourceId": "s14",
       "sourceName": "TechCrunch",
-      "title": "Dutch court bans sale of Meta &#8216;pervert glasses&#8217; citing public privacy risks",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "title": "Dutch court bans sale of Meta &#8216;pervert glasses,&#8217; citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
       "imageUrl": "",
       "publishedAt": "2026-12-24T13:45:26.000Z",
@@ -2351,28 +2862,6 @@
       "junkReason": ""
     },
     {
-      "id": "fc495ccc98f51b728",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-      "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who will lead Midnight Mass.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T13:35:54.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who will lead Midnight Mass.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fbb42ceaa02dca653",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -2391,28 +2880,6 @@
       ],
       "aiBrief": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f6ed3e5011a0df01c",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-      "summary": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T13:24:29.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -2460,28 +2927,6 @@
         "香港"
       ],
       "aiBrief": "Meta 智能眼鏡因偷拍風險及影像用於 AI 訓練的私隱爭議，遭荷蘭阿姆斯特丹地方法院頒下臨時禁售令，須即時在 [&#8230;]",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc83a58f77a51224a",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Huge fire rips through hundreds of homes in Cape Town",
-      "summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T13:18:14.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -2651,28 +3096,6 @@
       "junkReason": ""
     },
     {
-      "id": "f86ec024ae0101d2f",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T13:00:19.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f52d71d51339a7162",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -2715,28 +3138,6 @@
       ],
       "aiBrief": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach wer",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ff37e3c9a31141a1d",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "How advertising and commerce shaped Christmas traditions",
-      "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T12:58:09.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -2978,28 +3379,6 @@
       "junkReason": ""
     },
     {
-      "id": "fa88f43a0a3047286",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d092d-1798113581.jpg?resize=1600%2C1080",
-      "publishedAt": "2026-12-24T12:00:14.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f3cfaa1187d2462d1",
       "sourceId": "s17",
       "sourceName": "Ars Technica",
@@ -3236,30 +3615,6 @@
       "junkReason": ""
     },
     {
-      "id": "fe2faeacda64c1e8c",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 919 # Comments: 558",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "imageUrl": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-      "publishedAt": "2026-12-24T11:33:09.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comme",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f98b3e8e44bc7f8f9",
       "sourceId": "s28",
       "sourceName": "NPR News",
@@ -3278,30 +3633,6 @@
       ],
       "aiBrief": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary cease",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdc652a8856890bfe",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 441 # Comments: 905",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T11:23:22.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -3393,30 +3724,6 @@
         "繁中"
       ],
       "aiBrief": "有旅遊學者及業界人士向BBC中文分析，這類文宣雖然受到質疑，但因容易吸引遊客打卡、製作成本低，仍有一定吸引力。不過，能否將短暫的網絡熱度轉化為長遠的旅遊收益，關鍵仍在於當地能否提供獨特的旅遊體驗。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f48606e299e082407",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 158 # Comments: 73",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "imageUrl": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
-      "publishedAt": "2026-12-24T11:07:04.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 43",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -3662,30 +3969,6 @@
       "junkReason": ""
     },
     {
-      "id": "f18308f908f34fa51",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 19 # Comments: 5",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T10:33:33.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f0a9a79c6c7397135",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -3833,30 +4116,6 @@
       "junkReason": ""
     },
     {
-      "id": "f08e1c00379199e7f",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 174 # Comments: 84",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
-      "imageUrl": "https://conductorshare.nd.edu/assets/688182/1600x900/chia_chang_1200.jpg",
-      "publishedAt": "2026-12-24T10:20:46.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments UR",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fb2e440ade3a1d098",
       "sourceId": "s3",
       "sourceName": "香港電台 · 財經",
@@ -3999,50 +4258,6 @@
       "junkReason": ""
     },
     {
-      "id": "ffb38441327c7d86a",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "Listen to NPR&apos;s favorite student podcasts from fourth graders",
-      "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa0910fbe26789ab0",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f5d7e1c3dda42b922",
       "sourceId": "s28",
       "sourceName": "NPR News",
@@ -4082,6 +4297,50 @@
         "國際"
       ],
       "aiBrief": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and &apos;70s, including \"Sherry\" and \"Big Girls Don&apo",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffb38441327c7d86a",
+      "sourceId": "s28",
+      "sourceName": "NPR News",
+      "title": "Listen to NPR&apos;s favorite student podcasts from fourth graders",
+      "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa0910fbe26789ab0",
+      "sourceId": "s28",
+      "sourceName": "NPR News",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "imageUrl": "",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -4209,28 +4468,6 @@
       "junkReason": ""
     },
     {
-      "id": "f02ad298614ecf581",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "Morning news brief",
-      "summary": "Severe weather disrupts holiday travel across parts of the country, how Americans&apos; 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T09:48:13.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Severe weather disrupts holiday travel across parts of the country, how Americans&apos; 2026 spending compares to previo",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f2b8225a14c08233e",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -4274,28 +4511,6 @@
         "繁中"
       ],
       "aiBrief": "BBC表示，旗下波斯語服務部門的記者及其家人面臨日益加劇的威脅。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3abeb42ae1c50837",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-      "summary": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b2/live/5d986ad0-e988-11f1-9d1c-4dcc8fcde666.jpg",
-      "publishedAt": "2026-12-24T09:29:45.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -4703,30 +4918,6 @@
       "junkReason": ""
     },
     {
-      "id": "fe3f814a317c57c6d",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "天文台料星期日市區最低氣溫約9度 新界及高地嚴寒",
-      "summary": "天文台發出特別天氣提示，預料一道冷鋒會在明早橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。市民應注意保暖，並關顧長者及慢性病患者。 天文台表示，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，星期六稍後至星期日高地氣溫更有機會接近冰點。市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。 編輯：任順熙",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882729-20261224.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T08:32:30.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "天文台發出特別天氣提示，預料一道冷鋒會在明早橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。市民應注意保暖，並關顧長者及慢性病患者。 天",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fb11129803225525a",
       "sourceId": "s3",
       "sourceName": "香港電台 · 財經",
@@ -4983,78 +5174,6 @@
       "junkReason": ""
     },
     {
-      "id": "f7a2d1beedd419a87",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "村田晃大被判刑 中方強烈不滿稱判決避重就輕",
-      "summary": "日本時任陸上自衛隊隊員村田晃大持刀闖入中國駐日本大使館案，東京地方法院判處村田監禁18個月，緩刑4年，緩刑期間要接受保護觀察。在北京，外交部表示，中方對判決強烈不滿，已向日方提出嚴正交涉。 發言人郭嘉昆表示，案件事實十分清楚，性質極其惡劣，暴露出日本國內右翼勢力猖獗、自衛隊人員失管失教等諸多深層次問題。日方判決避重就輕，敷衍了事，是在姑息縱容此類極端思想和暴力行徑，國際社會必須高度警惕。 敦嘉昆又說，一段時間以來，威脅中國駐日本使領館安全的惡性事件仍時有發生。日方應該深刻反思糾錯，嚴懲涉事人員，向中方作出負責任的交代，杜絕這類事件再次發生，同時切實採取措",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882724-20261224.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T07:53:30.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "日本時任陸上自衛隊隊員村田晃大持刀闖入中國駐日本大使館案，東京地方法院判處村田監禁18個月，緩刑4年，緩刑期間要接受保護觀察。在北京，外交部表示，中方對判決強烈不滿，已向日方提出嚴正交涉。 發言人郭嘉昆表示，案件事實十分清楚，性質極其惡劣，",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ff79b43916b3cdb45",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd",
-      "url": "https://wikimile.com",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T07:51:17.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f92a121b99d9484db",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hong Kong customs seizes HK$2.3 million of illegal weight-loss jabs, arrests 7",
-      "summary": "Hong Kong customs has arrested seven people and seized more than 1,100 unauthorised weight-loss injections worth HK$2.3 million in an operation targeting illegal online sales of the drugs. Investigator Woo Suet-yi of the Customs and Excise Department’s syndicate crimes investigat",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379241/hong-kong-customs-seizes-hk23-million-illegal-weight-loss-jabs-arrests-7",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/37555e89-d0b4-4937-a3e1-597051921653_461d7a51.jpg?itok=YQCOKxhJ&v=1798097687",
-      "publishedAt": "2026-12-24T07:42:42.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Hong Kong customs has arrested seven people and seized more than 1,100 unauthorised weight-loss injections worth HK$2.3",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fb6231213629a196e",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -5094,30 +5213,6 @@
         "體育"
       ],
       "aiBrief": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5448437247cfbc56",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
-      "summary": "Mainland China’s transport ministry launched its second special law enforcement operation east of Taiwan on Wednesday in response to maritime boundary talks between Japan and the Philippines. The special maritime traffic law enforcement operation and life-saving rescue drill were",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/b8a24dd6-aafe-4526-afaf-815161bd1d07_b2607825.jpg?itok=8BNUQHkL&v=1798101633",
-      "publishedAt": "2026-12-24T07:32:15.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Mainland China’s transport ministry launched its second special law enforcement operation east of Taiwan on Wednesday in",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5217,78 +5312,6 @@
       "junkReason": ""
     },
     {
-      "id": "f751f6cf96698d4d8",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Data breach at logistics firm serving Ikea led to scams, over 16,000 customers affected",
-      "summary": "A data breach at a logistics company serving Ikea in Hong Kong led to tailored scams targeting its customers and affected more than 16,000 people, an internal investigation by the furniture giant has found. Ikea suspended the logistics company’s services last Wednesday after the",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/d9230cf1-6dfa-4428-be15-ea568aa4cf90_58848250.jpg?itok=G29PEkkU&v=1798095796",
-      "publishedAt": "2026-12-24T07:03:22.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "A data breach at a logistics company serving Ikea in Hong Kong led to tailored scams targeting its customers and affecte",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd2dd5f729c8a8e01",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "summary": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T07:01:01.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.c",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdfb8a3281d914da6",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-      "summary": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said i",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
-      "publishedAt": "2026-12-24T07:00:17.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of a",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f49b2070866261133",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -5308,28 +5331,6 @@
         "台灣"
       ],
       "aiBrief": "環保宣導越頻繁，為何許多人反而越疲憊、麻木？當氣候危機被簡化成個人的消費選擇，大型企業與政府便能逃避轉型責任。氣候行動要走得長遠，得先告別末日恐懼與罪惡感，回頭監督體制。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5599e9402f98ce21",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-      "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop floor and dozens of bottle",
-      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-      "imageUrl": "https://i.guim.co.uk/img/media/84b1e006068f3acbc0370e2b93ee8cd58b5b446e/769_0_3513_2814/master/3513.jpg?width=140&quality=85&auto=format&fit=max&s=6baad8248b4a88b0d4077d5db0cc07f4",
-      "publishedAt": "2026-12-24T06:59:34.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths stor",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5383,30 +5384,6 @@
       "junkReason": ""
     },
     {
-      "id": "f4729fbff36b17073",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "SK chairman to pay ex-wife US$706 million in South Korea’s ‘divorce of the century’",
-      "summary": "South Korea’s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the “divorce settlement of the century”. After nine years of legal battles, the Supreme Court uphe",
-      "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/e92b2d58-d648-4133-bce9-41a15f0824b3_3be67dd7.jpg?itok=mnvU5oSF&v=1798095056",
-      "publishedAt": "2026-12-24T06:50:56.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "South Korea’s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fbfc7ba0f60d367ff",
       "sourceId": "s3",
       "sourceName": "香港電台 · 財經",
@@ -5426,30 +5403,6 @@
         "財經"
       ],
       "aiBrief": "台股收市上升，加權指數收報38040點，升768點，升幅2.06%。 台股明日假期休市，本周累計跌約1%。 編輯：方嘉莉",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f88bd03167d88e1ba",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hongkongers make 562,800 outbound trips as visitors enjoy city’s Christmas vibe",
-      "summary": "Hong Kong residents have made more than 562,800 outbound trips on Christmas Eve so far, while visitors have been flocking to the city to soak up the festive atmosphere. The Immigration Department said it had recorded 169,986 inbound journeys as of 9pm on Thursday, with 124,200 ma",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/eda60a53-c7c7-47e5-a48e-218bb337634f_ff036726.jpg?itok=L9LLAzgD&v=1798125917",
-      "publishedAt": "2026-12-24T06:34:01.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Hong Kong residents have made more than 338,900 outbound trips on Christmas Eve so far, while visitors have been flockin",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5615,30 +5568,6 @@
       "junkReason": ""
     },
     {
-      "id": "f470be0605accb745",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 658 # Comments: 303",
-      "url": "https://www.fermionresearch.com/research/neutrino-2",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T06:01:58.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=510",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fdfef699ac6dc40c5",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -5762,109 +5691,6 @@
       "junkReason": ""
     },
     {
-      "id": "fef6d73575c4cd2bc",
-      "sourceId": "s3",
-      "sourceName": "香港電台 · 財經",
-      "title": "港股半日市 恒指高收103點 本周升逾3%",
-      "summary": "港股平安夜半日市，恒生指數先低後高，半日高低點數波幅只有185點，收市報22697點，升103點，升幅0.46%，主板成交額934億元。 科技指數報3621點，升幅0.81%，ATMXJ個別發展，小米升逾2%，騰訊和阿里巴巴偏軟。 人工智能概念股升幅較大，智譜和MINIMAX分別升逾4%及逾7%；聯想集團升逾4%，是升幅最大的藍籌股。 機械人概念股造好，優必選升近8%。布局機械人業務的聲學零部件製造商瑞聲科技，以及精密製造商立訊精密都升4%以上。 內銀股、部分醫藥股亦上升。 中國宏橋跌逾2%，是跌幅最大恒指成份股。 全星期計，恒指累計升3.1%，結束3星",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882701-20261224.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882701_1_M_20261224122056.jpg",
-      "publishedAt": "2026-12-24T04:20:52.000Z",
-      "category": "biz",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "財經"
-      ],
-      "aiTags": [
-        "港股",
-        "恒生指數",
-        "科技股",
-        "人工智能",
-        "機器人"
-      ],
-      "aiBrief": "港股半日市先低後高，恒指升103點，人工智能及機器人股造好。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f31bf15ccfb64459a",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 27 # Comments: 4",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T03:58:11.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ C",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fbba161bd095f9878",
-      "sourceId": "s3",
-      "sourceName": "香港電台 · 財經",
-      "title": "內地首11個月ODI按年跌7.5%",
-      "summary": "商務部公布，今年首11個月，內地對外非金融類直接投資（ODI）為1221.5億美元，按年跌7.5%；以人民幣計價8342.6億元，下跌11.7%。 首10個月ODI為1107.4億美元，按年跌9.2%。 編輯：方嘉莉",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882695-20261224.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882695_1_M_20261224113521.jpg",
-      "publishedAt": "2026-12-24T03:52:15.000Z",
-      "category": "biz",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "財經"
-      ],
-      "aiTags": [
-        "中國",
-        "對外直接投資",
-        "商務部",
-        "經濟數據"
-      ],
-      "aiBrief": "商務部公布內地首11個月非金融類ODI為1221.5億美元，按年跌7.5%。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd45ec15fc427a1ca",
-      "sourceId": "s3",
-      "sourceName": "香港電台 · 財經",
-      "title": "滬股半日跌3點 深證成指升0.2%",
-      "summary": "內地股市半日個別發展，人形機器人、醫療、消費電子股造好，油氣、乳業、旅遊、酒店、豬肉及白酒等股份下跌。 上證指數半日報3574點，跌3點，跌幅0.1%。 深證成份指數報10458點，升21點，升幅0.21%。 創業板指數報2229點，升2點，升幅0.1%。 編輯：張詩民",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882697-20261224.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882697_1_M_20261224114459.jpg",
-      "publishedAt": "2026-12-24T03:48:45.000Z",
-      "category": "biz",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "財經"
-      ],
-      "aiTags": [
-        "A股",
-        "股市",
-        "上證指數",
-        "深證成指"
-      ],
-      "aiBrief": "內地股市半日個別發展，上證跌0.1%，深成指升0.21%。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f80efe097b194e42b",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -5894,8 +5720,8 @@
       "id": "f7c6b98056fca41cb",
       "sourceId": "s19",
       "sourceName": "Bloomberg Markets",
-      "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
-      "summary": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+      "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
       "imageUrl": "",
       "publishedAt": "2026-12-24T03:02:48.000Z",
@@ -5942,85 +5768,6 @@
       "junkReason": ""
     },
     {
-      "id": "f1ce7e7b23ec36569",
-      "sourceId": "s3",
-      "sourceName": "香港電台 · 財經",
-      "title": "日股半日升逾0.5%",
-      "summary": "日本股市半日上升，日經平均指數上午收市報60517點，升320點，升幅0.53%。 編輯：方嘉莉",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882688-20261224.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882688_1_M_20261224104112.jpg",
-      "publishedAt": "2026-12-24T02:45:00.000Z",
-      "category": "biz",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "財經"
-      ],
-      "aiTags": [
-        "日股",
-        "日經指數",
-        "股市",
-        "日本經濟"
-      ],
-      "aiBrief": "日經指數半日升逾0.5%，市場延續上漲走勢。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f09dc464c355a88fc",
-      "sourceId": "s3",
-      "sourceName": "香港電台 · 財經",
-      "title": "SK海力士擬明年投資100億美元於AI及半導體",
-      "summary": "SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向人工智能（AI）和半導體領域投資100億美元，將以現金形式按季度分期投入，並將選定一間外部資產管理公司負責管理基金。 公司表示，今次投資旨在提升企業價值，同時股東回報政策將保持不變。不過，公司未有披露投資計劃具體細節，包括計劃投資何處。公司在美國擁有一間專門從事AI投資的子公司，名為SK海力士創投。 有市場分析相信，公司在投資核心業務並向股東返還資本後，試圖利用閒置資金投資各種機遇，可能對美國AI行業作出投資，包括初創企業或股權。 編輯：方嘉莉",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882683-20261224.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882683_1_M_20261224095125.jpg",
-      "publishedAt": "2026-12-24T02:12:58.000Z",
-      "category": "biz",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "財經"
-      ],
-      "aiTags": [
-        "SK海力士",
-        "AI投資",
-        "半導體",
-        "投資基金"
-      ],
-      "aiBrief": "SK海力士計劃以專項基金投資100億美元，聚焦AI及半導體領域。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f4a187ec1f9b15ab3",
-      "sourceId": "s3",
-      "sourceName": "香港電台 · 財經",
-      "title": "內地股市初段變動不大",
-      "summary": "滬深股市開市初段變動不大。 上證綜合指數較早時報3577點，跌1點，跌幅0.04%。 深證成份指數報10463點，升25點，升幅0.25%。 創業板指數報2234點，升7點，升幅0.32%。 編輯：方嘉莉",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882679-20261224.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882679_1_M_20261224093905.jpg",
-      "publishedAt": "2026-12-24T01:45:44.000Z",
-      "category": "biz",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "財經"
-      ],
-      "aiTags": [
-        "中國股市",
-        "滬深股市",
-        "上證指數",
-        "深證成指",
-        "股市"
-      ],
-      "aiBrief": "滬深股市開市初段交投平穩，三大指數輕微升跌。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fe3beffa640f36263",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -6042,30 +5789,6 @@
         "運動產業"
       ],
       "aiBrief": "金州勇士母公司法拉盛有限合夥人7%股份以約7億美元出售，估值約110億美元。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa79237bd02991234",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "A surgery could help prosthetics feel like a natural extension of the body",
-      "summary": "https://archive.ph/O9Qpw https://web.archive.org/web/20261223205211/https://www.statn... Comments URL: https://news.ycombinator.com/item?id=51031019 Points: 17 # Comments: 0",
-      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T00:09:53.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "https://archive.ph/O9Qpw https://web.archive.org/web/20261223205211/https://www.statn... Comments URL: https://news.ycom",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -6184,54 +5907,6 @@
         "台灣"
       ],
       "aiBrief": "爭論陷入鬼打牆，因為雙方的理由多是替立場擋子彈的砲灰。Double Crux改問「要發生什麼事，你才會改變看法」，把真正顧慮濃縮成可驗證的共同認輸點，也能藉此判斷對話值不值得繼續。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fe4b590b43e9dfcb8",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 494 # Comments: 180",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T23:51:07.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 177",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f78c70c7b2f8ea1e5",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 39 # Comments: 33",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T23:50:16.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.c",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -6618,59 +6293,11 @@
       "junkReason": ""
     },
     {
-      "id": "f5f73512eedc3d008",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 37 # Comments: 19",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T20:50:59.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 37 # Comments: 19",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f919e279c6b2c38f6",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 50 # Comments: 29",
-      "url": "https://adam.am/saysans",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T20:34:29.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 50 # Comments:",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f8f8b92198989c426",
       "sourceId": "s14",
       "sourceName": "TechCrunch",
       "title": "Tesla delivers its first Cybercab to a private customer",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
       "publishedAt": "2026-12-23T19:27:01.000Z",
@@ -6838,28 +6465,6 @@
         "AI"
       ],
       "aiBrief": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc1b1e9b8fe48bddf",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Doumbe charges Paul at chaotic weigh-in",
-      "summary": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg",
-      "publishedAt": "2026-12-23T17:53:47.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -7060,32 +6665,6 @@
       ],
       "aiBrief": "Cloudflare稱AI攻擊工具推升駭客活動，事件響應來電激增3,000%。",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0c57fdaa11fc3453",
-      "sourceId": "s32",
-      "sourceName": "CNBC Top News",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T16:40:33.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "市場"
-      ],
-      "aiTags": [
-        "阿聯",
-        "川普家族",
-        "加密貨幣",
-        "World Liberty Financial"
-      ],
-      "aiBrief": "阿聯酋親王在民主黨掌權前夕出售川普家族加密貨幣 venture 股權。",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -8803,32 +8382,6 @@
       "junkReason": ""
     },
     {
-      "id": "f8bf69fec417f66b1",
-      "sourceId": "s14",
-      "sourceName": "TechCrunch",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-      "imageUrl": "",
-      "publishedAt": "2026-12-22T13:33:18.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "創業",
-        "AI"
-      ],
-      "aiTags": [
-        "科技",
-        "創業",
-        "AI"
-      ],
-      "aiBrief": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fab56ba623faf7c78",
       "sourceId": "s15",
       "sourceName": "MIT Technology Review",
@@ -9121,6 +8674,32 @@
       "junkReason": ""
     },
     {
+      "id": "fd90d121e7051ddbc",
+      "sourceId": "s15",
+      "sourceName": "MIT Technology Review",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune d",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "imageUrl": "",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "AI",
+        "學習"
+      ],
+      "aiTags": [
+        "科技",
+        "AI",
+        "學習"
+      ],
+      "aiBrief": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
       "id": "f3310cfbd334b6013",
       "sourceId": "s9",
       "sourceName": "Yahoo 新聞 · 香港",
@@ -9257,6 +8836,28 @@
       ],
       "aiBrief": "《報導者事件簿006》出版的心意，想呈現的是台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。",
       "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f125cced2259fab7d",
+      "sourceId": "s18",
+      "sourceName": "BBC Technology",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "publishedAt": "2026-12-21T15:54:41.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技"
+      ],
+      "aiTags": [
+        "科技"
+      ],
+      "aiBrief": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -9527,30 +9128,6 @@
       "junkReason": ""
     },
     {
-      "id": "f2e41bd1708e63792",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "The China Show 12/21/2026 (Video)",
-      "summary": "",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-china-show-12-21-2026-video",
-      "imageUrl": "",
-      "publishedAt": "2026-12-21T06:26:38.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f71711ebe964d17d1",
       "sourceId": "s9",
       "sourceName": "Yahoo 新聞 · 香港",
@@ -9793,6 +9370,50 @@
       "junkReason": ""
     },
     {
+      "id": "f2616f8a1b4e68ef3",
+      "sourceId": "s18",
+      "sourceName": "BBC Technology",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技"
+      ],
+      "aiTags": [
+        "科技"
+      ],
+      "aiBrief": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f60ec1e0073215912",
+      "sourceId": "s18",
+      "sourceName": "BBC Technology",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "publishedAt": "2026-12-19T23:05:29.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技"
+      ],
+      "aiTags": [
+        "科技"
+      ],
+      "aiBrief": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
       "id": "f0b250939ba56de29",
       "sourceId": "s38",
       "sourceName": "香港電台 · 體育",
@@ -9894,6 +9515,28 @@
       "junkReason": ""
     },
     {
+      "id": "f7660ae189e3488f3",
+      "sourceId": "s18",
+      "sourceName": "BBC Technology",
+      "title": "Tech Now",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
+      "publishedAt": "2026-12-19T01:00:00.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技"
+      ],
+      "aiTags": [
+        "科技"
+      ],
+      "aiBrief": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
       "id": "fa0ec6c40cf42e74e",
       "sourceId": "s38",
       "sourceName": "香港電台 · 體育",
@@ -9961,32 +9604,6 @@
         "教育"
       ],
       "aiBrief": "",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f6b87e08cc625c0e6",
-      "sourceId": "s38",
-      "sourceName": "香港電台 · 體育",
-      "title": "愛華頓於英格蘭聯賽盃4:0大勝費列活特",
-      "summary": "英格蘭聯賽盃，愛華頓4:0大勝費列活特。上半場26分鐘達高斯基射入，為愛華頓先拔頭籌。 換邊後不久，愛華頓迅速擴大分差，泰亞路巴利先後在49分鐘及55分鐘建功，協助球隊遙遙領先至3:0。泰列基佐治在90分鐘射成4:0完場。 歐洲協會聯賽方面，彭拿典奈高斯與白禮頓1:1握手言和。高斯杜拉斯在32分鐘的入球，協助白禮頓領先一球完上半場。柏利斯查在62分鐘，為彭拿典奈高斯扳平比分，雙方之後再無進帳。 編輯：羅宇光",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881978-20261218.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T22:54:21.000Z",
-      "category": "sport",
-      "language": "zh-Hant",
-      "tags": [
-        "體育",
-        "香港"
-      ],
-      "aiTags": [
-        "愛華頓",
-        "費列活特",
-        "英格蘭聯賽盃",
-        "足球"
-      ],
-      "aiBrief": "愛華頓聯賽盃以4比0擊敗費列活特；柏利斯查助彭拿典扳平白禮頓。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
