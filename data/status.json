@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-25T13:00:46.201Z",
-  "count": 418,
+  "generatedAt": "2026-12-25T19:33:36.638Z",
+  "count": 414,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 64,
     "world": 100,
-    "biz": 69,
+    "biz": 64,
     "tech": 100,
-    "sport": 52,
+    "sport": 53,
     "edu": 5,
     "other": 28
   },
   "shortfall": {
     "hk": 36,
     "world": 0,
-    "biz": 31,
+    "biz": 36,
     "tech": 0,
-    "sport": 48,
+    "sport": 47,
     "edu": 95,
     "other": 72
   },
@@ -27,13 +27,13 @@
   "sourcesOk": 42,
   "sourcesFail": 4,
   "fallbackUsed": 7,
-  "bodyFetchOk": 36,
-  "bodyFetchFail": 44,
+  "bodyFetchOk": 50,
+  "bodyFetchFail": 24,
   "bodyFetchMax": 80,
   "aiOk": 0,
-  "aiFail": 80,
+  "aiFail": 74,
   "junkCount": 0,
-  "bodyFetched": 89,
+  "bodyFetched": 120,
   "errors": [
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
     "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
@@ -52,9 +52,9 @@
     "Yahoo 新聞 · 科技: Google 新聞 0 則（解不出原文 100）",
     "Google 新聞 · 香港: Google 新聞 0 則（解不出原文 30）",
     "Google 新聞 · 游泳: Google 新聞 0 則（解不出原文 100）",
-    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 20）",
+    "Google 新聞 · 門球: Google 新聞 0 則（解不出原文 21）",
     "Google 新聞 · SEN／特殊教育: Google 新聞 0 則（解不出原文 100）",
-    "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 1）"
+    "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 2）"
   ],
   "aiErrors": [
     "http_429",
