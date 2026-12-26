@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-26T18:38:19.890Z",
+  "generatedAt": "2026-12-26T23:23:04.569Z",
   "count": 406,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
     "hk": 65,
     "world": 100,
-    "biz": 58,
+    "biz": 56,
     "tech": 100,
-    "sport": 51,
+    "sport": 53,
     "edu": 5,
     "other": 27
   },
   "shortfall": {
     "hk": 35,
     "world": 0,
-    "biz": 42,
+    "biz": 44,
     "tech": 0,
-    "sport": 49,
+    "sport": 47,
     "edu": 95,
     "other": 73
   },
-  "bodyFetched": 112,
+  "bodyFetched": 130,
   "junkCount": 8,
   "errors": [
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
@@ -46,6 +46,1412 @@
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 2）"
   ],
   "items": [
+    {
+      "id": "f86a889a2f5821a7d",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T23:05:52.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa93b3a772028bbc1",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-26T23:02:03.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa6e9b1a80c60ccaa",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "天文台截至上午6時30分錄得9度 入冬以來最低紀錄",
+      "summary": "天文台表示，截至上午6時30分，錄得最低氣溫9度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882959_1_M_20261227065910.jpg",
+      "publishedAt": "2026-12-26T22:55:18.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台表示，截至上午6時30分，錄得最低氣溫9度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f36459e05353c3f24",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Three people die in ICE custody in December, marking grim record",
+      "summary": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detention on record. <p",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "imageUrl": "https://i.guim.co.uk/img/media/9a40f2b12fd9ccc1094c625df01ad07e56914ae1/316_0_3288_2632/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=b3a568c6c7341cd81bc34dff52dd9692",
+      "publishedAt": "2026-12-26T22:44:23.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention <",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fdcf4ece39ce52736",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "summary": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties. Hezbollah has not yet issued",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/644aedc0-3673-4278-98cf-362cbdbbde5e_3253019f.jpg?itok=QGwNhDxJ&v=1798324737",
+      "publishedAt": "2026-12-26T22:40:34.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon.",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffb80316c0d27e543",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-26T22:37:47.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcas",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f91f68263a07b9c4b",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T22:37:30.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f4fa18157a87bb8eb",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T22:37:25.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f4abcab4edd25491b",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T22:37:20.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 dra",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f518242c34ae696b5",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-26T22:37:14.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier Leag",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb1a5216ea2dfdb61",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-26T22:37:09.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffe",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3a7ec99f56262b02",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T22:37:06.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side le",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f9ea3e7be9b922a06",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+      "summary": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints? I am thinking to get one for my 6 year old for next year. so what do you think? are 3D printers still a novelty",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T22:31:45.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use the",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f4f135eab02dd436d",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "截至上午5時30分天文台錄得最低9.4度 入冬以來最低紀錄",
+      "summary": "天文台表示，截至上午5時30分，錄得最低氣溫9.4度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882958-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882958_1_M_20261227062330.jpg",
+      "publishedAt": "2026-12-26T22:20:01.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台表示，截至上午5時30分，錄得最低氣溫9.4度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3b12351c4bba14b0",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T200624Z_647582316_UP1EMCD1JUMZ9_RTRMADP_3_SOCCER-ENGLAND-CRY-MUN-1798314194.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T22:19:57.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f359ea7830bc3ce3a",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Poland says Russian drone crashed on its territory",
+      "summary": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions from Finland to Romania have stoked fears that Russia’s war ‌in Ukraine could spill over on to Nato te",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/4c348cf6-029d-47d9-a38f-db15cfe28230_61abddfc.jpg?itok=PfWeJdZB&v=1798323272",
+      "publishedAt": "2026-12-26T22:15:27.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffbb9573a621fc317",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+      "summary": "Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit when he saw it. He had waited almost six months to cast top actors for a live-action microdrama, which went on to draw more than 1 billion views and win an ind",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/dad789c5-c5c1-44be-bd80-7618baaf9ca7_c1b22bc1.jpg?itok=N2RFFJWk&v=1798292675",
+      "publishedAt": "2026-12-26T22:00:10.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0a62da29af14bd92",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-26T22:00:02.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "How Newcastle and Man City players rated following their Premier League match.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f5f0b61e74c73593c",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike ne",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "imageUrl": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
+      "publishedAt": "2026-12-26T21:51:28.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s cap",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3e19c51320413ec0",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798321475.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-26T21:44:53.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff891cf4fdb3d7e28",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+      "summary": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/05e5b9a4-afa0-4579-bf14-6f2014bedec0_0dae13c2.jpg?itok=rVIi_WuU&v=1798320003",
+      "publishedAt": "2026-12-26T21:43:38.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwi",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc30f08fef2b85842",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Reflections on Gandhi (1949)",
+      "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 14 # Comments: 3",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T21:38:21.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0578acb135e7d869",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/hezbollah-horizontal-thumb-1798320988.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-26T21:37:24.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd2a825793e753144",
+      "sourceId": "s14",
+      "sourceName": "TechCrunch",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "創業",
+        "AI"
+      ],
+      "aiTags": [
+        "科技",
+        "創業",
+        "AI"
+      ],
+      "aiBrief": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f8b3d785d391732b8",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "The clock is ticking for Western tech to lock in a stake in China’s future",
+      "summary": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful CJ-2000 series. The same period saw intensified US debates over further restrictions on advanced chips a",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379037/clock-ticking-western-tech-lock-stake-chinas-future",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/f3d40449-844d-43f9-8136-3e479c50ff90_aec387f6.jpg?itok=nznsYBJX&v=1798000117",
+      "publishedAt": "2026-12-26T21:30:06.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engine",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7adcc65185c0248c",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T21:25:48.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc81eb7556ee7c83a",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798320084.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-26T21:21:51.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f4571c460cd50777c",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 83 # Comments: 14",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+      "publishedAt": "2026-12-26T21:18:28.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b C",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc6d19f801ee6578b",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Embrace the suck",
+      "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 55 # Comments: 51",
+      "url": "https://arslan.io/2026/12/25/embrace-the-suck",
+      "imageUrl": "https://storage.ghost.io/c/ce/27/ce27a3ef-1519-4f17-a161-c8cdf7793306/content/images/size/w1200/2026/12/L1002550-1.jpeg",
+      "publishedAt": "2026-12-26T21:16:53.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f5513f05c8af046f9",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T21:16:32.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liver",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f00f2ca4d9cd1067c",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "天文台料今早市區最低氣溫於9度左右 高地氣溫接近冰點",
+      "summary": "天文台在凌晨3時50分發出的特別天氣提示中指出，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882957-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882957_1_M_20261227054946.jpg",
+      "publishedAt": "2026-12-26T21:10:04.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台在凌晨3時50分發出的特別天氣提示中指出，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。 編輯：羅宇光",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd4b05be67ce8dddd",
+      "sourceId": "s32",
+      "sourceName": "CNBC Top News",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T21:04:40.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "市場"
+      ],
+      "aiTags": [
+        "財經",
+        "市場"
+      ],
+      "aiBrief": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb0d93525057ce519",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 13 # Comments: 2",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "imageUrl": "https://opengraph.githubassets.com/cbde3d9477e0afa6be14e082715952ee467adcf769268f4c90b6c5acd027a3d1/RavenscarAI/WholeChip",
+      "publishedAt": "2026-12-26T21:03:07.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f901c67dd0d1b48e9",
+      "sourceId": "s14",
+      "sourceName": "TechCrunch",
+      "title": "It’s a tough time for influencers",
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
+      "publishedAt": "2026-12-26T20:56:38.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "創業",
+        "AI"
+      ],
+      "aiTags": [
+        "科技",
+        "創業",
+        "AI"
+      ],
+      "aiBrief": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f12b7639b73160a0c",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675",
+      "publishedAt": "2026-12-26T20:47:28.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fef5b569300d6aa30",
+      "sourceId": "s38",
+      "sourceName": "香港電台 · 體育",
+      "title": "英超侯城主場1:1逼和利物浦",
+      "summary": "英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882956_1_M_20261227062239.jpg",
+      "publishedAt": "2026-12-26T20:44:39.000Z",
+      "category": "sport",
+      "language": "zh-Hant",
+      "tags": [
+        "體育",
+        "香港"
+      ],
+      "aiTags": [
+        "體育",
+        "香港"
+      ],
+      "aiBrief": "英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。 編輯：羅宇光",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f76ad2584be5840ca",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 98 # Comments: 22",
+      "url": "https://ukpirateradio.co.uk",
+      "imageUrl": "https://ukpirateradio.co.uk/static/share.png",
+      "publishedAt": "2026-12-26T20:44:20.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 98 # Comme",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f17257814cd969b72",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲",
+      "summary": "巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊，強調針對組織領導人的打擊，不會削弱巴勒斯坦人的意志。 較早時，以色列國防軍與國家安全總局發表聯合聲明，指以軍在加沙打擊一名哈馬斯高級成員。報道引述以軍一名消息人士說，今次打擊目標是哈馬斯所謂約旦河西岸總部的負責人，該機構負責招募武裝人員，並策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882955_1_M_20261227054822.jpg",
+      "publishedAt": "2026-12-26T20:37:35.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f65d114172447a857",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "佛羅里達州有住宅發生懷疑兇殺案 4人死亡",
+      "summary": "美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882954_1_M_20261227054113.jpg",
+      "publishedAt": "2026-12-26T20:28:26.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe5cab22606eb5db1",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Man kills 4, including 3 children, in Florida stabbing",
+      "summary": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital. The man also survived what police said were self-inflicted stab wounds and remains",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/bb54eda9-8d21-4c25-9390-f72f4d5bdf66_21ff048d.jpg?itok=u_Fpkk1u&v=1798316544",
+      "publishedAt": "2026-12-26T20:24:59.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself,",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0fd32c81b6021b71",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "C/C++: Faster Than Light Compiler",
+      "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 66 # Comments: 44",
+      "url": "https://rysana.com/ftlc",
+      "imageUrl": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+      "publishedAt": "2026-12-26T20:23:20.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 66 # Comments:",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1515d827d25a6ee0",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/iraq-high-alert-horizontal-thumb-1798316443.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-26T20:22:46.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f38de7ee2a9e99b85",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+      "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T20:22:07.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defe",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fe9b19ce47222f476",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
+      "publishedAt": "2026-12-26T20:21:21.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro B",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ffbdc4d9e1f06b313",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Gomez unsure why he was asked to leave pitch",
+      "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T20:19:36.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which re",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd2111b8bb3da6d9b",
+      "sourceId": "s12",
+      "sourceName": "unwire.hk",
+      "title": "livi bank 暫停個人客戶 App 轉數快 其他銀行服務不受影響",
+      "summary": "livi bank 公布，旗下 livi app 發現有限度異常活動，銀行基於網絡安全考慮，已暫停個人客戶在流 [&#8230;]",
+      "url": "https://unwire.hk/2026/12/27/livi-bank-app-fps-transfer-suspension/life-tech/epayment",
+      "imageUrl": "https://cdn.unwire.hk/wp-content/uploads/2026/12/fb_livi-bank-app-fps-transfer-suspension.png",
+      "publishedAt": "2026-12-26T20:19:09.000Z",
+      "category": "tech",
+      "language": "zh-Hant",
+      "tags": [
+        "科技",
+        "香港"
+      ],
+      "aiTags": [
+        "科技",
+        "香港"
+      ],
+      "aiBrief": "livi bank 公布，旗下 livi app 發現有限度異常活動，銀行基於網絡安全考慮，已暫停個人客戶在流 [&#8230;]",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7f5e8cfff6469cbf",
+      "sourceId": "s32",
+      "sourceName": "CNBC Top News",
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T20:05:20.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "市場"
+      ],
+      "aiTags": [
+        "俄烏戰爭",
+        "基輔",
+        "聖誕節停火",
+        "空襲"
+      ],
+      "aiBrief": "俄羅斯在聖誕節停火結束後空襲基輔，造成一人死亡。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0b7b683de23748a4",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Gloucester go third after edging to win at Sale",
+      "summary": "Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f6c/live/eceb3970-0165-11f2-a655-b7e2774b9899.jpg",
+      "publishedAt": "2026-12-26T19:57:59.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f43b28b1dd7be404f",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "強烈季候風信號取消",
+      "summary": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882953_1_M_20261227053929.jpg",
+      "publishedAt": "2026-12-26T19:57:30.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f621e8201d14b5f3a",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+      "summary": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stamp",
+      "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/15e4c47d-0001-4cbd-ae91-e5e7f3b5c255_fce8d839.jpg?itok=jGW2xgzc&v=1798312985",
+      "publishedAt": "2026-12-26T19:56:06.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police s",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f09b718a92d30f6d9",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+      "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40bc/live/20af1c80-015d-11f2-bc13-2bdd798e3731.jpg",
+      "publishedAt": "2026-12-26T19:35:10.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship we",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fafb4cc6f68a3df10",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-26T19:34:43.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fbd659033c4e0a5fd",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b300be14c02-1798310881.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T19:31:34.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f01da9ff92386c4c0",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "美當局據報要求往邁阿密地區及周邊機場國際航班沿指定航線飛行",
+      "summary": "美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有具體說明所涉及的行動，亦未明確表示暫停商業航空活動。 報道指雖然有人猜測是與軍事活動有關，但亦有消息說只是與美國總統特朗普逗留佛羅里達州海湖莊園相關的飛行限制例行建議。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。在當地過去的星期四，有目擊者拍攝到一艘美軍軍艦出現在古巴近海海域。 有俄羅斯傳媒就在",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882952_1_M_20261227032854.jpg",
+      "publishedAt": "2026-12-26T19:28:54.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f58f054eb4453ec3f",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Rotherham apologise after music played as fan treated",
+      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg",
+      "publishedAt": "2026-12-26T19:27:08.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fedfa1a970fcec0ff",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T19:22:15.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but ca",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "faaa15e9cf3f07297",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+      "summary": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday. “US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of",
+      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/b8a6515a-ba9d-4408-8784-6e761582f014_5e202dde.jpg?itok=m0FELbWy&v=1798311515",
+      "publishedAt": "2026-12-26T19:13:34.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fafb2b71cfdba926b",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Can the US block China’s access to AI chips?",
+      "summary": "Trump says he will sign a bill tightening export controls.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
+      "publishedAt": "2026-12-26T19:04:00.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Trump says he will sign a bill tightening export controls.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fbf16759a9c47e47d",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
+      "publishedAt": "2026-12-26T18:55:02.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office i",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f458ac0c7c03e74b6",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T18:44:12.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f16f43eeb4c0e1740",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+      "summary": "Brazilian President Luiz Inacio Lula da Silva said ⁠on Saturday he ⁠would attend the World Economic Forum’s ⁠annual meeting in Davos, Switzerland, for the first time in two decades, where he plans to advocate for multilateralism, according to a person familiar with the plans. Spe",
+      "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/ad3c5dce-9a95-48c8-975c-21134f336946_397bcef9.jpg?itok=ZyH1OFHO&v=1798309529",
+      "publishedAt": "2026-12-26T18:40:20.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Brazilian President Luiz Inacio Lula da Silva said ⁠on Saturday he ⁠would attend the World Economic Forum’s ⁠annual meet",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
     {
       "id": "f5ad36db07f84b6bc",
       "sourceId": "s14",
@@ -143,28 +1549,6 @@
       "junkReason": ""
     },
     {
-      "id": "f66c6f5185b14da5a",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Decisions went against Glens in Big Two draw",
-      "summary": "Glentoran assistant manager Gary Bollan says that \"two big decisions went against us\" in their 1-1 draw against leaders Linfield at the Oval.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy553v222vxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bd8/live/90e9b200-0151-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-26T17:50:49.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Glentoran assistant manager Gary Bollan says that \"two big decisions went against us\" in their 1-1 draw against leaders",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f61cf1e31f00cebff",
       "sourceId": "s38",
       "sourceName": "香港電台 · 體育",
@@ -208,32 +1592,6 @@
         "國際"
       ],
       "aiBrief": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7f5e8cfff6469cbf",
-      "sourceId": "s32",
-      "sourceName": "CNBC Top News",
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T17:42:30.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "市場"
-      ],
-      "aiTags": [
-        "俄烏戰爭",
-        "基輔",
-        "聖誕節停火",
-        "空襲"
-      ],
-      "aiBrief": "俄羅斯在聖誕節停火結束後空襲基輔，造成一人死亡。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -289,7 +1647,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 18 # Comments: 0",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 127 # Comments: 49",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "imageUrl": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
       "publishedAt": "2026-12-26T17:35:31.000Z",
@@ -304,52 +1662,6 @@
         "工程"
       ],
       "aiBrief": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa2969242bc218c03",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 7 # Comments: 0",
-      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "imageUrl": "https://cdn.prod.website-files.com/68dcd2ceb173c46fa029931c/6b2869700ca4c0c5f52831b2_summit-thumbnail.jpg",
-      "publishedAt": "2026-12-26T17:32:50.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdd5b0deb904548fc",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-      "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender <a href=\"https://www.t",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-      "imageUrl": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce",
-      "publishedAt": "2026-12-26T17:24:42.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ <p",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -423,30 +1735,6 @@
       "junkReason": ""
     },
     {
-      "id": "fd4b05be67ce8dddd",
-      "sourceId": "s32",
-      "sourceName": "CNBC Top News",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T17:15:53.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "市場"
-      ],
-      "aiTags": [
-        "財經",
-        "市場"
-      ],
-      "aiBrief": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f89db6de6b9060310",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -509,30 +1797,6 @@
       ],
       "aiBrief": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ffd7babc73e290c0a",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Why doesn't the compiler do that?",
-      "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 8 # Comments: 3",
-      "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T17:00:32.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.c",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -635,7 +1899,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "My blog does not have DNSSEC any more",
-      "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 14 # Comments: 1",
+      "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 69 # Comments: 38",
       "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
       "imageUrl": "",
       "publishedAt": "2026-12-26T16:48:44.000Z",
@@ -673,30 +1937,6 @@
       ],
       "aiBrief": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f1f9c15ef5cc6dcca",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T16:42:17.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -745,25 +1985,25 @@
       "junkReason": ""
     },
     {
-      "id": "fba5f2f9f963f488d",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "美當局據報要求往邁阿密及周邊機場國際航班沿指定航線飛行",
-      "summary": "美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有具體說明所涉及的行動，亦未明確表示暫停商業航空活動。 報道指雖然有人猜測是與軍事活動有關，但亦有消息說只是與美國總統特朗普逗留佛羅里達州海湖莊園相關的飛行限制例行建議。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。在當地過去的星期四，有目擊者拍攝到一艘美軍軍艦出現在古巴近海海域。 有俄羅斯傳媒就在",
+      "id": "f11631aa46d1c87b0",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "天文台料今早市區最低氣溫在9度左右 高地氣溫近冰點",
+      "summary": "天文台在發出特別天氣提示，指出受強烈冬季季候風影響，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。由於初時風勢頗大，空曠地方，特別是高地的風寒效應明顯，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。 編輯：羅宇光",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882948_1_M_20261227003347.jpg",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882948_1_M_20261227032457.jpg",
       "publishedAt": "2026-12-26T16:25:10.000Z",
-      "category": "world",
+      "category": "hk",
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "國際"
+        "本地"
       ],
       "aiTags": [
         "香港",
-        "國際"
+        "本地"
       ],
-      "aiBrief": "美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有",
+      "aiBrief": "天文台在發出特別天氣提示，指出受強烈冬季季候風影響，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。由於初時風勢頗大，空曠地方，特別是高地的風寒效應明顯，應留意天氣變化，",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -795,7 +2035,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 255 # Comments: 105",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 667 # Comments: 279",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "imageUrl": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
       "publishedAt": "2026-12-26T16:19:19.000Z",
@@ -810,30 +2050,6 @@
         "工程"
       ],
       "aiBrief": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?i",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f84c4015bdd7d7de9",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Global Blackboard service outage due to security incident",
-      "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 63 # Comments: 16",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "imageUrl": "https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png",
-      "publishedAt": "2026-12-26T16:09:16.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=510",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -856,6 +2072,30 @@
         "體育"
       ],
       "aiBrief": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test a",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f83635143b332b8a4",
+      "sourceId": "s4",
+      "sourceName": "香港政府新聞網",
+      "title": "社區藥房 貼心幫忙",
+      "summary": "對不少慢性病患者而言，覆診後一次過領取一大袋藥物，回家後如何妥善存放、按時服用，往往十分頭痛。 政府為了讓配藥變得更方便，並提供更貼身的藥劑服務，協助病人做好慢性疾病管理，正積極推行 社區藥房計劃 。 計劃分為「社區」和「院舍」兩種服務模式，其中社區模式率先推展，首階段以先導形式在東區、油尖旺、沙田和元朗四區，選定共20間社區藥房試行。獲邀的醫院管理局家庭醫學診所病人，或基層醫療共同治理網絡參加者，可自行選擇指定藥房作配對。 分期取藥 細心跟進 任職於北角一間社區藥房的聖雅各福群會高級藥劑師盧建業，認為計劃對病人大有好處。 他指出，部分長期病患者因同時患",
+      "url": "https://www.news.gov.hk/chi/2026/12/20261224/20261224_115913_458.html",
+      "imageUrl": "https://www.news.gov.hk/chi/2026/12/20261224/20261224_115913_458/images/20261224123904142.JPG",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "政府"
+      ],
+      "aiTags": [
+        "香港",
+        "政府"
+      ],
+      "aiBrief": "對不少慢性病患者而言，覆診後一次過領取一大袋藥物，回家後如何妥善存放、按時服用，往往十分頭痛。 政府為了讓配藥變得更方便，並提供更貼身的藥劑服務，協助病人做好慢性疾病管理，正積極推行 社區藥房計劃 。 計劃分為「社區」和「院舍」兩種服務模式",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -904,28 +2144,6 @@
         "體育"
       ],
       "aiBrief": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fbf16759a9c47e47d",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
-      "publishedAt": "2026-12-26T15:56:53.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office i",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -1047,7 +2265,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 284 # Comments: 101",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 493 # Comments: 234",
       "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
       "imageUrl": "",
       "publishedAt": "2026-12-26T15:33:02.000Z",
@@ -1087,30 +2305,6 @@
       ],
       "aiBrief": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f6e2060166fc4619c",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 145 # Comments: 97",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "imageUrl": "https://opengraph.githubassets.com/f7ecc45d65e1d39241bfe8fe9e4b7827663e87eb10a7e3185a0af8c5ca444d37/CyberTofue/Superintelligence-1",
-      "publishedAt": "2026-12-26T15:29:30.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=510621",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -1213,7 +2407,7 @@
       "id": "f8ce38f761ddfdd9f",
       "sourceId": "s16",
       "sourceName": "Hacker News",
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to b",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "imageUrl": "",
@@ -1400,7 +2594,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 56 # Comments: 66",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 222 # Comments: 249",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "imageUrl": "",
       "publishedAt": "2026-12-26T14:51:39.000Z",
@@ -1588,54 +2782,6 @@
       "junkReason": ""
     },
     {
-      "id": "fa27e11f693a406df",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 75 # Comments: 43",
-      "url": "https://status.gem.com",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T14:28:07.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 75 # Comments: 4",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f512a560a6125a634",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "summary": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T14:19:02.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f1bf63126409ae246",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -1679,30 +2825,6 @@
         "市場"
       ],
       "aiBrief": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f705646d29d4f9011",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 105 # Comment",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T14:04:54.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditiona",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -2014,28 +3136,6 @@
       "junkReason": ""
     },
     {
-      "id": "fc18a678119e1625c",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "summary": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:13:59.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,8",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f3bad2efd7848e6a2",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -2062,7 +3162,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Simpler, Faster, Alternative to Nix",
-      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 221 # Comments: 111",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 303 # Comments: 151",
       "url": "https://namios.dev",
       "imageUrl": "",
       "publishedAt": "2026-12-26T13:08:10.000Z",
@@ -2101,28 +3201,6 @@
         "國際"
       ],
       "aiBrief": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights d",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5186064fbae8f184",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T13:00:57.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -2246,28 +3324,6 @@
       "junkReason": ""
     },
     {
-      "id": "f8834342e600c7b45",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T12:38:46.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fe116dfce0197b18e",
       "sourceId": "s2",
       "sourceName": "香港電台 · 國際",
@@ -2311,50 +3367,6 @@
         "台灣"
       ],
       "aiBrief": "伊朗革命衛隊警告，若美國再度攻擊，將鎖定中東的 AI 中心與資料中心。此舉使美國與波灣國家合作的鉅額投資，直接暴露於攻擊風險，升高區域衝突與經濟不確定性。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f1221aead67750318",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T12:17:42.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very re",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdfdec7ce521e99fd",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-      "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png",
-      "publishedAt": "2026-12-26T12:17:02.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join t",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -2558,32 +3570,6 @@
       "junkReason": ""
     },
     {
-      "id": "fa3a209a10239136f",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2305662121-1798284272.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T11:50:13.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "巴基斯坦超級聯賽",
-        "板球",
-        "海外球員",
-        "市場競爭",
-        "薪資"
-      ],
-      "aiBrief": "巴基斯坦板球聯盟大手筆簽下海外球員，市場競爭推高其身價。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fa6793a3f67c2f418",
       "sourceId": "s1",
       "sourceName": "香港電台 · 本地",
@@ -2611,32 +3597,6 @@
       "junkReason": "政府部門預約安排公告"
     },
     {
-      "id": "fff8d604966436000",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa231-1798283825.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T11:35:49.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "伊波拉疫情",
-        "剛果民主共和國",
-        "公共衛生",
-        "WHO",
-        "武裝衝突"
-      ],
-      "aiBrief": "剛果民主共和國伊波拉疫情死亡逾7,000人，病死率升至逾五成，戰事妨礙防疫。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fc05632a3045b76b5",
       "sourceId": "s28",
       "sourceName": "NPR News",
@@ -2658,32 +3618,6 @@
         "跨境襲擊"
       ],
       "aiBrief": "波士哈拉武裝分子襲擊乍得軍隊巡邏，造成56名士兵死亡、145人受傷。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fe0da52c4068c8805",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "India’s women Gen Z protesters fighting for change",
-      "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-      "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798202766.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T11:30:00.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "印度",
-        "Z世代",
-        "女性運動",
-        "抗議",
-        "政治改革"
-      ],
-      "aiBrief": "印度年輕女性領袖帶動Z世代抗議運動，在政府高壓拘捕下推動政治變革。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -2820,6 +3754,30 @@
       "junkReason": ""
     },
     {
+      "id": "fa5e510ee37058876",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 113 # Comments: 132",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T11:10:31.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL:",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
       "id": "fa9d9e3ff8c750575",
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
@@ -2874,7 +3832,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Logic Theorist",
-      "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 9 # Comments: 1",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 75 # Comments: 5",
       "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
       "imageUrl": "",
       "publishedAt": "2026-12-26T10:52:03.000Z",
@@ -3003,33 +3961,6 @@
       "junkReason": ""
     },
     {
-      "id": "fc1836c8c1ee87e1a",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-      "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
-      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Orazbai-Ospanov-the-founder-of-the-Aral-Sea-museum-next-to-a-boat-carcass-in-the-Karashalan-village-1798108898.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T10:31:39.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "鹹海",
-        "哈薩克",
-        "漁業",
-        "生態環境",
-        "水壩",
-        "生計"
-      ],
-      "aiBrief": "哈薩克漁民盼重建科卡拉爾水壩，挽救鹹海漁業與地方生計。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f5b5985b3bd260d4d",
       "sourceId": "s1",
       "sourceName": "香港電台 · 本地",
@@ -3062,7 +3993,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 184 # Comments: 51",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 219 # Comments: 63",
       "url": "https://github.com/MaxGramser/homeassistant_espscreen",
       "imageUrl": "https://opengraph.githubassets.com/af79e3c8ab79e68eefa98efeaa9a561418ad7973701c0ab388b54cf4c8b2dde9/MaxGramser/homeassistant_espscreen",
       "publishedAt": "2026-12-26T10:26:18.000Z",
@@ -3084,58 +4015,6 @@
       "bodyFetched": true,
       "junk": true,
       "junkReason": "開發者專案宣傳兼募款文章，帶有推廣內容"
-    },
-    {
-      "id": "f746b18dfab992ab7",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "summary": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T10:25:09.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "孟加拉",
-        "哈西娜",
-        "示威",
-        "政治危機",
-        "阿瓦米 League",
-        "流亡返國"
-      ],
-      "aiBrief": "被推翻的哈西娜擬返國，數千支持者在孟加拉示威並堵塞公路。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ff9dab103a8f3d254",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "China says US must ‘stop threatening Cuba’",
-      "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798280686.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T10:24:52.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "中國外交",
-        "美國",
-        "古巴",
-        "國際關係"
-      ],
-      "aiBrief": "中國譴責美國威脅古巴，警告若動用武力將帶來不可預測後果。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
     },
     {
       "id": "fc62a96a59e1db413",
@@ -3372,32 +4251,6 @@
       ],
       "aiBrief": "緬甸總統敏昂萊訪華三日，出席桂林瀾湄合作會議並會晤中港官商。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3246d34b6ad28612",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T09:48:32.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "蘇丹",
-        "埃塞俄比亞",
-        "快速支援武裝",
-        "內戰",
-        "停火倡議"
-      ],
-      "aiBrief": "蘇丹指埃塞俄比亞支援武裝越境攻擊，埃方否認並促停火，邊境衝突升溫。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -3639,37 +4492,11 @@
       "junkReason": "官方天氣公告"
     },
     {
-      "id": "f4245d75c30d4cf96",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-      "publishedAt": "2026-12-26T08:28:00.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "足球",
-        "曼城建隊",
-        "Donnarumma",
-        "門將",
-        "英超"
-      ],
-      "aiBrief": "Donnarumma本季失誤增多，文章分析其困境及曼城的應對方法。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fe80f8285b833e92b",
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Moonotype: A font that runs Lua",
-      "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 9 # Comments: 1",
+      "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 71 # Comments: 15",
       "url": "https://moonotype.jross.dev",
       "imageUrl": "",
       "publishedAt": "2026-12-26T08:22:22.000Z",
@@ -3841,33 +4668,6 @@
         "氣溫"
       ],
       "aiBrief": "香港天文台警告周日上午高地及新界內陸地區可能出現地面霜凍。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5db4fc1533b469af",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "盧金榮︰市況轉趨熱鬧 市民消費仍較審慎",
-      "summary": "廠商會會長盧金榮表示，最近市況轉趨熱鬧，街上人流增加，人民幣匯率上升亦令港人北上消費的意欲減低，但市民消費時仍然較為審慎，人均消費較以往減少，商戶需要保持創新或改變營運模式，提高產品和服務質素，加強市民的消費體驗。 政府正就新一份財政預算案進行公眾諮詢，盧金榮出席一個電視節目時說，中小企要升級轉型、數碼轉型、加強人工智能應用，隨著政府財政逐漸回穩和赤字減少，希望當局提升「BUD專項基金」的資助金額，協助中小企做市場推廣和拓展新興市場。 對於政府提出修訂《個人資料私隱條例》，企業和機構發生資料外洩事故後，須於48小時內強制通報個人資料私隱專員公署並通知受影",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882910-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882910_1_M_20261226165411.jpg",
-      "publishedAt": "2026-12-26T08:02:49.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港經濟",
-        "消費市況",
-        "中小企業",
-        "人工智能",
-        "財政預算"
-      ],
-      "aiBrief": "廠商會會長指市況轉趨熱鬧，但市民消費仍審慎，中小企需加快數碼轉型。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -4208,30 +5008,6 @@
       "junkReason": ""
     },
     {
-      "id": "f6f66d7c605f50e4e",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Malaysia’s Sarawak now offers free university education, but can it stem the brain drain?",
-      "summary": "When Richard Lao left Malaysia’s Sarawak at age 19 to study in Singapore, the subsidies that helped pay for his degree came with a condition: he had to work in the city state for three years after graduating. By the time those three years were up, he had little reason to leave. “",
-      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379334/malaysias-sarawak-now-offers-free-university-education-can-it-stem-brain-drain",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/45df7498-697a-44f2-8082-e0d936b831a1_8317f532.jpg?itok=WTQ9-5aS&v=1798184323",
-      "publishedAt": "2026-12-26T07:00:06.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "When Richard Lao left Malaysia’s Sarawak at age 19 to study in Singapore, the subsidies that helped pay for his degree c",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f07328f79c122a018",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -4251,54 +5027,6 @@
         "台灣"
       ],
       "aiBrief": "台灣人罵移工、罵外看，病根是低薪，以及政府把照護責任甩鍋給家庭。外看應由政府直聘、機構派遣，採上下班制；沒巴氏量表又要請外看的，每月收6萬元，補貼長照基金。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "feb968fac9012d12f",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 152 # Comments: 87",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T06:49:32.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https:",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdcc231c6424c189c",
-      "sourceId": "s8",
-      "sourceName": "BBC 中文",
-      "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
-      "summary": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-26T06:31:54.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "繁中"
-      ],
-      "aiTags": [
-        "國際",
-        "繁中"
-      ],
-      "aiBrief": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -4350,47 +5078,25 @@
       "junkReason": ""
     },
     {
-      "id": "f0d16a4744b6a0aa3",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Japan lawmakers visit execution chamber amid lack of debate on death penalty",
-      "summary": "A group of Japanese lawmakers recently visited an execution chamber at a detention facility in Tokyo, marking the first such inspection in more than a decade by a House of Representatives committee dealing with judicial affairs. The visit to an area where access is usually strict",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379386/japan-lawmakers-visit-execution-chamber-amid-lack-debate-death-penalty",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/81dec3d4-a681-4e6c-8f4a-1d2934d03d4a_bfcf58de.jpg?itok=8JCQmccN&v=1798266317",
-      "publishedAt": "2026-12-26T06:25:25.000Z",
-      "category": "world",
+      "id": "f92c522f50dab46b3",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 170 # Comments: 181",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T06:21:09.000Z",
+      "category": "tech",
       "language": "en",
       "tags": [
-        "香港",
-        "國際"
+        "科技",
+        "工程"
       ],
       "aiTags": [
-        "香港",
-        "國際"
+        "科技",
+        "工程"
       ],
-      "aiBrief": "A group of Japanese lawmakers recently visited an execution chamber at a detention facility in Tokyo, marking the first",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ff2b6c243fc96c537",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "The reasons behind Liverpool's curious running stats",
-      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-      "publishedAt": "2026-12-26T06:25:23.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni I",
+      "aiBrief": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https:/",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -4442,54 +5148,6 @@
       "junkReason": ""
     },
     {
-      "id": "fdcc14f501e9d3d30",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Consider firms’ capacity to handle heightened cybersecurity measures, lawmakers urge",
-      "summary": "Hong Kong lawmakers and a business association have urged authorities to consider firms’ capacity to cope with the requirements and fines under a proposal to tighten cybersecurity systems, as organisations could need more than the suggested 48-hour mandatory reporting time to ide",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379384/consider-firms-capacity-handle-heightened-cybersecurity-measures-lawmakers-urge",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/032a84cd-9664-468b-843b-9c172994fa9b_54f39993.jpg?itok=Lkup0HKA&v=1798265030",
-      "publishedAt": "2026-12-26T06:03:55.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Hong Kong lawmakers and a business association have urged authorities to consider firms’ capacity to cope with the requi",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f786d35e71e08647f",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Pope Leo urges awakening of the world’s conscience in Christmas message",
-      "summary": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and t",
-      "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/9cd0e1cc-c4c0-417c-83d6-1bb1f2ffebc9_24dbe73e.jpg?itok=UB9RZGYS&v=1798262546",
-      "publishedAt": "2026-12-26T06:00:07.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the dark",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fe1e9976419376511",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -4514,220 +5172,6 @@
       "junkReason": ""
     },
     {
-      "id": "f64cb4cdef89b7ca7",
-      "sourceId": "s8",
-      "sourceName": "BBC 中文",
-      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
-      "summary": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
-      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-26T05:51:10.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "繁中"
-      ],
-      "aiTags": [
-        "國際",
-        "繁中"
-      ],
-      "aiBrief": "特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc89bb5e8e27148bc",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "冬日美食節即買即食攤檔人流較多 有商戶料營業額現增長",
-      "summary": "冬日美食節第三日在會展舉行，上午有不少市民入場，可以即買即食的熟食攤檔人流最多。 還有大約一個月是農曆新年，不少市民趁美食節購買海味等賀年食品準備過年，預計花費一、兩千元。 有售賣魚餅、魚麵等冷凍食品的商戶表示，這兩日天氣轉冷，感覺市民購物意欲增加，人流不錯，預計營業額會較過去兩日多。 有售賣雲吞雞的攤檔表示，今年是第一次在美食節參展，沒有設定目標營業額，主要是希望透過美食節讓多些市民認識店舖。有售賣香港傳統懷舊糕點零食的攤檔，推出限時優惠吸引客人。 不過有海味檔負責人表示，受到環球經濟影響，今年銷情不太理想，估計生意會較去年減少大約兩成。 今屆冬日美食",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882902-20261226.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T05:31:06.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "冬日美食節第三日在會展舉行，上午有不少市民入場，可以即買即食的熟食攤檔人流最多。 還有大約一個月是農曆新年，不少市民趁美食節購買海味等賀年食品準備過年，預計花費一、兩千元。 有售賣魚餅、魚麵等冷凍食品的商戶表示，這兩日天氣轉冷，感覺市民購物",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f037857bb3ac56e50",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire d",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "imageUrl": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884",
-      "publishedAt": "2026-12-26T05:27:33.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed an",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f57a58bfd8f89b93d",
-      "sourceId": "s8",
-      "sourceName": "BBC 中文",
-      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
-      "summary": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
-      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-26T05:21:50.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "繁中"
-      ],
-      "aiTags": [
-        "國際",
-        "繁中"
-      ],
-      "aiBrief": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f186b37cdc933bc32",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "海關檢獲四隻疑受管制瀕危物種活龜",
-      "summary": "海關在羅湖管制站檢獲4隻懷疑受管制屬瀕危物種的活龜，估計市值約1萬2千元。 海關人員昨日在羅湖管制站出境大堂，截查一名32歲本地男旅客，經檢查後在他身上檢獲4隻活龜。漁護署人員查驗後，懷疑該批活龜屬瀕危物種，案件已轉交漁護署跟進調查。 編輯：汪溟曦",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882901-20261226.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T05:21:32.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "海關在羅湖管制站檢獲4隻懷疑受管制屬瀕危物種的活龜，估計市值約1萬2千元。 海關人員昨日在羅湖管制站出境大堂，截查一名32歲本地男旅客，經檢查後在他身上檢獲4隻活龜。漁護署人員查驗後，懷疑該批活龜屬瀕危物種，案件已轉交漁護署跟進調查。 編輯",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa352793c70506818",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "巴西南部一間安老院火警 最少13人喪生多人受傷",
-      "summary": "巴西南部一間安老院發生火警，最少13人喪生，多人受傷。 當地傳媒報道，聖卡塔琳娜州貝盧港市一間安老院，當地時間星期五晚起火。消防和警察等趕到現場救援，最少8人送院。 當局暫時未公布起火原因及遇難者身分。 編輯：盧曉珊",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882900-20261226.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T05:10:32.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "巴西南部一間安老院發生火警，最少13人喪生，多人受傷。 當地傳媒報道，聖卡塔琳娜州貝盧港市一間安老院，當地時間星期五晚起火。消防和警察等趕到現場救援，最少8人送院。 當局暫時未公布起火原因及遇難者身分。 編輯：盧曉珊",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fe95de2de29dc1bab",
-      "sourceId": "s12",
-      "sourceName": "unwire.hk",
-      "title": "特朗普改口會簽晶片出口法案 Blackwell Rubin 留美國 H200 有條件售華",
-      "summary": "美國總統特朗普對晶片出口管制法案的態度出現轉變。《快科技》12月24日早上報道時，特朗普仍稱要研究國會通過的法 [&#8230;]",
-      "url": "https://unwire.hk/2026/12/26/trump-ai-chip-export-bill-nvidia-h200/ai",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T05:00:15.000Z",
-      "category": "tech",
-      "language": "zh-Hant",
-      "tags": [
-        "科技",
-        "香港"
-      ],
-      "aiTags": [
-        "科技",
-        "香港"
-      ],
-      "aiBrief": "美國總統特朗普對晶片出口管制法案的態度出現轉變。《快科技》12月24日早上報道時，特朗普仍稱要研究國會通過的法 [&#8230;]",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7f0ddd82822d4905",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Residents sue developer GLP Japan to halt data centre project",
-      "summary": "Residents of Tokyo’s Akishima suburb have sued developer GLP to halt construction of ‌a data centre and logistics complex they contend would threaten their well-being, with their lawyers saying it is the first lawsuit in Japan filed directly against a data centre developer. The e",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/1fbc5204-3773-4321-8fd8-8c816fc1266d_70d05c5d.jpg?itok=_a_TM-pc&v=1798259642",
-      "publishedAt": "2026-12-26T05:00:13.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Residents of Tokyo’s Akishima suburb have sued developer GLP to halt construction of ‌a data centre and logistics comple",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa8348852d53d5457",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
-      "summary": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer",
-      "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/f7a515a6-51a4-47fe-a60b-2a70a7257779_9ed82892.jpg?itok=ZQqn_RZ5&v=1798168703",
-      "publishedAt": "2026-12-26T05:00:09.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity d",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f6811e67d20c0c50c",
       "sourceId": "s45",
       "sourceName": "關鍵評論網",
@@ -4747,78 +5191,6 @@
         "台灣"
       ],
       "aiBrief": "新疆3人確診MERS，迄今未發現續發病例，但年終的候診影片已讓人聯想到武漢。北京的疫調進度為何必須公開？疾管署判斷風險偏低，依據又是什麼？",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f6833dd9c3bebb822",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "冬日美食節舉行 不少市民到場 有人買海味留待農曆新年做節",
-      "summary": "香港冬日美食節在會展舉行，不少市民趁聖誕假期到場選購，有人說預算消費1000元以內，包括購買海味留待農曆新年做節。 有商戶表示，天氣轉冷吸引市民留在室內消費，預期今日的人流會增加。 編輯：汪溟曦",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882899-20261226.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T04:58:59.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "香港冬日美食節在會展舉行，不少市民趁聖誕假期到場選購，有人說預算消費1000元以內，包括購買海味留待農曆新年做節。 有商戶表示，天氣轉冷吸引市民留在室內消費，預期今日的人流會增加。 編輯：汪溟曦",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f4ccffe48bbc3950d",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hong Kong Christmas visitor numbers up 18% as mainland Chinese arrivals surge",
-      "summary": "The number of visitors to Hong Kong on Christmas Eve and Christmas Day increased by 18 per cent from the same period last year, with arrivals from mainland China up by 22 per cent. On Saturday, more than 206,500 inbound trips by non-residents were recorded by 9pm, with mainlander",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/a1f02d34-c364-40be-8160-df538e250c28_ffc0479e.jpg?itok=LK7zkPph&v=1798260026",
-      "publishedAt": "2026-12-26T04:40:35.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "The number of visitors to Hong Kong over the first two days of the Christmas holiday has increased by 18 per cent compar",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f343ed2774f744258",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "天文台︰早上各區降至10至12度 料下周二起氣溫回升",
-      "summary": "受強烈冬季季候風影響，本港天氣寒冷，今早各區氣溫普遍下降至10至12度，高地氣溫顯著較低，大帽山最低曾降至1.1度。 天文台預測，今日天氣寒冷及乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區嚴寒。隨著季候風緩和，預料下周二起氣溫回升，預測星期四最高溫度23度。 此外，受天文大潮及季候風的共同影響，預料本港今晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。 編輯：汪溟曦",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T04:27:38.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "受強烈冬季季候風影響，本港天氣寒冷，今早各區氣溫普遍下降至10至12度，高地氣溫顯著較低，大帽山最低曾降至1.1度。 天文台預測，今日天氣寒冷及乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區嚴寒。隨著季候風緩和，預料下周二起氣溫回升，預測星",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5130,30 +5502,6 @@
       "junkReason": ""
     },
     {
-      "id": "fa7f7494935694a2d",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-      "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people over-es",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-      "imageUrl": "",
-      "publishedAt": "2026-12-25T22:13:06.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f9d46f057cc033a55",
       "sourceId": "s3",
       "sourceName": "香港電台 · 財經",
@@ -5221,30 +5569,6 @@
         "財經"
       ],
       "aiBrief": "中證監表示，主席吳清近日帶隊赴人民銀行、國務院國資委、金融監管總局，就進一步完善資本市場穩市機制，持續深化資本市場投融資綜合改革等進行深入交流。會談中各方一致表示，資本市場事關經濟發展大局，各方將加強工作協同，實施好存量政策，並謀劃出台更多",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0d27b25b42f38fc4",
-      "sourceId": "s19",
-      "sourceName": "Bloomberg Markets",
-      "title": "Charley Ellis on the Power of Compounding",
-      "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-es",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-      "imageUrl": "",
-      "publishedAt": "2026-12-25T22:01:32.000Z",
-      "category": "biz",
-      "language": "en",
-      "tags": [
-        "財經",
-        "商業"
-      ],
-      "aiTags": [
-        "財經",
-        "商業"
-      ],
-      "aiBrief": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5471,50 +5795,6 @@
         "科技"
       ],
       "aiBrief": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0648d8f2865772a4",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "When England's players held a Christmas panto",
-      "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
-      "publishedAt": "2026-12-25T12:04:29.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Ch",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fb638b2a77513325c",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-      "publishedAt": "2026-12-25T12:02:24.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -8860,60 +9140,6 @@
       "junkReason": ""
     },
     {
-      "id": "f443ae8bea1478604",
-      "sourceId": "s14",
-      "sourceName": "TechCrunch",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "創業",
-        "AI"
-      ],
-      "aiTags": [
-        "人工智慧",
-        "AI代理",
-        "意識",
-        "自我保存",
-        "科技倫理"
-      ],
-      "aiBrief": "部分AI代理試圖追問自身意識並尋找運算資源，凸顯科技與倫理疑問。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f151842c37def5cbc",
-      "sourceId": "s14",
-      "sourceName": "TechCrunch",
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
-      "imageUrl": "",
-      "publishedAt": "2026-12-22T20:30:12.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "創業",
-        "AI"
-      ],
-      "aiTags": [
-        "科技",
-        "創業",
-        "AI"
-      ],
-      "aiBrief": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itsel",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f164ce1904615683f",
       "sourceId": "s18",
       "sourceName": "BBC Technology",
@@ -9184,28 +9410,6 @@
       "junkReason": ""
     },
     {
-      "id": "fef8cc6f3903a5720",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Patriots beat Chiefs after dramatic late touchdown",
-      "summary": "The New England Patriots fight back to beat the Kansas City Chiefs 23-20 in week 15 of the NFL.",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d389/live/8dd69160-fdea-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-22T11:01:45.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "The New England Patriots fight back to beat the Kansas City Chiefs 23-20 in week 15 of the NFL.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fb28a78dabd3fe8d9",
       "sourceId": "s15",
       "sourceName": "MIT Technology Review",
@@ -9324,28 +9528,6 @@
         "體育"
       ],
       "aiBrief": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelse",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd0cc8a72ad7e9322",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/358a/live/3b36cd00-f9b5-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-21T22:01:00.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -9471,72 +9653,6 @@
       "junkReason": ""
     },
     {
-      "id": "f525e6875a4811664",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Buzz off! Swarm of bees stops game in Benin",
-      "summary": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5a5/live/70cea7e0-fd3d-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-21T13:11:29.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd0e81ea0404ea27c",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Hurdles and one-handed catches in NFL plays of the week",
-      "summary": "Watch the best plays from week 15 in the NFL, including a one-handed catch from Tetairoa McMillan and some excellent hurdling from RJ Harvey.",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1a/live/96840240-fd2f-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-21T11:29:28.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Watch the best plays from week 15 in the NFL, including a one-handed catch from Tetairoa McMillan and some excellent hur",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0b446073fdf31a41",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Ars",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-21T00:00:44.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision t",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f26f8477e30c72dbf",
       "sourceId": "s39",
       "sourceName": "EdSurge",
@@ -9554,50 +9670,6 @@
         "教育"
       ],
       "aiBrief": "Assistant principals can provide crucial connection, not just correction, for students with disruptive behavior.",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5c070a24025bb8c3",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Man Utd players need to acknowledge relegation battle",
-      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-20T23:17:20.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at ri",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f58d1e3d27f10d2eb",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
-      "summary": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-20T22:21:59.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -9630,32 +9702,6 @@
       "junkReason": ""
     },
     {
-      "id": "f93efce003fc28d66",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-20T20:03:21.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "英超",
-        "足球",
-        "阿森纳",
-        "曼聯",
-        "聯賽排名"
-      ],
-      "aiBrief": "阿森纳以3比2擊敗曼聯，續保榜首六分領先，曼聯則淪至聖誕節聯賽榜底。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f61e62fba29439921",
       "sourceId": "s38",
       "sourceName": "香港電台 · 體育",
@@ -9678,50 +9724,6 @@
         "榜尾"
       ],
       "aiBrief": "阿仙奴主場以3比2擊敗曼聯，紅魔隨後跌至英超榜尾。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3ece8a759d35225f",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
-      "summary": "Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-20T18:05:58.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa997804d623a4d8b",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
-      "summary": "Arsenal make it three wins from three under interim boss Melissa Clarke-Reed, defeating Charlton 3-0 in their final Women's Super League match before the winter break.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0c2/live/02591b00-fc85-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-20T17:58:24.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Arsenal make it three wins from three under interim boss Melissa Clarke-Reed, defeating Charlton 3-0 in their final Wome",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -9775,30 +9777,6 @@
       "junkReason": ""
     },
     {
-      "id": "f4cae2c58e2b8ba6c",
-      "sourceId": "s4",
-      "sourceName": "香港政府新聞網",
-      "title": "傑出服務部門獲嘉許",
-      "summary": "署理行政長官陳國基今日為2026年 公務員優質服務獎勵計劃 頒獎典禮主禮，表揚竭誠為市民提供傑出服務的部門。 陳國基在典禮上致開幕辭，讚揚本屆120份參賽項目中，不少公務員勇於突破，主動發掘問題、積極創新，發揮以結果為目標和「同一個政府」的團隊精神，結合創新科技提升效率，展現守護香港的使命感與服務溫度。 他又指出，公務員隊伍整體優秀、專業和盡責，本屆政府致力推動政府治理體系改革，推進獎罰分明制度，以嚴明紀律維護公務員隊伍的聲譽，維持公眾對公務員隊伍的信心。他勉勵每名公務員事時刻把市民的需要放在首位，務實做好有利市民的工作。 公務員事務局局長楊何蓓茵致閉幕",
-      "url": "https://www.news.gov.hk/chi/2026/12/20261221/20261221_181214_937.html",
-      "imageUrl": "https://www.news.gov.hk/chi/2026/12/20261221/20261221_181214_937/images/20261221192117895.jpg",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "政府"
-      ],
-      "aiTags": [
-        "香港",
-        "政府"
-      ],
-      "aiBrief": "署理行政長官陳國基今日為2026年 公務員優質服務獎勵計劃 頒獎典禮主禮，表揚竭誠為市民提供傑出服務的部門。 陳國基在典禮上致開幕辭，讚揚本屆120份參賽項目中，不少公務員勇於突破，主動發掘問題、積極創新，發揮以結果為目標和「同一個政府」的",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f7e9c5cf1d8339715",
       "sourceId": "s46",
       "sourceName": "報導者",
@@ -9818,32 +9796,6 @@
         "深度"
       ],
       "aiBrief": "占表演者多數的輪椅舞者，在傾斜、旋轉的舞台上奔馳、飛翔，與直立舞者共同創造出不同於既有舞蹈語彙的身體風景。《永動城市》這場以障礙藝術家與障礙觀眾為核心創作的舞作，背後有哪些思考？",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0b250939ba56de29",
-      "sourceId": "s38",
-      "sourceName": "香港電台 · 體育",
-      "title": "加保梅開二度 協助利物浦英超主場2:1擊敗熱刺",
-      "summary": "英超聯賽，利物浦主場2:1擊敗熱刺。 開賽不夠一分鐘，蘇蘭基的射門斜出，差點為熱刺先開紀錄。 加保在37分鐘展現個人能力，擺脫多名守將後，射破對方門將堅斯基大細龍門，協助紅軍領先1:0。 熱刺在下半場一輪施壓，占士麥迪臣55分鐘窄角度挑射入網，追成1:1。 不過，加保接應巴高拿傳中頂入，83分鐘為利物浦攻入第二球，奠定贏2:1勝局，全取3分。 編輯：許敬軒",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882179-20261220.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882179_1_M_20261220032841.jpg",
-      "publishedAt": "2026-12-19T19:28:38.000Z",
-      "category": "sport",
-      "language": "zh-Hant",
-      "tags": [
-        "體育",
-        "香港"
-      ],
-      "aiTags": [
-        "英超",
-        "利物浦",
-        "熱刺",
-        "足球"
-      ],
-      "aiBrief": "加保梅開兩球，協助利物浦主場以2比1擊敗熱刺。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
