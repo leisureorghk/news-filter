@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-26T23:23:04.569Z",
-  "count": 406,
+  "generatedAt": "2026-12-27T04:07:28.816Z",
+  "count": 407,
   "target": 700,
   "targetPerCategory": 100,
   "categories": {
-    "hk": 65,
+    "hk": 64,
     "world": 100,
-    "biz": 56,
+    "biz": 57,
     "tech": 100,
-    "sport": 53,
+    "sport": 54,
     "edu": 5,
     "other": 27
   },
   "shortfall": {
-    "hk": 35,
+    "hk": 36,
     "world": 0,
-    "biz": 44,
+    "biz": 43,
     "tech": 0,
-    "sport": 47,
+    "sport": 46,
     "edu": 95,
     "other": 73
   },
-  "bodyFetched": 130,
-  "junkCount": 8,
+  "bodyFetched": 137,
+  "junkCount": 4,
   "errors": [
     "中央社 · 國際: https://feeds.feedburner.com/rsscna/intl: HTTP 404",
     "Yahoo 財經 · 香港: https://hk.finance.yahoo.com/news/rssindex: HTTP 404",
@@ -46,6 +46,1238 @@
     "Google 新聞 · SEN 游泳: Google 新聞 0 則（解不出原文 2）"
   ],
   "items": [
+    {
+      "id": "fee8e825784d1fa9c",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Charity calls for better mental health support for ethnic minority Hongkongers",
+      "summary": "Growing up in Hong Kong, Aisha* struggled with self-doubt and insecurity about her cultural identity and sometimes had suicidal thoughts. A third-generation Pakistani Hongkonger whose grandfather served in the police force, the 20-year-old faced discrimination from an early age d",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379428/charity-calls-better-mental-health-support-ethnic-minority-hongkongers",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/323e21bc-d1f4-4b3a-8fc8-9a3bed6d0022_7ddf427f.jpg?itok=NXYsZwfx&v=1798338751",
+      "publishedAt": "2026-12-27T04:00:11.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Growing up in Hong Kong, Aisha* struggled with self-doubt and insecurity about her cultural identity and sometimes had s",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f73bc2e92ed99c317",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "How China’s navy is teaming manned patrol planes with drones to hunt submarines",
+      "summary": "China’s growing integration of crewed aircraft and drones is transforming its anti-submarine warfare (ASW) capabilities, a Chinese military magazine has observed, pointing to an exercise earlier this year. The exercise featured a PLA Navy anti-submarine patrol aircraft teaming up",
+      "url": "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/fe46a849-cf01-4306-a5d1-709bd0e306c3_8824c233.jpg?itok=2BZHaFNl&v=1798003524",
+      "publishedAt": "2026-12-27T04:00:07.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "China’s growing integration of crewed aircraft and drones is transforming its anti-submarine warfare (ASW) capabilities,",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3756afe478612eca",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "強烈季候風信號取消",
+      "summary": "強烈季候風信號在上午11時45分取消。 編輯：梁政滔",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882977-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882977_1_M_20261227114950.jpg",
+      "publishedAt": "2026-12-27T03:49:50.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "強烈季候風信號在上午11時45分取消。 編輯：梁政滔",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7839831d49b3c9c3",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Hong Kong’s Livi Bank suspends FPS transfers on app after detecting ‘unusual activity’",
+      "summary": "Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual bank Livi Bank after it flagged unusual activity on its app, without saying when they will resume. Livi Bank, which is backed by Bank of China (Hong Kong), said on Saturday that it had identi",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/b0349136-d97f-4822-8b28-5185fda90b50_7679c323.jpg?itok=zL816ahQ&v=1798342081",
+      "publishedAt": "2026-12-27T03:46:10.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual bank Livi Bank after it flagged",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f960e1f7a24baa3fc",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-27T03:44:05.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd8493bb1f54c9699",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "政府社區藥房計劃逾600人完成配對 料明年首季可到場覆配藥物",
+      "summary": "政府積極推行社區藥房計劃，希望讓配藥變得更方便，協助病人做好慢性疾病管理。截至本月中，超過600名病人完成配對社區藥房，預計明年第一季會有第一批病人到社區藥房覆配藥物。 社區藥房首階段以先導形式在東區、油尖旺、沙田和元朗四區，選定共20間社區藥房試行。獲邀的醫管局家庭醫學診所病人，或基層醫療共同治理網絡參加者，可自行選擇指定藥房作配對。 任職於北角一間社區藥房的聖雅各福群會高級藥劑師盧建業，認為計劃對病人大有好處，因部分長期病患者同時患有多種疾病，每天需服用多種藥物，難免感到混亂及有不同疑問。在計劃下，家庭醫學診所的病人可在下次覆診前，到社區藥房分期覆配",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882973-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882973_1_M_20261227113116.jpg",
+      "publishedAt": "2026-12-27T03:28:23.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "政府積極推行社區藥房計劃，希望讓配藥變得更方便，協助病人做好慢性疾病管理。截至本月中，超過600名病人完成配對社區藥房，預計明年第一季會有第一批病人到社區藥房覆配藥物。 社區藥房首階段以先導形式在東區、油尖旺、沙田和元朗四區，選定共20間社",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa53a3daa9c531a90",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798341678.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-27T03:21:40.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1e5b0ca5c3e45974",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+      "summary": "Catch up on some of SCMP’s biggest stories about Xi Jinping and Donald Trump’s meetings this year. If you would like to see more of our reporting, please consider subscribing. 1. The longest day – how the Xi-Trump summit reset China-US ties in 12 hours In May, Chinese President X",
+      "url": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/dec71823-f367-4b87-be6f-7887537ed339_915abdf6.jpg?itok=b9q4lvkS&v=1797560480",
+      "publishedAt": "2026-12-27T03:20:06.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Catch up on some of SCMP’s biggest stories about Xi Jinping and Donald Trump’s meetings this year. If you would like to",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f0b54380e2bbf3cd9",
+      "sourceId": "s8",
+      "sourceName": "BBC 中文",
+      "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+      "summary": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+      "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-27T03:19:38.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "繁中"
+      ],
+      "aiTags": [
+        "國際",
+        "繁中"
+      ],
+      "aiBrief": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f044527943ee0fbd9",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "summary": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israeli military says.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-27T03:11:59.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israeli military says.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f44268865995b21af",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
+      "summary": "Singapore had an eventful 2026, marked by an opposition leader’s political setback, mounting trade friction with Washington and an unwelcome return of transboundary haze. The year opened with the removal of Workers’ Party chief Pritam Singh as Leader of the Opposition. The ruling",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/ce313a3f-54c2-4ba4-bb58-af2a1fa5e5b2_4cc4013e.jpg?itok=X9wo4yfe&v=1798183862",
+      "publishedAt": "2026-12-27T03:00:10.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "Singapore had an eventful 2026, marked by an opposition leader’s political setback, mounting trade friction with Washing",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f164c6fcacab47b8d",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "清晨5時大帽山一度錄得負0.8度未見結霜 行山者做好禦寒準備",
+      "summary": "本港今早天氣寒冷，高地氣溫顯著較低，天文台曾錄得最低氣溫8.8度，是入冬以來最低紀錄，寒冷天氣警告持續生效。 清晨近5時，大帽山一度錄得負0.8度低溫，陣陣大風吹到樹木搖擺，但仍有不少人專程上山感受風力及低溫，行山人士都準備羽絨、冷帽、防風外套及行山杖。 穿起厚外套的陳先生說，原計劃看日出，但雲層甚厚亦未見結霜。至於林女士亦做足禦寒措施，除了保暖帽，亦有手套。她形容今日天氣晴朗無雨，不算太凍，行山可以鍛煉身體。 政府上周日曾因寒冷天氣，將大帽山道近荃錦公路的全線封閉。溫女士說，每周都會上大帽山做運動，上周日天氣寒冷，加上逆風上山，形容行到氣喘。她認同若天",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882971_1_M_20261227105037.jpg",
+      "publishedAt": "2026-12-27T02:50:37.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "本港今早天氣寒冷，高地氣溫顯著較低，天文台曾錄得最低氣溫8.8度，是入冬以來最低紀錄，寒冷天氣警告持續生效。 清晨近5時，大帽山一度錄得負0.8度低溫，陣陣大風吹到樹木搖擺，但仍有不少人專程上山感受風力及低溫，行山人士都準備羽絨、冷帽、防風",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f573e5e373f001fac",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Ask HN: How Would AI Smell?",
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 20 # Comments:",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "imageUrl": "",
+      "publishedAt": "2026-12-27T02:48:26.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-n",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa6d2764fd5e90614",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "summary": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Points: 19 # Comments: 5",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "imageUrl": "https://opengraph.githubassets.com/e6f36c8f9878bae7aa765c0546ae7764b91cfa64044ea9275f51fe51eb27c552/zhengnanli/round-gauge",
+      "publishedAt": "2026-12-27T02:35:48.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Point",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fad16fc970410737f",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "古巴國家主席：古巴非常清楚面臨的挑戰 強調古巴不會投降",
+      "summary": "古巴國家主席迪亞斯卡內爾表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直為此做準備，強調古巴不會投降。 迪亞斯卡內爾出席人民政權代表大會會議時說，古巴目前不僅面臨能源封鎖等各種經濟壓力，還面臨一場針對國家未來的心理戰和輿論攻勢，古巴將一貫以智慧和冷靜應對。他又說，古巴必須在極其艱難的環境下贏得這場經濟戰，這是當前捍衛祖國和革命的最佳途徑。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。總統特朗普日前表示，不允許古巴擁有任何可能對美國構成威脅的軍事力量，將評估是否對古巴採取軍事行動，未來幾星期作決定。 編輯：梁政滔",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882970_1_M_20261227103434.jpg",
+      "publishedAt": "2026-12-27T02:34:34.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "古巴國家主席迪亞斯卡內爾表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直為此做準備，強調古巴不會投降。 迪亞斯卡內爾出席人民政權代表大會會議時說，古巴目前不僅面臨能源封鎖等各種經濟壓力，還面臨一場針對國家未來的心理戰和輿論攻勢，古",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f593e51d2b90bb8a2",
+      "sourceId": "s8",
+      "sourceName": "BBC 中文",
+      "title": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+      "summary": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+      "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "publishedAt": "2026-12-27T02:33:03.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "繁中"
+      ],
+      "aiTags": [
+        "國際",
+        "繁中"
+      ],
+      "aiBrief": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f202bcf42e633b8a7",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-27T02:30:37.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb89d6c69b67e218a",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Hong Kong records coldest morning of winter so far",
+      "summary": "The Hong Kong Observatory recorded its lowest temperature so far this winter, at 8.8 degrees Celsius at its Tsim Sha Tsui headquarters on Sunday morning, with the city’s forecaster predicting a warmer New Year’s Eve before cooler conditions return on New Year’s Day. The Observato",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/9bcecb4f-6e52-4036-a3ac-38069fef8f7e_6c6f2da0.jpg?itok=bQiq_KKj&v=1798338481",
+      "publishedAt": "2026-12-27T02:29:42.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "The Hong Kong Observatory recorded its lowest temperature so far this winter, at 8.8 degrees Celsius at its Tsim Sha Tsu",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd9ac6bb4756e17b6",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "陳茂波回顧今年經濟屬中央支持與各界努力成果 明年開啟新篇章",
+      "summary": "財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大市場，為市民創造更多事業發展空間。在積極融入和服務國家發展大局的同時，為香港發展開啟新篇章。 陳茂波在網誌表示，回望年初，外圍環境變亂交織，香港經濟面對不少挑戰；在中央的堅實支持、政府與社會各界齊心打拼下，今年的經濟表現勝於預期。首三季實質本地生產總值按年增長5.1%，是五年來同期最快；全年增長預測亦上調至4.8%。 特區政府今年亦積極推動民生基建，本月初，",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882968_1_M_20261227114626.jpg",
+      "publishedAt": "2026-12-27T02:29:29.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大市場，為市民創造更多事業發展空間。在積極",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f925c2810fd701b1a",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+      "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/item?id=51069516 Points: 10 # Comments: 2",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "imageUrl": "https://opengraph.githubassets.com/648c080bfd15ca0b55d11f8a2a223982368b4fc64a98382b75b8bf5cda7aafd7/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "publishedAt": "2026-12-27T02:28:47.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/ite",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "feacd3fd35ae3f346",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
+      "summary": "After a delivery rider in eastern China turned a lost dog into a viral star, the dog’s original owner resurfaced two years later, suing for both custody and a share of the earnings. In 2024, a food delivery rider surnamed Yue came across a lost Border Collie at a crossroads in He",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379426/china-delivery-rider-adopts-lost-dog-makes-it-viral-owner-demands-pet-back-share-profits",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/87a5c4aa-ce4e-4d13-8047-1acea47aa3be_e4134d0a.jpg?itok=ta50jUyM&v=1798338398",
+      "publishedAt": "2026-12-27T02:26:44.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "After a delivery rider in eastern China turned a lost dog into a viral star, the dog’s original owner resurfaced two yea",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa3a4117c969bd3bb",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "summary": "Article URL: https://github.com/Pinchloaf/compute-on-demand-mainnet Comments URL: https://news.ycombinator.com/item?id=51069464 Points: 6 # Comments: 0",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "imageUrl": "https://opengraph.githubassets.com/5a7e4f03a6627b27f6d13625b2f5cdb88610519f295c5625997ed88ee72eaf6b/Pinchloaf/compute-on-demand-mainnet",
+      "publishedAt": "2026-12-27T02:19:58.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://github.com/Pinchloaf/compute-on-demand-mainnet Comments URL: https://news.ycombinator.com/item?id=5",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f23f22e714e78d916",
+      "sourceId": "s8",
+      "sourceName": "BBC 中文",
+      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "summary": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "url": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-27T02:05:49.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "繁中"
+      ],
+      "aiTags": [
+        "國際",
+        "繁中"
+      ],
+      "aiBrief": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fd44502ad268f45e7",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+      "summary": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 September Get our breaking news email ,",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "imageUrl": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5a0e16d402e5f3e869fcd5980e01e4d7",
+      "publishedAt": "2026-12-27T01:57:17.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Appliance giant says ‘malicious script’ discovered on Christmas Day had been embedded on its websites since 1 Septemb",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fddffeabe7f19335e",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-27T01:53:44.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f367e61d75c1ff926",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+      "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Su",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "imageUrl": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=cf1fbc48b02e4247e92c945a438c94a4",
+      "publishedAt": "2026-12-27T01:52:53.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f8473d10267cb79ac",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798335410.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-27T01:37:04.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1fc0f165cfe1671c",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
+      "title": "波蘭國防部長指疑似俄羅斯無人機在波蘭境內墜毀",
+      "summary": "波蘭國防部長科西尼亞克卡梅什表示，一架疑似俄羅斯無人機在波蘭東南部赫魯別舒夫市以南約13公里處墜毀。 科西尼亞克卡梅什在社交媒體發文說，該架無人機一進入波蘭領空即被追蹤，在飛行約20公里後墜毀，墜落地點遠離居民區。初步調查顯示，無人機可能是受烏克蘭方面電子戰干擾的影響，導致飛行路徑改變，進入波蘭領空。 有北約官員表示，北約正與波蘭當局保持聯繫，並持續監控事件。 當地傳媒報道，今次事件無造成人員傷亡。 編輯：梁政滔",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882967_1_M_20261227093205.jpg",
+      "publishedAt": "2026-12-27T01:32:05.000Z",
+      "category": "world",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "波蘭國防部長科西尼亞克卡梅什表示，一架疑似俄羅斯無人機在波蘭東南部赫魯別舒夫市以南約13公里處墜毀。 科西尼亞克卡梅什在社交媒體發文說，該架無人機一進入波蘭領空即被追蹤，在飛行約20公里後墜毀，墜落地點遠離居民區。初步調查顯示，無人機可能是",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3eef4278725fb26b",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Escaping to the Chinese countryside to feel we have arrived",
+      "summary": "The movement of shang shan xia xiang – “up to the mountains and down to the countryside” – shaped millions of lives during the Cultural Revolution. From 1968, chairman Mao Zedong sent urban youngsters, including Red Guards, to be “re-educated” by peasants. Some intellectuals were",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/0f039516-a9f9-4738-a5f5-8a9e7dc0b870_f9d4a8f3.jpg?itok=RcH6y7Yg&v=1797992381",
+      "publishedAt": "2026-12-27T01:30:07.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "The movement of shang shan xia xiang – “up to the mountains and down to the countryside” – shaped millions of lives duri",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f27d744a6830f4c3f",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , <a href=\"https://app.adjust.com/w",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "imageUrl": "https://i.guim.co.uk/img/media/f0a81568df358634b3973d74e8ac08df1a3b8329/261_0_2027_1623/master/2027.jpg?width=140&quality=85&auto=format&fit=max&s=5ddbc2e9584bc480791ef6ccabd1dcf4",
+      "publishedAt": "2026-12-27T01:28:23.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victo",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f77007c420ed995f8",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’?",
+      "summary": "The end of Hong Kong’s “A Symphony of Lights” show at Victoria Harbour presents an opportunity for drone shows to take off as part of the city’s tourism drive, analysts have said, as the annual number of drone show applications in 2026 rose by more than 50 per cent and several su",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/625fdf3c-8901-4be7-8b64-aa1a3dffd383_952e7008.jpg?itok=OkL5b92C&v=1798262750",
+      "publishedAt": "2026-12-27T01:00:11.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "The end of Hong Kong’s “A Symphony of Lights” show at Victoria Harbour presents an opportunity for drone shows to take o",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb47d023240021b51",
+      "sourceId": "s38",
+      "sourceName": "香港電台 · 體育",
+      "title": "英超 侯城逼和利物浦 曼城作客擊敗紐卡素",
+      "summary": "英格蘭超級聯賽在拆禮物日上演多場賽事，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。換邊後，艾根右腳射入，為侯城扳平一球。雙方之後再無進帳，握手言和。 曼城作客2:1擊敗紐卡素。開賽17分鐘，曼城前鋒夏蘭特接應隊友傳送，為球隊先建一功。去到41分鐘，積及梅菲把握機會，為主隊扳平比數。不過，比數很快就被打破，杜古在夏蘭特的助攻下，為客軍再入一球，最終以2:1奠定勝局。 積分榜，曼城賽後以34分排第2，落後踢少一場、榜首的阿仙奴3分。白禮頓33分排第3，利物浦30分緊隨其後。 編輯：梁政滔",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882966-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882966_1_M_20261227083635.jpg",
+      "publishedAt": "2026-12-27T00:36:35.000Z",
+      "category": "sport",
+      "language": "zh-Hant",
+      "tags": [
+        "體育",
+        "香港"
+      ],
+      "aiTags": [
+        "體育",
+        "香港"
+      ],
+      "aiBrief": "英格蘭超級聯賽在拆禮物日上演多場賽事，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。換邊後，艾根右腳射入，為侯城扳平一球。雙方之後再無進帳，握手言和。 曼城作客2:1擊敗紐卡素。開賽17分",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f46219e47893b4f50",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 67 # Comments: 27",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028",
+      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-all-solid-state-EV-battery-timeline.jpeg?quality=82&strip=all&resize=1200,628",
+      "publishedAt": "2026-12-27T00:26:40.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: htt",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa15af52f9f5524fc",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "截至早上7時半天文台錄得最低8.8度 入冬以來最低紀錄",
+      "summary": "寒冷天氣警告生效。 天文台表示，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右。截至早上7時半，天文台錄得最低氣溫8.8度，是入冬以來的最低紀錄。 天文台預測早上寒冷，新界嚴寒，高地氣溫顯著較低。明早仍然寒冷，隨後兩三日氣溫回升及大致多雲。 編輯：梁政滔",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882965-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882965_1_M_20261227082436.jpg",
+      "publishedAt": "2026-12-27T00:24:36.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "寒冷天氣警告生效。 天文台表示，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右。截至早上7時半，天文台錄得最低氣溫8.8度，是入冬以來的最低紀錄。 天文台預測早上寒冷，新界嚴寒，高地氣溫顯著較低。明早仍然寒冷，",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f5b52ebc6102865aa",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798330331.jpg?resize=1920%2C1080&quality=80",
+      "publishedAt": "2026-12-27T00:12:17.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc7b89a83f0e47c32",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Is the injury time out law flawed?",
+      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-27T00:10:58.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa86fde64e8c253d3",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Donnarumma needs to be taken out of Man City team",
+      "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-27T00:10:52.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"ter",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fae69327b16a58179",
+      "sourceId": "s7",
+      "sourceName": "SCMP",
+      "title": "‘Too much trouble’: why Japan is walking away from its new year traditions",
+      "summary": "For generations, sending new year cards was considered a matter of good manners in Japan. These days, Sumie Kawakami worries that sending one might be downright rude. “Anyone who receives a card then feels obliged to send one back and I must have been one of the very last in my c",
+      "url": "https://www.scmp.com/week-asia/people/article/3379337/too-much-trouble-why-japan-walking-away-its-new-year-traditions",
+      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/dd6ad92a-37b8-4055-affb-80d5ef0ca621_a90a2d27.jpg?itok=P33WYqi3&v=1798187645",
+      "publishedAt": "2026-12-27T00:00:09.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "香港",
+        "國際"
+      ],
+      "aiTags": [
+        "香港",
+        "國際"
+      ],
+      "aiBrief": "For generations, sending new year cards was considered a matter of good manners in Japan. These days, Sumie Kawakami wor",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2ba46d0ca88cfa05",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-27T00:00:02.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa6d4e97772f9d40c",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
+      "summary": "Israel&#039;s military claims attack on Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Israel&#039;s military claims attack on Hezbollah chief of staff as the group&#039;s supporters resume protests in Beiru",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f3443549b7f18d3fe",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "從天災延伸到戰時：借鏡日、美、瑞典經驗，台灣防災士培訓該如何升級？",
+      "summary": "全台防災士已超過21萬人，現行訓練手冊與課程卻尚未充分納入空襲應變。曹軒瑜建議內政部參考日本、美國與瑞典的做法，將避難、疏散引導等戰時民眾保護納入培訓。",
+      "url": "https://www.thenewslens.com/article/271927",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/e26e6bb7-3cc3-406a-a3d7-b77c3d37f413.webp",
+      "publishedAt": "2026-12-26T23:59:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣"
+      ],
+      "aiTags": [
+        "國際",
+        "台灣"
+      ],
+      "aiBrief": "全台防災士已超過21萬人，現行訓練手冊與課程卻尚未充分納入空襲應變。曹軒瑜建議內政部參考日本、美國與瑞典的做法，將避難、疏散引導等戰時民眾保護納入培訓。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "ff6357ded7733d45c",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "霜凍警告取消",
+      "summary": "天文台在上午7時45分，取消霜凍警告特別報告。 編輯：羅宇光",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882963-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882963_1_M_20261227075902.jpg",
+      "publishedAt": "2026-12-26T23:58:03.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台在上午7時45分，取消霜凍警告特別報告。 編輯：羅宇光",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f41c17bb6465401f0",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "高中生走訪尼泊爾（下）：用回收布撐起經濟自主，為何女性手作在觀光市場看不見？",
+      "summary": "出發前，我們以為買手工紀念品就能幫助尼泊爾的家庭。到那加闊訪談 Gaurishankar 婦女團體後，我們才知道她們用回收牛仔布、蠟燭和花束一步步走向經濟自主，卻因為作品不像觀光客心中的「尼泊爾紀念品」而很少被看見。 出國旅行時，你會買手工紀念品支持當地人嗎？如果那件「尼泊爾手工藝品」其實來自海外工廠，而真正的在地創作者反而被擠出市場，我們的消費還幫得上忙嗎？",
+      "url": "https://www.thenewslens.com/article/271707",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/703aa8a7-d21e-4e41-a982-d6d7e987bc35.webp",
+      "publishedAt": "2026-12-26T23:58:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣"
+      ],
+      "aiTags": [
+        "國際",
+        "台灣"
+      ],
+      "aiBrief": "出發前，我們以為買手工紀念品就能幫助尼泊爾的家庭。到那加闊訪談 Gaurishankar 婦女團體後，我們才知道她們用回收牛仔布、蠟燭和花束一步步走向經濟自主，卻因為作品不像觀光客心中的「尼泊爾紀念品」而很少被看見。 出國旅行時，你會買手工",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fef95fa223aa0e188",
+      "sourceId": "s45",
+      "sourceName": "關鍵評論網",
+      "title": "把工具操作當創新、把半導體當全部：台灣AI熱潮背後的「國王新衣」盲點",
+      "summary": "把半導體當成AI的全部，把工具操作當成知識創新，是台灣科技領導階層的認知偏差。AI競爭比的是知識生成速度與產業化效率，台灣須補足自然科學與系統工程專業，建立「大系統」思維。",
+      "url": "https://www.thenewslens.com/article/271884",
+      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/1b14c7f6-cbcd-4a64-897d-4306dc0e3f71.webp",
+      "publishedAt": "2026-12-26T23:57:00.000Z",
+      "category": "other",
+      "language": "zh-Hant",
+      "tags": [
+        "國際",
+        "台灣"
+      ],
+      "aiTags": [
+        "國際",
+        "台灣"
+      ],
+      "aiBrief": "把半導體當成AI的全部，把工具操作當成知識創新，是台灣科技領導階層的認知偏差。AI競爭比的是知識生成速度與產業化效率，台灣須補足自然科學與系統工程專業，建立「大系統」思維。",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f88cb41961eb4a5dc",
+      "sourceId": "s19",
+      "sourceName": "Bloomberg Markets",
+      "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+      "summary": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T23:56:56.000Z",
+      "category": "biz",
+      "language": "en",
+      "tags": [
+        "財經",
+        "商業"
+      ],
+      "aiTags": [
+        "財經",
+        "商業"
+      ],
+      "aiBrief": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fa52861bc80c2fd8f",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303552-1798321490.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T23:53:03.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f2d777259492a1a62",
+      "sourceId": "s30",
+      "sourceName": "The Guardian · World",
+      "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+      "summary": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan-African festive hol",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+      "imageUrl": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a",
+      "publishedAt": "2026-12-26T23:44:34.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday <",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f1f114d04574ef169",
+      "sourceId": "s35",
+      "sourceName": "BBC Sport",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-26T23:41:23.000Z",
+      "category": "sport",
+      "language": "en",
+      "tags": [
+        "體育"
+      ],
+      "aiTags": [
+        "體育"
+      ],
+      "aiBrief": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error ag",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fef093837bd9531d1",
+      "sourceId": "s28",
+      "sourceName": "NPR News",
+      "title": "Nor&apos;easter could disrupt travel as millions head home after Christmas",
+      "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x4755+0+818/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg",
+      "publishedAt": "2026-12-26T23:30:51.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of th",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fbbf2887d1c094ef6",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b308d100848-1798343952.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-26T23:26:07.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fc9108d9798c15fe7",
+      "sourceId": "s29",
+      "sourceName": "Al Jazeera English",
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2311827683-1798324069.jpg?resize=1200%2C675",
+      "publishedAt": "2026-12-26T23:25:44.000Z",
+      "category": "world",
+      "language": "en",
+      "tags": [
+        "國際"
+      ],
+      "aiTags": [
+        "國際"
+      ],
+      "aiBrief": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f296a07ea511d2a95",
+      "sourceId": "s1",
+      "sourceName": "香港電台 · 本地",
+      "title": "強烈季候風信號生效",
+      "summary": "天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。 編輯：梁政滔",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882960-20261227.htm",
+      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882960_1_M_20261227072245.jpg",
+      "publishedAt": "2026-12-26T23:22:45.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港",
+        "本地"
+      ],
+      "aiTags": [
+        "香港",
+        "本地"
+      ],
+      "aiBrief": "天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。 編輯：梁政滔",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f20dd6da8dc8b2261",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "The Art of the Holzhausen",
+      "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 41 # Comments: 8",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T23:19:56.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
     {
       "id": "f86a889a2f5821a7d",
       "sourceId": "s29",
@@ -110,28 +1342,6 @@
         "本地"
       ],
       "aiBrief": "天文台表示，截至上午6時30分，錄得最低氣溫9度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f36459e05353c3f24",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Three people die in ICE custody in December, marking grim record",
-      "summary": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detention on record. <p",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-      "imageUrl": "https://i.guim.co.uk/img/media/9a40f2b12fd9ccc1094c625df01ad07e56914ae1/316_0_3288_2632/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=b3a568c6c7341cd81bc34dff52dd9692",
-      "publishedAt": "2026-12-26T22:44:23.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention <",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -315,30 +1525,6 @@
       "junkReason": ""
     },
     {
-      "id": "f9ea3e7be9b922a06",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Ask HN: Is your 3D printer worth the time and money for you?",
-      "summary": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints? I am thinking to get one for my 6 year old for next year. so what do you think? are 3D printers still a novelty",
-      "url": "https://news.ycombinator.com/item?id=51067585",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T22:31:45.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use the",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f4f135eab02dd436d",
       "sourceId": "s1",
       "sourceName": "香港電台 · 本地",
@@ -459,7 +1645,7 @@
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
       "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike ne",
+      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israe",
       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
       "imageUrl": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
       "publishedAt": "2026-12-26T21:51:28.000Z",
@@ -527,7 +1713,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Reflections on Gandhi (1949)",
-      "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 14 # Comments: 3",
+      "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 46 # Comments: 26",
       "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi",
       "imageUrl": "",
       "publishedAt": "2026-12-26T21:38:21.000Z",
@@ -666,8 +1852,8 @@
       "id": "f4571c460cd50777c",
       "sourceId": "s16",
       "sourceName": "Hacker News",
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 83 # Comments: 14",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 136 # Comments: 30",
       "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "imageUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
       "publishedAt": "2026-12-26T21:18:28.000Z",
@@ -682,30 +1868,6 @@
         "工程"
       ],
       "aiBrief": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b C",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc6d19f801ee6578b",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Embrace the suck",
-      "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 55 # Comments: 51",
-      "url": "https://arslan.io/2026/12/25/embrace-the-suck",
-      "imageUrl": "https://storage.ghost.io/c/ce/27/ce27a3ef-1519-4f17-a161-c8cdf7793306/content/images/size/w1200/2026/12/L1002550-1.jpeg",
-      "publishedAt": "2026-12-26T21:16:53.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -781,30 +1943,6 @@
       "junkReason": ""
     },
     {
-      "id": "fb0d93525057ce519",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 13 # Comments: 2",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "imageUrl": "https://opengraph.githubassets.com/cbde3d9477e0afa6be14e082715952ee467adcf769268f4c90b6c5acd027a3d1/RavenscarAI/WholeChip",
-      "publishedAt": "2026-12-26T21:03:07.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f901c67dd0d1b48e9",
       "sourceId": "s14",
       "sourceName": "TechCrunch",
@@ -857,7 +1995,7 @@
       "sourceId": "s38",
       "sourceName": "香港電台 · 體育",
       "title": "英超侯城主場1:1逼和利物浦",
-      "summary": "英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。 編輯：羅宇光",
+      "summary": "英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。 編輯：羅宇光",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882956_1_M_20261227062239.jpg",
       "publishedAt": "2026-12-26T20:44:39.000Z",
@@ -881,7 +2019,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 98 # Comments: 22",
+      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 144 # Comments: 41",
       "url": "https://ukpirateradio.co.uk",
       "imageUrl": "https://ukpirateradio.co.uk/static/share.png",
       "publishedAt": "2026-12-26T20:44:20.000Z",
@@ -969,30 +2107,6 @@
       ],
       "aiBrief": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself,",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0fd32c81b6021b71",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "C/C++: Faster Than Light Compiler",
-      "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 66 # Comments: 44",
-      "url": "https://rysana.com/ftlc",
-      "imageUrl": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
-      "publishedAt": "2026-12-26T20:23:20.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 66 # Comments:",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -1135,6 +2249,30 @@
       "junkReason": ""
     },
     {
+      "id": "ffb9c437674000fe7",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 42 # Comments: 0",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+      "imageUrl": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.yco",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
       "id": "f0b7b683de23748a4",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -1153,30 +2291,6 @@
       ],
       "aiBrief": "Gloucester edge to victory against Sale to beat the Sharks at home in the league for the first time since October 2019.",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f43b28b1dd7be404f",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "強烈季候風信號取消",
-      "summary": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882953_1_M_20261227053929.jpg",
-      "publishedAt": "2026-12-26T19:57:30.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "本地"
-      ],
-      "aiBrief": "天文台在凌晨3時45分，取消強烈季候風信號。 編輯：羅宇光",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -1342,8 +2456,8 @@
       "id": "faaa15e9cf3f07297",
       "sourceId": "s7",
       "sourceName": "SCMP",
-      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
-      "summary": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday. “US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of",
+      "title": "Cuba vows no surrender as US military planes, warship close in",
+      "summary": "Cuban President Miguel Diaz-Canel declared on Saturday that his country will not surrender in the face of aggression from the United States amid growing speculation about a possible US military operation on the island, the state-run Granma newspaper said. Tensions have risen afte",
       "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
       "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/b8a6515a-ba9d-4408-8784-6e761582f014_5e202dde.jpg?itok=m0FELbWy&v=1798311515",
       "publishedAt": "2026-12-26T19:13:34.000Z",
@@ -1449,6 +2563,28 @@
       ],
       "aiBrief": "Brazilian President Luiz Inacio Lula da Silva said ⁠on Saturday he ⁠would attend the World Economic Forum’s ⁠annual meet",
       "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f812d29bd70d6622f",
+      "sourceId": "s9",
+      "sourceName": "Yahoo 新聞 · 香港",
+      "title": "天氣｜今早錄8.8度創入冬新低 明早續寒冷 元旦再度轉涼",
+      "summary": "受強烈冬季季候風持續影響，廣東沿岸天氣寒冷，本港今早（27日）大部分地區氣溫驟降至約9度，高地氣溫顯著較低，新界部分地區更達嚴寒程度。截至上午7時正，天文台錄得最低氣溫8.8度，刷新今年入冬以來的最低紀錄。今明早晚寒冷乾燥 日間最高約15度天文台預測，本港今日(27日)早上寒冷，新界嚴寒，高地氣溫顯著較低；日間漸轉天晴，天氣非常乾燥，最高氣溫約15度，吹和緩至清勁北至東北風，初時離岸及高地間中吹強風。隨著強烈冬季季候風持續影響，預料今明兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天色普遍晴朗且非常乾燥。展望本港明日早上天氣依然寒冷，其後隨著季候風緩和，本周中期華",
+      "url": "https://hk.news.yahoo.com/%E5%A4%A9%E6%B0%A3-%E4%BB%8A%E6%97%A9%E9%8C%848-8%E5%BA%A6%E5%89%B5%E5%85%A5%E5%86%AC%E6%96%B0%E4%BD%8E-%E6%98%8E%E6%97%A9%E7%BA%8C%E5%AF%92%E5%86%B7-%E5%85%83%E6%97%A6%E5%86%8D%E5%BA%A6%E8%BD%89%E6%B6%BC-023000416.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/b904c6c315dc2ec48941570bef99fc4978413be7bd4f123a2cda14e6d4ab8f02/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fam730_578%2Fd376b78d6feb1c832fbe933a345e9f03.jpg",
+      "publishedAt": "2026-12-26T18:30:00.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港"
+      ],
+      "aiTags": [
+        "香港"
+      ],
+      "aiBrief": "受強烈冬季季候風持續影響，廣東沿岸天氣寒冷，本港今早（27日）大部分地區氣溫驟降至約9度，高地氣溫顯著較低，新界部分地區更達嚴寒程度。截至上午7時正，天文台錄得最低氣溫8.8度，刷新今年入冬以來的最低紀錄。今明早晚寒冷乾燥 日間最高約15度",
+      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -1647,7 +2783,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 127 # Comments: 49",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 160 # Comments: 75",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "imageUrl": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
       "publishedAt": "2026-12-26T17:35:31.000Z",
@@ -1779,28 +2915,6 @@
       "junkReason": ""
     },
     {
-      "id": "f55c43450acbc1ced",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/indonesia-landlside-horizontal-thumb-1798304668.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T17:05:04.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f0d1235321f09a308",
       "sourceId": "s7",
       "sourceName": "SCMP",
@@ -1821,28 +2935,6 @@
       ],
       "aiBrief": "Scarlet-clad riders on horseback pursued packs of hounds cross-country at fox hunts across the UK on Saturday, a time-ho",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f262cec546c871f62",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798304119.jpg?resize=1200%2C675",
-      "publishedAt": "2026-12-26T16:55:29.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -1895,30 +2987,6 @@
       "junkReason": ""
     },
     {
-      "id": "f3a6ce0e06ca18c6c",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "My blog does not have DNSSEC any more",
-      "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 69 # Comments: 38",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T16:48:44.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=5106333",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "ff35f52de0dfac659",
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
@@ -1936,28 +3004,6 @@
         "國際"
       ],
       "aiBrief": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fb73c6aaae526665a",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "summary": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fdf083f83-1798299400.jpg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T16:39:26.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin Ameri",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -2035,7 +3081,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 667 # Comments: 279",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 850 # Comments: 359",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "imageUrl": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
       "publishedAt": "2026-12-26T16:19:19.000Z",
@@ -2072,6 +3118,30 @@
         "體育"
       ],
       "aiBrief": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test a",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "f7353088133477817",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "How BART Works",
+      "summary": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 18 # Comments: 13",
+      "url": "https://gaissmai.github.io/bart",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T16:00:24.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 18 # C",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -2173,72 +3243,6 @@
       "junkReason": ""
     },
     {
-      "id": "f4dc8b3b83e1dfb5a",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ibhrahim-horizontal-thumb-1798299884.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T15:46:05.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "ff5c08a834e6166f4",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
-      "publishedAt": "2026-12-26T15:43:43.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f371ae852e825cd7d",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798299713.jpg?resize=1200%2C675",
-      "publishedAt": "2026-12-26T15:42:01.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f5c5ce63d244b33dc",
       "sourceId": "s30",
       "sourceName": "The Guardian · World",
@@ -2257,30 +3261,6 @@
       ],
       "aiBrief": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Cha",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fda6c4ffd0b216ba5",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 493 # Comments: 234",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T15:33:02.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comment",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -2305,28 +3285,6 @@
       ],
       "aiBrief": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f1d1e6a651b5fc1c9",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_0618-1797629280.jpeg?resize=1920%2C1440",
-      "publishedAt": "2026-12-26T15:27:40.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -2382,28 +3340,6 @@
       "junkReason": ""
     },
     {
-      "id": "fbbfda6abd6df9fc4",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798298035.jpg?resize=1918%2C1080&quality=80",
-      "publishedAt": "2026-12-26T15:13:38.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f8ce38f761ddfdd9f",
       "sourceId": "s16",
       "sourceName": "Hacker News",
@@ -2445,50 +3381,6 @@
         "國際"
       ],
       "aiBrief": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f60d4871bae49b062",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297492.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T15:05:29.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f9b1c4073ce29a17b",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year&#039;.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297454.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T15:04:20.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year&#039;.",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -2594,7 +3486,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 222 # Comments: 249",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 309 # Comments: 340",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "imageUrl": "",
       "publishedAt": "2026-12-26T14:51:39.000Z",
@@ -2756,28 +3648,6 @@
       ],
       "aiBrief": "美國評估是否對古巴採取軍事行動之際，據報大約20架美國空軍飛機，星期六從多座基地抵達佛羅里達州，當地與古巴的最近距離約150公里。 今日俄羅斯通訊社引述公開飛行數據報道，大約20架不同型號的美軍軍機，星期五夜間開始分別從加州、華盛頓州、緬因",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f0d2c064ced76ad16",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798295408.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T14:30:37.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -3018,28 +3888,6 @@
       "junkReason": ""
     },
     {
-      "id": "f2ba6a65bdf0f0c6a",
-      "sourceId": "s29",
-      "sourceName": "Al Jazeera English",
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&quality=80",
-      "publishedAt": "2026-12-26T13:42:22.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f6c362225baf054c2",
       "sourceId": "s1",
       "sourceName": "香港電台 · 本地",
@@ -3162,7 +4010,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Simpler, Faster, Alternative to Nix",
-      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 303 # Comments: 151",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 339 # Comments: 174",
       "url": "https://namios.dev",
       "imageUrl": "",
       "publishedAt": "2026-12-26T13:08:10.000Z",
@@ -3445,33 +4293,6 @@
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
-    },
-    {
-      "id": "f1e31453420904f9f",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-      "summary": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
-      "url": "https://9mothers.com/careers",
-      "imageUrl": "https://cdn.ploy.ai/dd1475f0-2410-4ca9-b24e-7883c3bddc93/user/570ba5d4-mounted-edda-stylized.png",
-      "publishedAt": "2026-12-26T12:00:09.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "招募",
-        "Austin",
-        "人工智慧",
-        "硬體",
-        "武器系統"
-      ],
-      "aiBrief": "9 Mothers招募奥斯汀員工，開發AI感知與終端互動硬體。",
-      "bodyFetched": true,
-      "junk": true,
-      "junkReason": "公司職缺招募廣告"
     },
     {
       "id": "f8be2749daa2fb9f1",
@@ -3758,7 +4579,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "London's facial recognition cameras blur the lines between security and privacy",
-      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 113 # Comments: 132",
+      "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 148 # Comments: 162",
       "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
       "imageUrl": "",
       "publishedAt": "2026-12-26T11:10:31.000Z",
@@ -3823,30 +4644,6 @@
         "國際"
       ],
       "aiBrief": "A Tesla private car was hit by a Rolls-Royce on Saturday afternoon outside a harbourfront shopping centre in Tsim Sha Ts",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fb1288ca683977765",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Logic Theorist",
-      "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 75 # Comments: 5",
-      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T10:52:03.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Po",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -3961,29 +4758,25 @@
       "junkReason": ""
     },
     {
-      "id": "f5b5985b3bd260d4d",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
+      "id": "f060734a43512228c",
+      "sourceId": "s2",
+      "sourceName": "香港電台 · 國際",
       "title": "日本北部和西部受寒流影響落暴雪 北海道有港人稱自駕減速仍跣軚",
       "summary": "日本氣象廳說，今個冬季最強的一波寒流為日本海沿岸的北部及西部地區帶來暴雪。有在北海道小樽旅遊的港人說，一夜積雪幾十厘米，自駕減慢車速但仍「跣軚」剷上積雪。 有在北海道經營旅行社的港人說，有一日團受交通影響，需要更改行程。 有本港旅行社負責人表示，現時有多個旅行團在北海道，暫時毋須取消景點及更改住宿。 編輯：汪溟曦",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882927-20261226.htm",
       "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882927_1_M_20261226182949.jpg",
       "publishedAt": "2026-12-26T10:29:49.000Z",
-      "category": "hk",
+      "category": "world",
       "language": "zh-Hant",
       "tags": [
         "香港",
-        "本地"
+        "國際"
       ],
       "aiTags": [
-        "日本",
-        "北海道",
-        "暴雪",
-        "自駕",
-        "旅行團",
-        "交通"
+        "香港",
+        "國際"
       ],
-      "aiBrief": "日本北部及西部受暴雪影響，港人自駕遇積雪，旅行團調整行程。",
+      "aiBrief": "日本氣象廳說，今個冬季最強的一波寒流為日本海沿岸的北部及西部地區帶來暴雪。有在北海道小樽旅遊的港人說，一夜積雪幾十厘米，自駕減慢車速但仍「跣軚」剷上積雪。 有在北海道經營旅行社的港人說，有一日團受交通影響，需要更改行程。 有本港旅行社負責人",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -3993,7 +4786,7 @@
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 219 # Comments: 63",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 235 # Comments: 64",
       "url": "https://github.com/MaxGramser/homeassistant_espscreen",
       "imageUrl": "https://opengraph.githubassets.com/af79e3c8ab79e68eefa98efeaa9a561418ad7973701c0ab388b54cf4c8b2dde9/MaxGramser/homeassistant_espscreen",
       "publishedAt": "2026-12-26T10:26:18.000Z",
@@ -4039,32 +4832,6 @@
       ],
       "aiBrief": "熊隊擊敗包裝工奪得季後賽席位，Bills則逼近AFC頭號種子。",
       "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f205e07de44fdc6b6",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "截至下午4時 本港逾70萬人次出入境",
-      "summary": "聖誕節假期長周末第二日，截至下午4時，本港共有逾70萬人次出入境，其中超過45萬6000人為本港居民，羅湖口岸人流最多。 超過30萬人次經各口岸入境本港，西九龍高鐵站最為繁忙，達43500多人次；另外近40萬人次離港，羅湖口岸佔最多，超過63900多人次。 編輯：陳樂謙",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882926-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882926_1_M_20261226181816.jpg",
-      "publishedAt": "2026-12-26T10:08:29.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "聖誕節假期",
-        "出入境",
-        "口岸人流"
-      ],
-      "aiBrief": "聖誕假期首兩日下午4時，本港逾70萬人次出入境，羅湖口岸最繁忙。",
-      "bodyFetched": false,
       "junk": false,
       "junkReason": ""
     },
@@ -4118,242 +4885,6 @@
       ],
       "aiBrief": "中國男子以手指表演神話與武俠手影，影片爆紅並獲年輕人追捧。",
       "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f307e8ff8a6b2d79f",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells",
-      "summary": "A robot lab in China has kept tiny clusters of a patient’s own tumour alive to test and find the most effective cancer drugs in days. The new automated platform designed by Chinese scientists could rapidly accelerate preclinical testing of how cancer cells respond to different tr",
-      "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/3dce580a-4786-491c-a63f-f4901cf8b9e7_7f2a902f.jpg?itok=UAdR_U9t&v=1798202895",
-      "publishedAt": "2026-12-26T10:00:08.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "中國",
-        "醫療科技",
-        "機器人實驗室",
-        "癌症",
-        "藥物測試"
-      ],
-      "aiBrief": "中國研發自動機器人實驗室，利用患者腫瘤細胞加快篩選有效抗癌藥物。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f4b876ae50ba33200",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "Ahead of 2028, Vance navigates the VP trap",
-      "summary": "It has become clear that serving as President Trump&apos;s No. 2 has in no way cleared a 2028 path for Vance.",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3197+0+296/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "美國政治",
-        "副總統",
-        "萬斯",
-        "2028年大選",
-        "特朗普"
-      ],
-      "aiBrief": "萬斯以幽默演說試探2028年總統路徑，但副總統身份未能為其鋪平道路。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f4365cb5eb381c795",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "How one family went from auto shop owners to environmental campaigners",
-      "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x2446+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "環境保育",
-        "雨水收集",
-        "汽車維修",
-        "美國地方",
-        "政策倡議"
-      ],
-      "aiBrief": "維州汽車店一家因水費失控推廣雨水收集，並參與推動州法改變。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f8ae6b02fbd0c9b40",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "天文台料明日市區最低氣溫約9度 高地氣溫接近冰點",
-      "summary": "寒冷天氣警告、強烈季候風信號、霜凍警告、紅色火災危險警告生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。由於初時風勢頗大，空曠地方，特別是高地風寒效應明顯。而星期一早上輻射冷卻較明顯，天氣仍然寒冷。 此外，受天文大潮及季候風的共同影響，預料今晚沿岸水位較正常稍高，部分低窪地區可能輕微水浸。 編輯：許敬軒",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882925-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882925_1_M_20261226175116.jpg",
-      "publishedAt": "2026-12-26T09:51:15.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港天氣",
-        "寒冷天氣",
-        "冬季季候風",
-        "高地霜凍",
-        "沿海水浸"
-      ],
-      "aiBrief": "強烈冬季季候風襲港，市區最低約九度，高地接近冰點，部分低窪區或輕微水浸。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd60067f155c70fe7",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "緬甸總統敏昂萊明日起訪華三日",
-      "summary": "緬甸總統敏昂萊明日起訪華三日。 緬甸總統發言人公布，敏昂萊將於星期日至星期二訪問中國，出席在廣西桂林舉行的瀾湄合作第五次領導人會議，期間與中國政府官員會談，此行亦預計會與香港行政長官李家超及商界代表會晤。 今次是敏昂萊今年就任總統以來第二次訪華，他今年六月曾經國事訪問中國，並與國家主席習近平會面。 瀾湄合作第五次領導人會議明日起一連三日在桂林舉行，國務院總理李強和泰國總理阿努廷將共同主持會議，除了敏昂萊，柬埔寨首相洪瑪奈、老撾總理沙倫賽，以及越南總理黎明興將應邀與會。 編輯：許敬軒",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882924-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882924_1_M_20261226174906.jpg",
-      "publishedAt": "2026-12-26T09:49:06.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "緬甸",
-        "中國",
-        "敏昂萊",
-        "瀾湄合作",
-        "外交"
-      ],
-      "aiBrief": "緬甸總統敏昂萊訪華三日，出席桂林瀾湄合作會議並會晤中港官商。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f68e5f4fbc75131dc",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "民政事務總署已開放18間臨時避寒中心",
-      "summary": "民政事務總署已在各區開放共18間臨時避寒中心，並於寒冷天氣警告持續生效期間繼續開放。 署方表示，中心開放期間會免費提供潔淨的墊褥、毛氈或棉被、熱食和熱水予入住人士使用。 署方指，為確保入住臨時避寒中心人士可以在寧靜及不受干擾的環境下休息，任何市民或團體如希望送贈物品給入住者，須先聯絡中心職員登記，將物品放置在指定室內地點。中心職員會協助通知入住者有關安排。 編輯：陳樂謙",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882923-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882923_1_M_20261226180834.jpg",
-      "publishedAt": "2026-12-26T09:45:03.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "臨時避寒中心",
-        "寒冷天氣",
-        "民政事務總署"
-      ],
-      "aiBrief": "民政事務總署開放18間臨時避寒中心，免费提供寢具、熱食及熱水。",
-      "bodyFetched": false,
-      "junk": true,
-      "junkReason": "政府服務公告"
-    },
-    {
-      "id": "f2b260674d9c59409",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "HK$1 million in cash, jewellery stolen in suspected Yuen Long burglary",
-      "summary": "Two suspected burglary cases with losses worth more than HK$1.1 million (US$140,300) were recorded in Yuen Long over the Christmas holiday, with one happening in a private residential complex next to a railway station. A 50-year-old woman alerted police at 1.30pm on Saturday abou",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379399/hong-kong-woman-20-loses-hk130000-worth-valuables-suspected-burglary",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/3383a59d-1a83-4870-9c65-539ff241be0f_c5949040.jpg?itok=UN8nzdkD&v=1798277362",
-      "publishedAt": "2026-12-26T09:30:24.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "刑案",
-        "盜竊",
-        "損失"
-      ],
-      "aiBrief": "香港20歲女子報稱住所遭撬門，估計損失13萬港元貴重物品。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5a950e0c4d8628bb",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "美軍軍艦被拍攝到出現在古巴近海",
-      "summary": "美國評估是否對古巴採取軍事行動之際，有目擊者拍攝到一艘美軍軍艦，出現在古巴近海。 路透社報道，一名遊輪乘客星期四在古巴附近海域，拍攝到美國海軍軍艦的照片和影片，經比對艦尾、甲板特徵及歷史照片，確認該艦為「赫謝爾·伍迪·威廉姆斯」號遠征移動基地艦。這艘軍艦當時距離古巴科瓦魯維亞斯海灘約12公里，海灘距離古巴首都哈瓦那約10小時車程。 美軍南方司令部一名官員回應美國傳媒查詢時，只是提供本周較早時的一份聲明，表示正在加勒比地區展開一系列海上和兩棲訓練活動，包括在古巴關塔那摩灣美國海軍基地附近區域。 新華社報道，美軍遠征移動基地艦是一種海上前沿作戰基地，毋須依賴",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882921-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882921_1_M_20261226172024.jpg",
-      "publishedAt": "2026-12-26T09:20:24.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "美軍",
-        "古巴",
-        "軍艦",
-        "地緣政治"
-      ],
-      "aiBrief": "美軍評估對古巴採取軍事行動之際，遠征移動基地艦被拍到出現古巴近海。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa960f6da7fd88520",
-      "sourceId": "s28",
-      "sourceName": "NPR News",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x4860+0+450/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
-      "publishedAt": "2026-12-26T09:09:57.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "俄烏戰爭",
-        "基輔",
-        "導彈攻擊",
-        "停火"
-      ],
-      "aiBrief": "俄軍在聖誕停火結束後空襲基輔，造成死傷並令大範圍供水中斷。",
-      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -4413,33 +4944,6 @@
       "junkReason": ""
     },
     {
-      "id": "fdb3acdf01e926877",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "泰國總理阿努廷據報近日訪港並參拜車公廟",
-      "summary": "泰國總理阿努廷據報近日來港，並到訪沙田車公廟。 泰國傳媒報道，阿努廷昨日下午在社交平台上載照片，顯示一塊來自車公廟的木雕祈福牌。木牌左上角刻有數字「0032」，與阿努廷在泰國歷任總理排第32位的順序對應。牌上以中文寫上「泰國總理陳錫堯先生」，即是阿努廷的中文名。 報道引述消息說，阿努廷是以私人身份前往香港參拜車公廟，並非官方訪問。根據行程安排，他隨後前往廣西桂林，出席明日起舉行的瀾湄合作領導人會議。 阿努廷在曼谷出生，祖籍廣東新會。 編輯：許敬軒",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882918-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882918_1_M_20261226164911.jpg",
-      "publishedAt": "2026-12-26T08:49:11.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "泰國",
-        "阿努廷",
-        "香港",
-        "車公廟",
-        "外訪"
-      ],
-      "aiBrief": "泰國總理阿努廷據報以私人身份訪港參拜車公廟，其後前往桂林。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f66c62a457b4ac718",
       "sourceId": "s19",
       "sourceName": "Bloomberg Markets",
@@ -4466,37 +4970,11 @@
       "junkReason": ""
     },
     {
-      "id": "f64edff69a4f90584",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "天文台發出霜凍警告",
-      "summary": "天文台在下午4時半發出霜凍警告，提醒農友及有關人士，明早在高地或新界內陸，可能出現地面霜。 編輯：許敬軒",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882913-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882913_1_M_20261226163218.jpg",
-      "publishedAt": "2026-12-26T08:32:18.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "天文台",
-        "霜凍",
-        "天氣警告"
-      ],
-      "aiBrief": "天文台發出霜凍警告，明早高地及新界內陸可能出现地面霜。",
-      "bodyFetched": false,
-      "junk": true,
-      "junkReason": "官方天氣公告"
-    },
-    {
       "id": "fe80f8285b833e92b",
       "sourceId": "s16",
       "sourceName": "Hacker News",
       "title": "Moonotype: A font that runs Lua",
-      "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 71 # Comments: 15",
+      "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 91 # Comments: 17",
       "url": "https://moonotype.jross.dev",
       "imageUrl": "",
       "publishedAt": "2026-12-26T08:22:22.000Z",
@@ -4543,84 +5021,6 @@
       "junkReason": "企業產品發布"
     },
     {
-      "id": "fbb842722efbf9a94",
-      "sourceId": "s1",
-      "sourceName": "香港電台 · 本地",
-      "title": "當局預期明日下午至傍晚為回港人流高峰 港鐵等將加強服務",
-      "summary": "明日下午至傍晚預期是回港人流高峰，運輸署表示，已督導公共運輸營辦商加強服務，加快疏導。 港鐵會加強來往金鐘至羅湖／落馬洲站的服務，高鐵會加開短途班次，港珠澳大橋金巴、專營巴士口岸B線及跨境巴士會加密班次，應對乘客需求。 運輸署呼籲市民及早妥善計劃行程，預留充裕交通時間，盡量避免於繁忙時間出行，按需要選擇合適口岸過關，並注意最新交通資訊。 運輸署又提醒使用港珠澳大橋往返珠海的駕駛人士，珠海口岸一帶交通會十分繁忙，應盡量使用公共運輸服務。至於駕駛跨境私家車往返深圳的人士，應注意深圳灣及皇崗口岸會視乎情況實施特別交通安排，讓公共運輸車輛暢順進入，跨境私家車輪候",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882911-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882911_1_M_20261226165506.jpg",
-      "publishedAt": "2026-12-26T08:09:56.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "本地"
-      ],
-      "aiTags": [
-        "香港",
-        "回港高峰",
-        "跨境交通",
-        "港鐵",
-        "口岸"
-      ],
-      "aiBrief": "當局預期明日下午至傍晚回港人潮高峰，各交通營辦商將加強服務。",
-      "bodyFetched": false,
-      "junk": true,
-      "junkReason": "交通安排公告"
-    },
-    {
-      "id": "f736492ffe926930c",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-      "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon",
-      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-      "imageUrl": "https://i.guim.co.uk/img/media/db5cf5b9ba32e85cd4611fe5168ebdea9aa4fb7d/222_0_6563_5250/master/6563.jpg?width=140&quality=85&auto=format&fit=max&s=cb63c1be619c5f774a878379c99ef5bb",
-      "publishedAt": "2026-12-26T08:08:26.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "意大利",
-        "葡萄酒",
-        "失竊案",
-        "Tuscany",
-        "有組織犯罪"
-      ],
-      "aiBrief": "意大利酒莊遭大批名酒失竊，案件顯示高價酒正成為犯罪目標。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fdd21fa337250be91",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Western public opinion towards AI defined by distrust, survey finds",
-      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighte",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "imageUrl": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99",
-      "publishedAt": "2026-12-26T08:08:11.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "人工智慧",
-        "民意調查",
-        "科技監管",
-        "歐美社會"
-      ],
-      "aiBrief": "跨大西洋調查顯示，歐美民眾普遍對AI及科技企業不信任，並支持加強監管。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f364c86f7c3e8fbb8",
       "sourceId": "s12",
       "sourceName": "unwire.hk",
@@ -4647,111 +5047,6 @@
       "junkReason": ""
     },
     {
-      "id": "f766d1c5953dfb507",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Hong Kong issues frost warning for high ground in New Territories",
-      "summary": "The Hong Kong Observatory has warned of frost on high ground or inland in the New Territories on Sunday morning, with temperatures expected to drop to as low as 5 degrees Celsius (41 Fahrenheit). The forecaster said on Saturday that an intense winter monsoon was bringing cold and",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/6caf17b8-1521-4119-91a9-2abb0a759e81_24ee3394.jpg?itok=K5oEH3GM&v=1798271648",
-      "publishedAt": "2026-12-26T08:04:13.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港天氣",
-        "霜凍警告",
-        "新界",
-        "氣溫"
-      ],
-      "aiBrief": "香港天文台警告周日上午高地及新界內陸地區可能出現地面霜凍。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc75c8fbd30d9810e",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-      "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a ge",
-      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-      "imageUrl": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
-      "publishedAt": "2026-12-26T08:00:17.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "梅利莎颶風",
-        "牙買加",
-        "氣候危機",
-        "災後重建",
-        "慈善救援"
-      ],
-      "aiBrief": "牙買加民眾在致命梅利莎颶風後重建生活，慈善組織提供房屋與生計支援。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f5891d5be31e35ee5",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
-      "summary": "Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of",
-      "url": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/8881db9b-fed1-4d39-9197-216019a29ba4_20884b67.jpg?itok=3U-RiWL9&v=1797489420",
-      "publishedAt": "2026-12-26T08:00:07.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "中國電動車",
-        "外國車廠",
-        "汽車市場",
-        "Toyota",
-        "BMW"
-      ],
-      "aiBrief": "豐田、BMW等外資車廠重金投入中國電動車市場，惟能否扭轉失地仍具挑戰。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fcc30929bc05cf479",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Force-pitality: mainland Chinese tourist loses valuables, spends night at police station",
-      "summary": "A teenager visiting Hong Kong from mainland China found herself unexpectedly having to stay overnight at a police station on Christmas Eve after she allegedly left her valuables and identity documents in a taxi, the South China Morning Post has learned. A source said on Saturday",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379395/force-pitality-mainland-chinese-tourist-loses-valuables-spends-night-police-station",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/87fbeace-4d49-4c58-bbff-596fd2b3de19_9d4f4582.jpg?itok=Pmmdi1HA&v=1798271929",
-      "publishedAt": "2026-12-26T07:58:53.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港警署",
-        "內地旅客",
-        "財物遺失",
-        "聖誕夜"
-      ],
-      "aiBrief": "一名內地少女在港遺失貴重物品及證件，聖誕夜疑需留宿警署。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f395fad75b4908329",
       "sourceId": "s35",
       "sourceName": "BBC Sport",
@@ -4773,87 +5068,6 @@
         "Red Bull"
       ],
       "aiBrief": "Alisha Palmowski奪F1學院冠軍， 加入紅牛 junior隊並備戰2027年區域賽。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7f2a35ec7060cbb7",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "厄瓜多爾北部出現與厄爾尼諾相關暴雨及山泥傾瀉 至少17死",
-      "summary": "厄瓜多爾北部沿海省份埃斯梅拉達斯，在聖誕節期間出現與厄爾尼諾現象相關的暴雨及山泥傾瀉，至少17人死亡、多人受傷。 當地傳媒報道，埃斯梅拉達斯省過去兩日暴雨引發多處山泥傾瀉，導致多間房屋被埋。暴雨亦引發多處河流氾濫，長途汽車客運站、國道、水處理廠等基礎設施，因為洪水而要中斷服務或臨時關閉。 社交媒體片段顯示，居民穿過深及腰部的泥漿與積水，在瓦礫堆中搜索。 厄瓜多爾位於南美洲太平洋東岸，受本輪厄爾尼諾現象嚴重影響。國家風險管理秘書處表示，自8月29日宣布進入厄爾尼諾現象紅色警報狀態以來，極端天氣已造成過百人死亡。 秘魯南部過去一星期亦發生與厄爾尼諾現象相關的",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882907-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882907_1_M_20261226154937.jpg",
-      "publishedAt": "2026-12-26T07:49:36.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "厄瓜多",
-        "厄爾尼諾",
-        "暴雨",
-        "山泥傾瀉",
-        "災難"
-      ],
-      "aiBrief": "厄瓜多北部受厄爾尼諾影響發生暴雨與山泥傾瀉，至少17人死亡、多人受傷。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fa18a7778f0194d53",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "How a ground robot helps Ukraine evacuate civilians from frontline village",
-      "summary": "When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her frontline village: on a ground robot. Ukraine has come to rely on such robots in",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/bee23999-4ceb-4331-9073-372bfc1f4b03_80a7a031.jpg?itok=sksSGH_j&v=1798269355",
-      "publishedAt": "2026-12-26T07:40:08.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "烏克蘭",
-        "撤離",
-        "地面機器人",
-        "前線",
-        "平民"
-      ],
-      "aiBrief": "烏克蘭前線村落利用地面機器人協助居民撤離危險區，展現科技救災用途。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f36597778874c4b13",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-      "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "imageUrl": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
-      "publishedAt": "2026-12-26T07:27:33.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "厄瓜多",
-        "秘魯",
-        "厄爾尼諾",
-        "山泥傾瀉",
-        "洪水",
-        "極端天氣"
-      ],
-      "aiBrief": "厄瓜多暴雨山泥傾瀉造成至少17死，秘魯泥石流死亡人數升至73人。",
       "bodyFetched": true,
       "junk": false,
       "junkReason": ""
@@ -4887,79 +5101,6 @@
       "junkReason": ""
     },
     {
-      "id": "f5cb306b86daa679d",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "北海道新千歲機場解除降雪警報 部分航班與列車仍延誤或取消",
-      "summary": "日本氣象廳表示，今個冬季最強的一波寒流預計周末南下，為日本海沿岸的北部及西部地區帶來暴雪，提醒民眾注意。 北海道札幌清晨落雪，馬路被積雪覆蓋，車輛慢速行駛。新千歲機場昨晚一度發出降雪警報，到今早解除，但機場仍有航班取消，來往機場的部分列車班次亦要延誤或取消，機場呼籲旅客向航空公司查詢航班情況。 氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區，預計截至星期日上午的24小時內，關西地區降雪量最高達到80厘米、新潟縣60厘米、東北地區50厘米、北海道的降雪量預計亦達到40厘米。即使是平時較少積雪的太平洋沿岸平地，亦可能出現降雪。 當局提醒民眾留意，惡劣",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882906-20261226.htm",
-      "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882906_1_M_20261226152359.jpg",
-      "publishedAt": "2026-12-26T07:23:59.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "北海道",
-        "新千歲機場",
-        "暴雪",
-        "航班取消",
-        "交通延誤"
-      ],
-      "aiBrief": "北海道新千歲機場解除降雪警報，但部分航班與列車仍取消或延誤。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f1f4f6af1e7d42d23",
-      "sourceId": "s30",
-      "sourceName": "The Guardian · World",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "imageUrl": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
-      "publishedAt": "2026-12-26T07:15:27.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "國際"
-      ],
-      "aiTags": [
-        "國際"
-      ],
-      "aiBrief": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram milita",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fc1166f9c81f5b470",
-      "sourceId": "s2",
-      "sourceName": "香港電台 · 國際",
-      "title": "俄烏首階段節日停火結束 烏克蘭首都基輔隨即遭空襲至少11傷",
-      "summary": "俄羅斯與烏克蘭首階段節日停火結束後不久，俄羅斯隨即恢復對烏克蘭首都基輔的彈道導彈攻擊，至少11人受傷。 法新社報道，基輔在當地星期六凌晨左右傳出至少兩次爆炸聲，當時距離48小時的停火結束只是過了大約一小時。基輔市長克利奇科在通訊軟件表示，首都正遭受導彈攻擊，呼籲民眾前往避難。他後來表示，一處基礎設施被擊中，導致首都大片地區停水。 俄羅斯國防部證實，隨著停火期限結束，俄軍星期六凌晨使用陸基高精度武器，打擊位於基輔、為烏克蘭軍工企業提供能源保障的一座熱電廠。 編輯：許敬軒",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882905-20261226.htm",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T07:04:57.000Z",
-      "category": "world",
-      "language": "zh-Hant",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "俄羅斯與烏克蘭首階段節日停火結束後不久，俄羅斯隨即恢復對烏克蘭首都基輔的彈道導彈攻擊，至少11人受傷。 法新社報道，基輔在當地星期六凌晨左右傳出至少兩次爆炸聲，當時距離48小時的停火結束只是過了大約一小時。基輔市長克利奇科在通訊軟件表示，首",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f53d467b7f8d8775b",
       "sourceId": "s12",
       "sourceName": "unwire.hk",
@@ -4979,30 +5120,6 @@
         "香港"
       ],
       "aiBrief": "家中魚缸養了太多魚，連主人也一直數不清究竟有幾多條，於是請兒子開發一個AI幫忙點算。網民近日在Threads分 [&#8230;]",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f45f7af3741aa03b8",
-      "sourceId": "s7",
-      "sourceName": "SCMP",
-      "title": "Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting",
-      "summary": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and in all places as he presided over the Politburo’s year-end meeting this week. The session – often called the “democratic life meeting”, where officials practise",
-      "url": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting",
-      "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/2b7ff232-c2c1-4a7b-89fe-1127ff6162e2_882fae81.jpg?itok=oEsddQmW&v=1798267342",
-      "publishedAt": "2026-12-26T07:00:08.000Z",
-      "category": "world",
-      "language": "en",
-      "tags": [
-        "香港",
-        "國際"
-      ],
-      "aiTags": [
-        "香港",
-        "國際"
-      ],
-      "aiBrief": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5078,30 +5195,6 @@
       "junkReason": ""
     },
     {
-      "id": "f92c522f50dab46b3",
-      "sourceId": "s16",
-      "sourceName": "Hacker News",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 170 # Comments: 181",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "imageUrl": "",
-      "publishedAt": "2026-12-26T06:21:09.000Z",
-      "category": "tech",
-      "language": "en",
-      "tags": [
-        "科技",
-        "工程"
-      ],
-      "aiTags": [
-        "科技",
-        "工程"
-      ],
-      "aiBrief": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https:/",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fac896fdff61c9913",
       "sourceId": "s32",
       "sourceName": "CNBC Top News",
@@ -5121,6 +5214,30 @@
         "市場"
       ],
       "aiBrief": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespre",
+      "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "facf3194c0aa6eb0b",
+      "sourceId": "s16",
+      "sourceName": "Hacker News",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 190 # Comments: 50",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T06:07:48.000Z",
+      "category": "tech",
+      "language": "en",
+      "tags": [
+        "科技",
+        "工程"
+      ],
+      "aiTags": [
+        "科技",
+        "工程"
+      ],
+      "aiBrief": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://ne",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -5266,6 +5383,28 @@
       "junkReason": ""
     },
     {
+      "id": "ffd7ca2b2c8878e99",
+      "sourceId": "s9",
+      "sourceName": "Yahoo 新聞 · 香港",
+      "title": "貴婦狗誤闖新田公路快線險被撞 警員司機合力救起",
+      "summary": "今日(26日)下午3時54分，警方接獲司機報案，指在新田公路快線發現一隻貴婦狗。帖主表示，事發於新田公路往元朗方向近米埔新村的「現場有警察追著他」，惟小狗一度折返並衝出路中心。由於該路段車速上限為100公里，不少車輛急須收慢閃躲，情況險象環生。從網上圖片可見，該隻啡色貴婦狗身穿紅白色衣服，當時正在行車線狂奔。有網民留言表示，途經現場時見到有駕駛人士與警員合力，成功救起受驚的小狗。據了解，警方到場成功尋獲小狗，證實為約9至10個月大的雄性貴婦狗，已將牠帶返落馬洲警署暫時照顧，以待主人聯絡。",
+      "url": "https://hk.news.yahoo.com/%E8%B2%B4%E5%A9%A6%E7%8B%97%E8%AA%A4%E9%97%96%E6%96%B0%E7%94%B0%E5%85%AC%E8%B7%AF%E5%BF%AB%E7%B7%9A%E9%9A%AA%E8%A2%AB%E6%92%9E-%E8%AD%A6%E5%93%A1%E5%8F%B8%E6%A9%9F%E5%90%88%E5%8A%9B%E6%95%91%E8%B5%B7-102652359.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/13191725900307543dfbf8fc8993dd7aad0f9ce69693add1d74703d7291cd904/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fam730_578%2F30c9e70763542f365930e8ed00709bb5.jpg",
+      "publishedAt": "2026-12-26T02:26:52.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港"
+      ],
+      "aiTags": [
+        "香港"
+      ],
+      "aiBrief": "今日(26日)下午3時54分，警方接獲司機報案，指在新田公路快線發現一隻貴婦狗。帖主表示，事發於新田公路往元朗方向近米埔新村的「現場有警察追著他」，惟小狗一度折返並衝出路中心。由於該路段車速上限為100公里，不少車輛急須收慢閃躲，情況險象環",
+      "bodyFetched": true,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
       "id": "fc9c64d46eeb2fb87",
       "sourceId": "s13",
       "sourceName": "The Verge",
@@ -5286,6 +5425,28 @@
       ],
       "aiBrief": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would ad",
       "bodyFetched": false,
+      "junk": false,
+      "junkReason": ""
+    },
+    {
+      "id": "fb1ec5bef26c1fbde",
+      "sourceId": "s9",
+      "sourceName": "Yahoo 新聞 · 香港",
+      "title": "泰國總理阿努廷訪港參拜車公廟 祈福牌刻中文名「陳錫堯」(有片)",
+      "summary": "泰國總理阿努廷近日來港到訪沙田車公廟，網上亦有流傳相關片段，當中可見他正舉著香火誠心參拜車公。泰國傳媒報道，阿努廷昨日(25日)下午在Facebook上載照片，顯示一塊來自車公廟的木雕祈福牌。木牌左上角刻有數字「0032」，與阿努廷在泰國歷任總理排第32位的順序對應。牌上以中文寫上「泰國總理陳錫堯先生」，即阿努廷的中文名，並寫有「車公庇佑 納福祈祥」。據報，阿努廷是以私人身份前往香港參拜車公廟，並非官方訪問。根據行程安排，他隨後前往廣西桂林，出席明日起舉行的瀾湄合作領導人會議。",
+      "url": "https://hk.news.yahoo.com/%E6%B3%B0%E5%9C%8B%E7%B8%BD%E7%90%86%E9%98%BF%E5%8A%AA%E5%BB%B7%E8%A8%AA%E6%B8%AF%E5%8F%83%E6%8B%9C%E8%BB%8A%E5%85%AC%E5%BB%9F-%E7%A5%88%E7%A6%8F%E7%89%8C%E5%88%BB%E4%B8%AD%E6%96%87%E5%90%8D-%E9%99%B3%E9%8C%AB%E5%A0%AF-%E6%9C%89%E7%89%87-093159564.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/8d5cea7e1d89b90828b57febfa0595e243283da54cd838894f4581d493327c1b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fam730_578%2Fe51d6d2142fbeedf3b0b32999c88202a.jpg",
+      "publishedAt": "2026-12-26T01:31:59.000Z",
+      "category": "hk",
+      "language": "zh-Hant",
+      "tags": [
+        "香港"
+      ],
+      "aiTags": [
+        "香港"
+      ],
+      "aiBrief": "泰國總理阿努廷近日來港到訪沙田車公廟，網上亦有流傳相關片段，當中可見他正舉著香火誠心參拜車公。泰國傳媒報道，阿努廷昨日(25日)下午在Facebook上載照片，顯示一塊來自車公廟的木雕祈福牌。木牌左上角刻有數字「0032」，與阿努廷在泰國歷",
+      "bodyFetched": true,
       "junk": false,
       "junkReason": ""
     },
@@ -5843,78 +6004,6 @@
         "台灣"
       ],
       "aiBrief": "阿飛‧羅根在八歲時發現自己擁有神奇的能力，任何事都能重來一遍。他可以回到任一個時刻，改變過去，重新活過。只有一個前提：第二遍不論結果是好是壞，他都只能接受。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f7d712a5e66550e1e",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "宮澤賢治《銀河鐵道之夜》：誤闖天界的〈因陀羅之網〉",
-      "summary": "宮澤賢治自少年時代便熱愛星空。天文學家渡部潤一指出，他筆下的星座描寫相當精確，卻也把最本質的心意投射在星辰上，星空既是他觀察世界的對象，也是寄託思念的地方。",
-      "url": "https://www.thenewslens.com/article/271655",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/1b748725-3a45-490c-8560-35eaa74b9416.webp",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "國際",
-        "台灣"
-      ],
-      "aiBrief": "宮澤賢治自少年時代便熱愛星空。天文學家渡部潤一指出，他筆下的星座描寫相當精確，卻也把最本質的心意投射在星辰上，星空既是他觀察世界的對象，也是寄託思念的地方。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fd3bd0cbeec20bdc7",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "《為你的心定錨》：斯多噶哲人愛比克泰德的處世手冊",
-      "summary": "然而，愛比克泰德這位瘸腿的哲學家，從磨難的人生際遇中，看見了人如何讓心靈自由，不受遭遇束縛，讓心能在人生的驚濤駭浪中日日安適平靜的關鍵。透過這本流傳千年的奇特小書，他娓娓道來。",
-      "url": "https://www.thenewslens.com/article/271652",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/932977ed-2f70-4bdf-9752-964e75968b41.webp",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "國際",
-        "台灣"
-      ],
-      "aiBrief": "然而，愛比克泰德這位瘸腿的哲學家，從磨難的人生際遇中，看見了人如何讓心靈自由，不受遭遇束縛，讓心能在人生的驚濤駭浪中日日安適平靜的關鍵。透過這本流傳千年的奇特小書，他娓娓道來。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f07ee68d46427a9be",
-      "sourceId": "s45",
-      "sourceName": "關鍵評論網",
-      "title": "被AI駭客逼回實體時代？柯達復產微縮膠片、富士擴產磁帶，企業離線備份的殘酷真相",
-      "summary": "擔心駭客趁連假下手，多國先停部分線上服務；柯達重新生產微縮膠片，富士軟片擴產磁帶。斷網的備份比較安全，卻要靠人工維護，也擋不住資料外洩。",
-      "url": "https://www.thenewslens.com/article/271952",
-      "imageUrl": "https://bucket-image.inkmaginecms.com/version/desktop/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/78a96c19-ea2c-467f-ab21-00731964497f.webp",
-      "publishedAt": "2026-12-25T11:21:00.000Z",
-      "category": "other",
-      "language": "zh-Hant",
-      "tags": [
-        "國際",
-        "台灣"
-      ],
-      "aiTags": [
-        "國際",
-        "台灣"
-      ],
-      "aiBrief": "擔心駭客趁連假下手，多國先停部分線上服務；柯達重新生產微縮膠片，富士軟片擴產磁帶。斷網的備份比較安全，卻要靠人工維護，也擋不住資料外洩。",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -7037,72 +7126,6 @@
       "junkReason": ""
     },
     {
-      "id": "fc03bb5e31bc6da6b",
-      "sourceId": "s9",
-      "sourceName": "Yahoo 新聞 · 香港",
-      "title": "精準詐騙｜金管局：來電者說出個人資料非身分屬實 遇要求轉帳或索密碼應終止對話",
-      "summary": "香港金融管理局（金管局）宣布，就節日推出一系列預防「精準詐騙」公眾教育訊息，涵蓋最新社交媒體帖文、即時通訊軟件節日貼圖及電台宣傳聲帶，提醒市民在歡度佳節之際，仍須時刻保持警覺，慎防騙徒利用外洩的個人資料行騙。因應自11月底發生的連串資料外洩事件，金管局隨即在社交媒體推出多則防騙帖文，提醒市民騙徒會利用外洩資料度身訂造更具說服力的騙局，市民應時刻保持警惕，遇到可疑訊息切記「唔撳、唔講、唔過數」。金管局再次提醒市民，即使來電者能準確說出用戶的姓名及資料，亦不代表對方身份屬實。如有人自稱銀行職員要求轉賬或索取一次性密碼，市民應立即終止對話，並循官方渠道聯絡銀行",
-      "url": "https://hk.news.yahoo.com/%E7%B2%BE%E6%BA%96%E8%A9%90%E9%A8%99-%E9%87%91%E7%AE%A1%E5%B1%80-%E4%BE%86%E9%9B%BB%E8%80%85%E8%AA%AA%E5%87%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%9D%9E%E8%BA%AB%E5%88%86%E5%B1%AC%E5%AF%A6-%E9%81%87%E8%A6%81%E6%B1%82%E8%BD%89%E5%B8%B3%E6%88%96%E7%B4%A2%E5%AF%86%E7%A2%BC%E6%87%89%E7%B5%82%E6%AD%A2%E5%B0%8D%E8%A9%B1-015219816.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T17:52:19.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港"
-      ],
-      "aiTags": [
-        "香港"
-      ],
-      "aiBrief": "香港金融管理局（金管局）宣布，就節日推出一系列預防「精準詐騙」公眾教育訊息，涵蓋最新社交媒體帖文、即時通訊軟件節日貼圖及電台宣傳聲帶，提醒市民在歡度佳節之際，仍須時刻保持警覺，慎防騙徒利用外洩的個人資料行騙。因應自11月底發生的連串資料外洩",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f605b1d6cecf1c880",
-      "sourceId": "s9",
-      "sourceName": "Yahoo 新聞 · 香港",
-      "title": "天氣｜天文台：強烈冬季季候風影響 周六至周日高地氣溫或接近冰點(更新)",
-      "summary": "天文台今日(25日)表示，受強烈冬季季候風影響，本港風勢頗大，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。預計星期一早上輻射冷卻較明顯，天氣仍然寒冷。提醒市民注意保暖，並關顧長者及慢性病患者。天文台說，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，明日至星期日高地氣溫更有機會接近冰點。市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。天文台今日(25日)在下午4時20分發出寒冷天氣警告。天文台預測本港未來兩三日天氣寒冷。明日早晚市區最低氣溫約在11度左右，新界部分地區及高地嚴寒。",
-      "url": "https://hk.news.yahoo.com/%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0-%E6%96%99%E6%B0%A3%E6%BA%AB%E5%B0%87%E9%99%8D%E8%87%B3%E6%99%9A%E4%B8%8A%E5%B8%82%E5%8D%80%E6%9C%80%E4%BD%8E%E7%B4%8414%E5%BA%A6-%E6%96%B0%E7%95%8C%E9%83%A8%E5%88%86%E5%9C%B0%E5%8D%80%E5%AF%92%E5%86%B7-013358210.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T17:33:58.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港"
-      ],
-      "aiTags": [
-        "香港"
-      ],
-      "aiBrief": "天文台今日(25日)表示，一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風正逐漸影響該區，同時，一道雲雨帶覆蓋華南。本港地區今日天氣預測大致多雲，最高預料22度。早上有一兩陣微雨。下午部分時間天色明朗。氣溫由初時約19度逐步下降至晚上市區最",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f666924a4de8276bb",
-      "sourceId": "s9",
-      "sourceName": "Yahoo 新聞 · 香港",
-      "title": "綠的掛鹿角鋪彩燈變「聖誕鹿車」出巡 網傳被截遭扣查",
-      "summary": "聖誕佳節應普天同慶，1名的哥卻樂極生悲！昨日(24日)平安夜網上有多段影片及圖片，顯示一輛新界的士掛上鹿角及車身鋪滿七彩燈飾在屯門公路行駛，影片在社交平台瘋傳，亦有人指曾在元朗、旺角、上水及科學園見過該「聖誕的士」，網民大讚司機有心、甚有聖誕氣氛。",
-      "url": "https://hk.news.yahoo.com/%E7%B6%A0%E7%9A%84%E6%8E%9B%E9%B9%BF%E8%A7%92%E9%8B%AA%E5%BD%A9%E7%87%88%E8%AE%8A%E3%80%8C%E8%81%96%E8%AA%95%E9%B9%BF%E8%BB%8A%E3%80%8D%E5%87%BA%E5%B7%A1-%E7%B6%B2%E5%82%B3%E8%A2%AB%E6%88%AA%E9%81%AD%E6%89%A3%E6%9F%A5-005538721.html",
-      "imageUrl": "",
-      "publishedAt": "2026-12-24T16:55:38.000Z",
-      "category": "hk",
-      "language": "zh-Hant",
-      "tags": [
-        "香港"
-      ],
-      "aiTags": [
-        "香港"
-      ],
-      "aiBrief": "聖誕佳節應普天同慶，1名的哥卻樂極生悲！昨日(24日)平安夜網上有多段影片及圖片，顯示一輛新界的士掛上鹿角及車身鋪滿七彩燈飾在屯門公路行駛，影片在社交平台瘋傳，亦有人指曾在元朗、旺角、上水及科學園見過該「聖誕的士」，網民大讚司機有心、甚有聖",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "fc1e5e85d21e45aa9",
       "sourceId": "s18",
       "sourceName": "BBC Technology",
@@ -7687,28 +7710,6 @@
         "學習"
       ],
       "aiBrief": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland,",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "f3a982571924e770f",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "How 'the Beyonce of Somalia' was targeted by a terror group",
-      "summary": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10df/live/a8b50b60-febc-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-24T08:40:13.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
@@ -9166,32 +9167,6 @@
       "junkReason": ""
     },
     {
-      "id": "f2f0caabb9bbcf8be",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Bellingham on 'unconditional love' for hometown Dudley",
-      "summary": "Jude Bellingham pays tribute to his family and the community he grew up in after being granted the Freedom of the Borough of Dudley.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c61/live/28ac7840-fe26-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-22T16:24:56.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "貝林漢",
-        "杜德利",
-        "榮譽",
-        "足球",
-        "hometown"
-      ],
-      "aiBrief": "貝林漢獲頒杜德利自治市自由榮譽，感謝家人與培育其成長的家鄉社群。",
-      "bodyFetched": true,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
       "id": "f029021a1e5176c29",
       "sourceId": "s4",
       "sourceName": "香港政府新聞網",
@@ -9506,28 +9481,6 @@
         "聯賽"
       ],
       "aiBrief": "阿士東維拉作客以2:0擊敗車路士，將聯賽不敗紀錄延至12場。",
-      "bodyFetched": false,
-      "junk": false,
-      "junkReason": ""
-    },
-    {
-      "id": "fad046c4e09fa3390",
-      "sourceId": "s35",
-      "sourceName": "BBC Sport",
-      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-21T22:52:40.000Z",
-      "category": "sport",
-      "language": "en",
-      "tags": [
-        "體育"
-      ],
-      "aiTags": [
-        "體育"
-      ],
-      "aiBrief": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelse",
       "bodyFetched": false,
       "junk": false,
       "junkReason": ""
